@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bhavesh Hadge</title>
+  <meta name="description" content="Bhavesh Hadge — founder, learning to build with AI." />
+  <style>
+    :root {
+      --bg: #f7f6f3;
+      --card: #ffffff;
+      --text: #1f2328;
+      --muted: #5c636e;
+      --accent: #4f46e5;
+      --accent-soft: #eef0ff;
+      --border: #e6e4df;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1115;
+        --card: #171a21;
+        --text: #e8eaed;
+        --muted: #9aa1ac;
+        --accent: #8b8cf8;
+        --accent-soft: #23253a;
+        --border: #262a33;
+      }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 32px 16px;
+    }
+    main {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      max-width: 560px;
+      width: 100%;
+      padding: 48px 40px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    }
+    .avatar {
+      width: 72px;
+      height: 72px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--accent), #ec4899);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      font-size: 26px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      margin-bottom: 24px;
+    }
+    h1 { font-size: 2.2rem; line-height: 1.2; letter-spacing: -0.02em; }
+    .role {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+    p.intro { margin-top: 24px; color: var(--muted); font-size: 1.05rem; }
+    ul { list-style: none; margin-top: 28px; display: grid; gap: 12px; }
+    li {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      padding: 14px 16px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+    li span.icon { font-size: 1.2rem; line-height: 1.4; }
+    li strong { display: block; }
+    li small { color: var(--muted); font-size: 0.92rem; }
+    footer { margin-top: 32px; color: var(--muted); font-size: 0.85rem; }
+    @media (max-width: 480px) {
+      main { padding: 32px 22px; }
+      h1 { font-size: 1.8rem; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="avatar" aria-hidden="true">BH</div>
+    <h1>Hi, I'm Bhavesh Hadge</h1>
+    <span class="role">Founder</span>
+
+    <p class="intro">
+      I'm a founder who loves turning ideas into products. Right now I'm
+      learning to build with AI — exploring how it can help me ship faster,
+      think bigger, and create useful things.
+    </p>
+
+    <ul>
+      <li>
+        <span class="icon" aria-hidden="true">🚀</span>
+        <div><strong>Founder</strong><small>Building a company and solving real problems.</small></div>
+      </li>
+      <li>
+        <span class="icon" aria-hidden="true">🤖</span>
+        <div><strong>Learning AI</strong><small>Experimenting with AI tools to build software.</small></div>
+      </li>
+      <li>
+        <span class="icon" aria-hidden="true">🌱</span>
+        <div><strong>Always growing</strong><small>This page is my first project — more to come.</small></div>
+      </li>
+    </ul>
+
+    <footer>© <span id="year">2026</span> Bhavesh Hadge</footer>
+  </main>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
