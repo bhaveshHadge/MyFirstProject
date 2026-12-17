@@ -1,0 +1,137 @@
+{
+  "company": "ResponsibilityHub",
+  "currency": "INR",
+  "unit": "household-month",
+  "units": "household-months",
+  "start_month": "2027-01",
+  "cash_at_start": 1000000,
+  "raise": 50000000,
+  "raise_month": 7,
+  "price": 30.14,
+  "take_rate_pct": 100,
+  "cost_per_order": [
+    {
+      "label": "servers and WhatsApp messages per household (Phase 3: Rs 1.5 + Rs 1.2, rounded to Rs 3) [estimate]",
+      "fixed": 3
+    },
+    {
+      "label": "payment gateway on collected revenue [estimate]",
+      "pct_of_price": 2
+    }
+  ],
+  "customers": {
+    "starting": 0,
+    "new_month_1": 19,
+    "new_growth_pct": [
+      13.4,
+      18,
+      4
+    ],
+    "churn_monthly_pct": 0.7,
+    "orders_per_customer_month": 1
+  },
+  "cac": 760,
+  "payroll_overhead_pct": 10,
+  "payroll": [
+    {
+      "role": "Founders (3), paid from the raise",
+      "monthly": 150000,
+      "count": 3,
+      "start_month": 7
+    },
+    {
+      "role": "Engineer",
+      "monthly": 150000,
+      "start_month": 7
+    },
+    {
+      "role": "Engineer",
+      "monthly": 150000,
+      "count": 2,
+      "start_month": 9
+    },
+    {
+      "role": "Product designer",
+      "monthly": 100000,
+      "start_month": 8
+    },
+    {
+      "role": "Field sales and onboarding",
+      "monthly": 60000,
+      "count": 2,
+      "start_month": 7
+    },
+    {
+      "role": "Vendor and resident support",
+      "monthly": 40000,
+      "start_month": 9
+    },
+    {
+      "role": "Engineer",
+      "monthly": 150000,
+      "start_month": 13
+    },
+    {
+      "role": "Field sales and onboarding",
+      "monthly": 60000,
+      "count": 2,
+      "start_month": 13
+    },
+    {
+      "role": "Operations lead",
+      "monthly": 100000,
+      "start_month": 13
+    },
+    {
+      "role": "Vendor and resident support",
+      "monthly": 40000,
+      "count": 2,
+      "start_month": 15
+    },
+    {
+      "role": "Engineer",
+      "monthly": 150000,
+      "count": 2,
+      "start_month": 25
+    },
+    {
+      "role": "Field sales and onboarding",
+      "monthly": 60000,
+      "count": 3,
+      "start_month": 25
+    },
+    {
+      "role": "Vendor and resident support",
+      "monthly": 40000,
+      "count": 2,
+      "start_month": 25
+    }
+  ],
+  "opex": [
+    {
+      "label": "cloud and tools (Phase 3)",
+      "monthly": 15000
+    },
+    {
+      "label": "legal, CA and compliance (Phase 3)",
+      "monthly": 15000
+    },
+    {
+      "label": "marketing before the raise (Phase 3)",
+      "monthly": 10000
+    },
+    {
+      "label": "brand and resident marketing after the raise (Phase 5: Rs 0.5 crore over about 24 months) [estimate]",
+      "monthly": 200000,
+      "start_month": 7
+    }
+  ],
+  "use_of_funds": {
+    "Product and engineering": 22500000,
+    "Society and vendor acquisition": 12500000,
+    "Marketplace operations and support": 5000000,
+    "Brand and resident marketing": 5000000,
+    "Legal, compliance, security, admin": 5000000
+  },
+  "_about": "Option 2: society pays Rs 8 a flat a month for the software from day one, plus the vendor and partner streams; slower society sign-up (x0.75). Customer = a signed-up household; one unit = one household-month; price = blended revenue per household a month."
+}
