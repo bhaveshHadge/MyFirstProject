@@ -1,0 +1,1463 @@
+{
+  "source": "Phase 3 Users and revenue model v2 (Google Sheet, 13 Dec 2026), base case (scenario 2), exported 17 Dec 2026",
+  "targets": {
+    "Active societies": {
+      "m6": 2.950442228,
+      "m12": 14.63614302,
+      "m36": 238.5038159,
+      "m60": 1011.15772
+    },
+    "Signed-up homes": {
+      "m6": 103.5615001,
+      "m12": 542.9418712,
+      "m36": 9978.033839,
+      "m60": 43236.41878
+    },
+    "Active homes": {
+      "m6": 62.13690009,
+      "m12": 325.7651227,
+      "m36": 5986.820303,
+      "m60": 25941.85127
+    },
+    "Active vendors": {
+      "m6": 7.37610557,
+      "m12": 36.59035754,
+      "m36": 596.2595398,
+      "m60": 2527.894299
+    },
+    "Net revenue in the month (Rs)": {
+      "m6": 1783.913776,
+      "m12": 9112.105455,
+      "m36": 817476.3475,
+      "m60": 5413409.119
+    },
+    "GMV through platform in the month (Rs)": {
+      "m6": 13654.60467,
+      "m12": 69978.19062,
+      "m36": 15709438.65,
+      "m60": 97910940.62
+    },
+    "Cash at month end (Rs)": {
+      "m6": 706558.248,
+      "m12": 11431800.08,
+      "m36": 24382064.99,
+      "m60": -82607547.3
+    }
+  },
+  "gmv": {
+    "y1": 314352.098,
+    "y2": 22283602.72,
+    "y3": 132419656.8,
+    "y4": 457610885.6,
+    "y5": 928013772.9
+  },
+  "net_revenue": {
+    "y1": 41149.24722,
+    "y2": 1257436.435,
+    "y3": 6830851.563,
+    "y4": 22682961.72,
+    "y5": 51040766.42
+  },
+  "net_revenue_after_payroll": {
+    "y1": 41149.24722,
+    "y2": 1257436.435,
+    "y3": 6330851.563,
+    "y4": 20682961.72,
+    "y5": 45040766.42
+  },
+  "own_tech_payroll": {
+    "y1": 0,
+    "y2": 0,
+    "y3": 500000,
+    "y4": 2000000,
+    "y5": 6000000
+  },
+  "total_costs": {
+    "y1": 4609349.171,
+    "y2": 17662465.43,
+    "y3": 37475557.65,
+    "y4": 69523206.25,
+    "y5": 111190134.2
+  },
+  "operating_result": {
+    "y1": -4568199.923,
+    "y2": -16405029,
+    "y3": -30644706.09,
+    "y4": -46840244.53,
+    "y5": -60149367.75
+  },
+  "cash_year_end": {
+    "y1": 11431800.08,
+    "y2": 55026771.08,
+    "y3": 24382064.99,
+    "y4": -22458179.54,
+    "y5": -82607547.3
+  },
+  "funding": {
+    "y1": 16000000,
+    "y2": 60000000,
+    "y3": 0,
+    "y4": 0,
+    "y5": 0
+  },
+  "cash_below_zero_month": 42,
+  "founder_runway_months": 22.72727273,
+  "basket_captured": {
+    "y1": 0.09,
+    "y2": 0.176,
+    "y3": 0.255,
+    "y4": 0.3168,
+    "y5": 0.36
+  },
+  "coin_liability": {
+    "y1": 477939.8136,
+    "y2": 3149181.815,
+    "y3": 9147361.027,
+    "y4": 20574178.4,
+    "y5": 37681901.42
+  },
+  "coins_burned_share_gmv": 0.07924970692,
+  "coins_earned_per_active_home": {
+    "y1": 5928.393701,
+    "y2": 3555.491687,
+    "y3": 2765.935167,
+    "y4": 2436.147055,
+    "y5": 2129.666079
+  },
+  "coins_burned_per_active_home": {
+    "y1": 121.68,
+    "y2": 237.952,
+    "y3": 344.76,
+    "y4": 428.3136,
+    "y5": 486.72
+  },
+  "streams": {
+    "Service spread margin (vendor jobs)": {
+      "y1": 17624.47775,
+      "y2": 388013.4703,
+      "y3": 2069025.353,
+      "y4": 6655439.626,
+      "y5": 14842613.18
+    },
+    "Own-technician contribution (before payroll)": {
+      "y1": 0,
+      "y2": 0,
+      "y3": 352743.6023,
+      "y4": 2157202.536,
+      "y5": 7382188.63
+    },
+    "Building services": {
+      "y1": 11362.74504,
+      "y2": 256491.66,
+      "y3": 1159947.251,
+      "y4": 3199607.057,
+      "y5": 7093529.418
+    },
+    "Neighbourhood deals": {
+      "y1": 0,
+      "y2": 312477.1493,
+      "y3": 2018762.438,
+      "y4": 7308747.085,
+      "y5": 14403105.42
+    },
+    "Care plans (extra margin)": {
+      "y1": 0,
+      "y2": 18907.35635,
+      "y3": 170416.6804,
+      "y4": 629158.6163,
+      "y5": 1578904.239
+    },
+    "Household premium": {
+      "y1": 0,
+      "y2": 14519.88007,
+      "y3": 73615.09006,
+      "y4": 241580.7764,
+      "y5": 606258.743
+    },
+    "Partner referrals": {
+      "y1": 3527.491783,
+      "y2": 36360.30067,
+      "y3": 122896.6445,
+      "y4": 302480.104,
+      "y5": 607270.8611
+    },
+    "Sponsored coin offers (labelled, matched)": {
+      "y1": 0,
+      "y2": 12120.10022,
+      "y3": 81931.09634,
+      "y4": 302480.104,
+      "y5": 809694.4814
+    },
+    "Vendor subscriptions": {
+      "y1": 8634.532651,
+      "y2": 93555.65849,
+      "y3": 377760.9212,
+      "y4": 911766.1989,
+      "y5": 1796787.401
+    },
+    "Society fee": {
+      "y1": 0,
+      "y2": 124990.8597,
+      "y3": 403752.4875,
+      "y4": 974499.6114,
+      "y5": 1920414.056
+    }
+  },
+  "options": {
+    "option_1_vendors_fund": {
+      "name": "Option 1: vendors fund it",
+      "how": "Vendors give bulk rates for building-level volume; the gap between the listed price and the bulk rate pays the family's coin discount and our margin. Vendors also pay a Rs 499 monthly subscription for tools, and brands fund labelled coin offers. Own technicians join in dense clusters.",
+      "streams": [
+        "Service spread margin (vendor jobs)",
+        "Own-technician contribution (before payroll)",
+        "Vendor subscriptions",
+        "Sponsored coin offers (labelled, matched)"
+      ],
+      "less_payroll": true,
+      "revenue": {
+        "y1": 26259.010401,
+        "y2": 493689.22901,
+        "y3": 2381460.97284,
+        "y4": 8026888.4649,
+        "y5": 18831283.6924
+      },
+      "per_home": {
+        "y1": 133.9938450174407,
+        "y2": 244.39858741385933,
+        "y3": 348.79957609859076,
+        "y4": 477.6644495841174,
+        "y5": 558.1744954144046
+      },
+      "operating_result": {
+        "y1": -4583090.160599,
+        "y2": -17168776.20099,
+        "y3": -34594096.677159995,
+        "y4": -59496317.7851,
+        "y5": -86358850.50760001
+      }
+    },
+    "option_2_society_pays": {
+      "name": "Option 2: the society pays",
+      "how": "The committee buys building jobs through us (tank cleaning, common-area pest control, AMCs, painting) at a 15-20% margin, and from month 13 half the societies pay a Rs 4 per flat monthly fee for dues and desk tools.",
+      "streams": [
+        "Building services",
+        "Society fee"
+      ],
+      "less_payroll": false,
+      "revenue": {
+        "y1": 11362.74504,
+        "y2": 381482.5197,
+        "y3": 1563699.7385,
+        "y4": 4174106.6684,
+        "y5": 9013943.474
+      },
+      "per_home": {
+        "y1": 57.981541368538075,
+        "y2": 188.85117085645646,
+        "y3": 229.0265564519589,
+        "y4": 248.39293245262743,
+        "y5": 267.1805827196203
+      },
+      "operating_result": {
+        "y1": -4597986.42596,
+        "y2": -17280982.9103,
+        "y3": -35411857.9115,
+        "y4": -63349099.5816,
+        "y5": -96176190.72600001
+      }
+    },
+    "option_3_family_pays": {
+      "name": "Option 3: the family pays",
+      "how": "Families pay for what they choose on top of single bookings: pooled neighbourhood orders (3% fee), annual care plans (8% extra margin on Rs 6,500), the Rs 799 premium plan, and partner referrals they opt into.",
+      "streams": [
+        "Neighbourhood deals",
+        "Care plans (extra margin)",
+        "Household premium",
+        "Partner referrals"
+      ],
+      "less_payroll": false,
+      "revenue": {
+        "y1": 3527.491783,
+        "y2": 382264.68639,
+        "y3": 2385690.8529600003,
+        "y4": 8481966.581699999,
+        "y5": 17195539.2631
+      },
+      "per_home": {
+        "y1": 18.000000002041112,
+        "y2": 189.23837888718765,
+        "y3": 349.4191035271862,
+        "y4": 504.7452591817074,
+        "y5": 509.68970614749253
+      },
+      "operating_result": {
+        "y1": -4605821.6792170005,
+        "y2": -17280200.74361,
+        "y3": -34589866.79704,
+        "y4": -59041239.6683,
+        "y5": -87994594.9369
+      }
+    },
+    "hybrid": {
+      "name": "Hybrid: all three, weighted by what the pilots prove",
+      "how": "The Phase 3 v2 base case: every stream on, each kept only where the pilot shows it works.",
+      "revenue": {
+        "y1": 41149.247224,
+        "y2": 1257436.4351,
+        "y3": 6330851.564300001,
+        "y4": 20682961.715,
+        "y5": 45040766.4295
+      },
+      "per_home": {
+        "y1": 209.97538638801987,
+        "y2": 622.4881371575034,
+        "y3": 927.245236077736,
+        "y4": 1230.8026412184522,
+        "y5": 1335.0447842815174
+      },
+      "operating_result": {
+        "y1": -4568199.923776,
+        "y2": -16405028.9949,
+        "y3": -30644706.085699998,
+        "y4": -46840244.535,
+        "y5": -60149367.770500004
+      }
+    }
+  },
+  "unit": {
+    "Average active societies": {
+      "y1": 5.767890883,
+      "y2": 52.07952488,
+      "y3": 168.2302031,
+      "y4": 406.0415047,
+      "y5": 800.1725231
+    },
+    "Average signed-up homes": {
+      "y1": 195.9717657,
+      "y2": 2020.016704,
+      "y3": 6827.591362,
+      "y4": 16804.45022,
+      "y5": 33737.27006
+    },
+    "Net revenue per signed-up home (after own-tech payroll)": {
+      "y1": 209.9753863,
+      "y2": 622.4881372,
+      "y3": 927.2452359,
+      "y4": 1230.802641,
+      "y5": 1335.044784
+    },
+    "  from household services (vendor + own tech net of payroll + care plans)": {
+      "y1": 89.93376,
+      "y2": 201.444288,
+      "y3": 306.4309981,
+      "y4": 442.8470244,
+      "y5": 527.7162621
+    },
+    "  from building services": {
+      "y1": 57.98154135,
+      "y2": 126.9750193,
+      "y3": 169.8911357,
+      "y4": 190.4023646,
+      "y5": 210.2579552
+    },
+    "  from neighbourhood deals": {
+      "y1": 0,
+      "y2": 154.6903789,
+      "y3": 295.6771035,
+      "y4": 434.9292591,
+      "y5": 426.919706
+    },
+    "  from premium, referrals and sponsored offers": {
+      "y1": 18,
+      "y2": 31.188,
+      "y3": 40.782,
+      "y4": 50.376,
+      "y5": 59.97
+    },
+    "  from vendor subscriptions and society fee": {
+      "y1": 44.06008497,
+      "y2": 108.190451,
+      "y3": 114.4639987,
+      "y4": 112.247993,
+      "y5": 110.1808608
+    },
+    "Net revenue per active society": {
+      "y1": 7134.19308,
+      "y2": 24144.54506,
+      "y3": 37632.07465,
+      "y4": 50938.04814,
+      "y5": 56288.81913
+    },
+    "GMV per signed-up home": {
+      "y1": 1604.068304,
+      "y2": 11031.39527,
+      "y3": 19394.78357,
+      "y4": 27231.52971,
+      "y5": 27507.0796
+    },
+    "Contribution per signed-up home": {
+      "y1": 173.9753863,
+      "y2": 586.4881372,
+      "y3": 891.2452359,
+      "y4": 1194.802641,
+      "y5": 1299.044784
+    },
+    "Cost to acquire a home (society cost spread + drive)": {
+      "y1": 833.3333333,
+      "y2": 833.3333333,
+      "y3": 833.3333333,
+      "y4": 833.3333333,
+      "y5": 833.3333333
+    },
+    "Payback on a home (months)": {
+      "y1": 57.47939528,
+      "y2": 17.05064325,
+      "y3": 11.22025633,
+      "y4": 8.369583106,
+      "y5": 7.697964013
+    },
+    "Payback on a society (months)": {
+      "y1": 55.50732866,
+      "y2": 16.40122019,
+      "y3": 10.52293831,
+      "y4": 7.774149471,
+      "y5": 7.035144921
+    }
+  },
+  "scenarios_y5": {
+    "conservative": 16780543.14,
+    "base": 51040766.42,
+    "aggressive": 121577037.2
+  },
+  "supply": {
+    "break_even_jobs_per_month": 68.13845735,
+    "pair_cost": 500000,
+    "pairs": {
+      "y1": 0,
+      "y2": 0,
+      "y3": 1,
+      "y4": 4,
+      "y5": 12
+    }
+  },
+  "market": {
+    "capturable_spend": 28380,
+    "basket_list": 17060,
+    "building_per_home": 2320,
+    "deals_per_home": 9000,
+    "tam_gmv": 454080000000,
+    "tam_revenue": 40343723789,
+    "sam_gmv": 126149100000,
+    "sam_revenue": 11207990765,
+    "india_home_services": 5100000000000
+  },
+  "assumptions": [
+    {
+      "section": "Scenario",
+      "label": "Scenario in use (1 = conservative, 2 = base, 3 = aggressive)",
+      "values": [
+        2.0,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "Model C and the sensitivity tables assume 2 (base) is selected."
+    },
+    {
+      "section": "Scenario",
+      "label": "Scenario levers",
+      "values": [
+        "Conservative",
+        "Base",
+        "Aggressive",
+        "In use",
+        null
+      ],
+      "note": null
+    },
+    {
+      "section": "Scenario",
+      "label": "Growth multiplier on new societies",
+      "values": [
+        0.6,
+        1.0,
+        1.5,
+        1,
+        null
+      ],
+      "note": "Same multipliers as v1 Model C for growth"
+    },
+    {
+      "section": "Scenario",
+      "label": "Basket capture multiplier",
+      "values": [
+        0.7,
+        1.0,
+        1.25,
+        1,
+        null
+      ],
+      "note": "Share of each home basket booked through the platform"
+    },
+    {
+      "section": "Scenario",
+      "label": "Change to vendor bulk discount (points)",
+      "values": [
+        -0.04,
+        0.0,
+        0.04,
+        0,
+        null
+      ],
+      "note": "Added to every trade discount"
+    },
+    {
+      "section": "Scenario",
+      "label": "Leakage multiplier",
+      "values": [
+        1.4,
+        1.0,
+        0.7,
+        1,
+        null
+      ],
+      "note": "Repeat jobs lost to off-platform deals"
+    },
+    {
+      "section": "Scenario",
+      "label": "Neighbourhood deal volume multiplier",
+      "values": [
+        0.5,
+        1.0,
+        1.5,
+        1,
+        null
+      ],
+      "note": null
+    },
+    {
+      "section": "Market (Mumbai region and India)",
+      "label": "Registered co-operative housing societies, Maharashtra",
+      "values": [
+        127000.0,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "Free Press Journal, 3 Jul 2026 (about 1.27 lakh; about 33,200 in Brihanmumbai)"
+    },
+    {
+      "section": "Market (Mumbai region and India)",
+      "label": "Share of Maharashtra societies in MMR",
+      "values": [
+        0.7,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "Housing.com (70% of Maharashtra societies are in MMR)"
+    },
+    {
+      "section": "Market (Mumbai region and India)",
+      "label": "Share of MMR societies we can serve (size, type, access)",
+      "values": [
+        0.5,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "[A] Same as v1"
+    },
+    {
+      "section": "Market (Mumbai region and India)",
+      "label": "Flats per target society",
+      "values": [
+        100.0,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "[A] Target 50-150 flats"
+    },
+    {
+      "section": "Market (Mumbai region and India)",
+      "label": "Gated-community households, top-50 Indian cities",
+      "values": [
+        16000000.0,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "Redseer, Gated community consumption report (16 Mn households)"
+    },
+    {
+      "section": "Market (Mumbai region and India)",
+      "label": "Share of those households in the top 8 metros",
+      "values": [
+        0.6,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "[A]"
+    },
+    {
+      "section": "Market (Mumbai region and India)",
+      "label": "India home services market, FY25 (Rs)",
+      "values": [
+        5100000000000.0,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "Outlook Business citing Redseer: Rs 5,100-5,210 billion, mostly unorganised"
+    },
+    {
+      "section": "Market (Mumbai region and India)",
+      "label": "Households in India",
+      "values": [
+        310000000.0,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "Redseer (about 310 Mn)"
+    },
+    {
+      "section": "Adoption",
+      "label": "Share of flats signed up in a society's first 3 months",
+      "values": [
+        0.25,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "v1 stress test: 20-25% in month 1, about 40% by month 3"
+    },
+    {
+      "section": "Adoption",
+      "label": "Share of flats signed up after month 3",
+      "values": [
+        0.45,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "[A] v1 used 50%"
+    },
+    {
+      "section": "Adoption",
+      "label": "Signed-up households active in a month",
+      "values": [
+        0.6,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "[A] Same as v1"
+    },
+    {
+      "section": "Adoption",
+      "label": "Society churn per year",
+      "values": [
+        0.08,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "[A] Committee turnover risk"
+    },
+    {
+      "section": "Adoption",
+      "label": "New societies per month before the raise, months 1-6 (Ashish part-time)",
+      "values": [
+        0.5,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "[A] Same as v1"
+    },
+    {
+      "section": "Adoption",
+      "label": "New societies per month before the raise, after month 6",
+      "values": [
+        1.0,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "[A]"
+    },
+    {
+      "section": "Adoption",
+      "label": "New societies per sales person per month (after the raise)",
+      "values": [
+        2.0,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "[A] Ties growth to sales capacity (v1 stress test)"
+    },
+    {
+      "section": "Adoption",
+      "label": "Sales staff (after the raise)",
+      "values": [
+        1.0,
+        3.0,
+        7.0,
+        14.0,
+        22.0
+      ],
+      "note": "[A] Year 1 applies only after the first raise"
+    },
+    {
+      "section": "Household service basket (see Basket tab for trades)",
+      "label": "Share of the basket booked through the platform (active homes, with coins)",
+      "values": [
+        0.12,
+        0.22,
+        0.3,
+        0.36,
+        0.4
+      ],
+      "note": "[A] Key lever. Coins + reminders + care plans"
+    },
+    {
+      "section": "Household service basket (see Basket tab for trades)",
+      "label": "Same share without coins (for comparison)",
+      "values": [
+        0.06,
+        0.11,
+        0.15,
+        0.18,
+        0.2
+      ],
+      "note": "[A] Half the coin case"
+    },
+    {
+      "section": "Household service basket (see Basket tab for trades)",
+      "label": "Repeat jobs lost to off-platform deals",
+      "values": [
+        0.25,
+        0.2,
+        0.15,
+        0.12,
+        0.1
+      ],
+      "note": "[A] Falls as care plans, tiers and own technicians start"
+    },
+    {
+      "section": "Household service basket (see Basket tab for trades)",
+      "label": "Payment gateway cost (share of cash collected)",
+      "values": [
+        0.02,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "[A]"
+    },
+    {
+      "section": "Household service basket (see Basket tab for trades)",
+      "label": "Extra discount at stage 2 volume tiers (share of list price)",
+      "values": [
+        0.06,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "Concept doc: Rs 600 -> about Rs 550 on a Rs 750 AC service"
+    },
+    {
+      "section": "Household service basket (see Basket tab for trades)",
+      "label": "Share of vendor jobs at stage 2 rates",
+      "values": [
+        0.0,
+        0.15,
+        0.35,
+        0.5,
+        0.5
+      ],
+      "note": "[A] Once vendors pass about 50 jobs a month"
+    },
+    {
+      "section": "Household service basket (see Basket tab for trades)",
+      "label": "Share of eligible jobs done by own technicians (stage 3)",
+      "values": [
+        0.0,
+        0.0,
+        0.1,
+        0.2,
+        0.3
+      ],
+      "note": "[A] Only in clusters past the trigger (70+ jobs a month)"
+    },
+    {
+      "section": "Household service basket (see Basket tab for trades)",
+      "label": "Consumables per own-technician job (Rs)",
+      "values": [
+        50.0,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "Concept doc"
+    },
+    {
+      "section": "Own technicians (stage 3)",
+      "label": "Cost per technician + helper pair per year (Rs)",
+      "values": [
+        500000.0,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "Concept doc estimate: salaries with PF/ESIC 4.2 L + consumables, travel, tools 0.6 L + insurance, supervision 0.2 L. Mumbai AC technician job posts show about Rs 15,000-25,000 a month (jobhai, Dec 2026)"
+    },
+    {
+      "section": "Own technicians (stage 3)",
+      "label": "Jobs per pair per working day",
+      "values": [
+        5.0,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "[A]"
+    },
+    {
+      "section": "Own technicians (stage 3)",
+      "label": "Working days per year",
+      "values": [
+        300.0,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "[A]"
+    },
+    {
+      "section": "Own technicians (stage 3)",
+      "label": "Average utilisation across seasons",
+      "values": [
+        0.8,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "[A] AC demand peaks about March-May; off-season multi-trade work"
+    },
+    {
+      "section": "Building services and neighbourhood deals (see Building tab)",
+      "label": "Share of societies buying building jobs through us",
+      "values": [
+        0.1,
+        0.25,
+        0.35,
+        0.4,
+        0.45
+      ],
+      "note": "[A]"
+    },
+    {
+      "section": "Building services and neighbourhood deals (see Building tab)",
+      "label": "Group deals per society per month",
+      "values": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        3.0
+      ],
+      "note": "[A] Deals start in year 2 (NEXT in Phase 2); manual pilot before that"
+    },
+    {
+      "section": "Building services and neighbourhood deals (see Building tab)",
+      "label": "Average pooled order value per deal (Rs)",
+      "values": [
+        25000.0,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "[A] e.g. 300 kg rice for a building"
+    },
+    {
+      "section": "Building services and neighbourhood deals (see Building tab)",
+      "label": "Platform fee or margin on a pooled order",
+      "values": [
+        0.03,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "[A]"
+    },
+    {
+      "section": "Building services and neighbourhood deals (see Building tab)",
+      "label": "Coordination and delivery cost per deal (Rs)",
+      "values": [
+        250.0,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "[A]"
+    },
+    {
+      "section": "Care plans, premium, partners, sponsored offers, vendors, society fee",
+      "label": "Active homes on an annual care plan",
+      "values": [
+        0.0,
+        0.03,
+        0.08,
+        0.12,
+        0.15
+      ],
+      "note": "[A] NEXT in Phase 2"
+    },
+    {
+      "section": "Care plans, premium, partners, sponsored offers, vendors, society fee",
+      "label": "Care plan price per year (Rs)",
+      "values": [
+        6500.0,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "[A] e.g. AC x2, RO x2, pest control x2"
+    },
+    {
+      "section": "Care plans, premium, partners, sponsored offers, vendors, society fee",
+      "label": "Extra margin from a plan beyond normal bookings (share of price)",
+      "values": [
+        0.08,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "[A] Better rates from upfront, scheduled jobs"
+    },
+    {
+      "section": "Care plans, premium, partners, sponsored offers, vendors, society fee",
+      "label": "Active homes on the household premium plan",
+      "values": [
+        0.0,
+        0.02,
+        0.03,
+        0.04,
+        0.05
+      ],
+      "note": "[A] v1 used 3%"
+    },
+    {
+      "section": "Care plans, premium, partners, sponsored offers, vendors, society fee",
+      "label": "Premium cash per member per year after coins (Rs)",
+      "values": [
+        599.0,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "Rs 799 list; coins can pay up to 25%"
+    },
+    {
+      "section": "Care plans, premium, partners, sponsored offers, vendors, society fee",
+      "label": "Active homes making a partner referral per year",
+      "values": [
+        0.02,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "[A] Same as v1"
+    },
+    {
+      "section": "Care plans, premium, partners, sponsored offers, vendors, society fee",
+      "label": "Partner referral fee (Rs)",
+      "values": [
+        1500.0,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "[A] v1 used Rs 2,500; lowered. Plain referral fee, never a coin rebate on insurance"
+    },
+    {
+      "section": "Care plans, premium, partners, sponsored offers, vendors, society fee",
+      "label": "Vendor- and brand-funded coin offers per active home per year (Rs)",
+      "values": [
+        0.0,
+        10.0,
+        20.0,
+        30.0,
+        40.0
+      ],
+      "note": "[A] Labelled offers only, matched to the home (ad-free rule)"
+    },
+    {
+      "section": "Care plans, premium, partners, sponsored offers, vendors, society fee",
+      "label": "Vendors per society",
+      "values": [
+        10.0,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "Same as v1"
+    },
+    {
+      "section": "Care plans, premium, partners, sponsored offers, vendors, society fee",
+      "label": "Societies sharing each vendor",
+      "values": [
+        4.0,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "Same as v1"
+    },
+    {
+      "section": "Care plans, premium, partners, sponsored offers, vendors, society fee",
+      "label": "Vendors on the subscription plan",
+      "values": [
+        0.1,
+        0.12,
+        0.15,
+        0.15,
+        0.15
+      ],
+      "note": "v1 stress test: 10-15% until bookings are proven"
+    },
+    {
+      "section": "Care plans, premium, partners, sponsored offers, vendors, society fee",
+      "label": "Vendor subscription per month (Rs)",
+      "values": [
+        499.0,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "Same as v1"
+    },
+    {
+      "section": "Care plans, premium, partners, sponsored offers, vendors, society fee",
+      "label": "Society fee per flat per month (Rs), from month 13",
+      "values": [
+        4.0,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "Same as v1"
+    },
+    {
+      "section": "Care plans, premium, partners, sponsored offers, vendors, society fee",
+      "label": "Societies paying the society fee",
+      "values": [
+        0.5,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "Same as v1"
+    },
+    {
+      "section": "HouseCoins",
+      "label": "Coins per home at full setup",
+      "values": [
+        1500.0,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "Concept doc"
+    },
+    {
+      "section": "HouseCoins",
+      "label": "Share of new homes completing setup",
+      "values": [
+        0.7,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "[A]"
+    },
+    {
+      "section": "HouseCoins",
+      "label": "Coins earned per active home per month after setup",
+      "values": [
+        90.0,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "Phase 2: dues 50, tasks, reviews (about 70-120)"
+    },
+    {
+      "section": "HouseCoins",
+      "label": "Share of unspent coins expiring each year (breakage)",
+      "values": [
+        0.3,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "[A] Coins expire 12 months after earning"
+    },
+    {
+      "section": "Costs and funding",
+      "label": "Founder capital (Rs)",
+      "values": [
+        1000000.0,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "Same as v1 (Rs 5-15 lakh range)"
+    },
+    {
+      "section": "Costs and funding",
+      "label": "Tools, cloud, AI, WhatsApp, legal and CA per month (Rs)",
+      "values": [
+        44000.0,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "v1 Costs tab: about Rs 44,000 a month before the raise"
+    },
+    {
+      "section": "Costs and funding",
+      "label": "Serving cost per signed-up home per month (Rs)",
+      "values": [
+        3.0,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "Same as v1"
+    },
+    {
+      "section": "Costs and funding",
+      "label": "Cost to onboard a society before the raise (Rs)",
+      "values": [
+        8000.0,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "Same as v1"
+    },
+    {
+      "section": "Costs and funding",
+      "label": "Cost to onboard a society after the raise (Rs)",
+      "values": [
+        33000.0,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "v1: 8,000 + 25,000 sales"
+    },
+    {
+      "section": "Costs and funding",
+      "label": "Extra cost per household onboarded (demo day, WhatsApp drive) (Rs)",
+      "values": [
+        100.0,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "[A]"
+    },
+    {
+      "section": "Costs and funding",
+      "label": "Team and marketing per month after the first raise (Rs)",
+      "values": [
+        600000.0,
+        1200000.0,
+        2500000.0,
+        4500000.0,
+        7000000.0
+      ],
+      "note": "[A] Lower than v1 (Rs 18 L a month in year 1) because the first cheque is smaller"
+    },
+    {
+      "section": "Costs and funding",
+      "label": "First cheque (Rs)",
+      "values": [
+        15000000.0,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "v1 stress test: Rs 1-2 crore after pilot 1"
+    },
+    {
+      "section": "Costs and funding",
+      "label": "First cheque arrives in month",
+      "values": [
+        7.0,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "[A]"
+    },
+    {
+      "section": "Costs and funding",
+      "label": "Second round (Rs)",
+      "values": [
+        60000000.0,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "[A] Rs 4-6 crore+ after 5-10 societies and repeat bookings"
+    },
+    {
+      "section": "Costs and funding",
+      "label": "Second round arrives in month",
+      "values": [
+        16.0,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "[A]"
+    },
+    {
+      "section": "Costs and funding",
+      "label": "v1 revenue per signed-up household per year, year 3 (Rs)",
+      "values": [
+        218.0,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "v1 Phase 3 summary"
+    }
+  ],
+  "basket": [
+    {
+      "trade": "AC service (all ACs in the home)",
+      "list_price": 750.0,
+      "jobs_per_year": 3.0,
+      "bulk_discount": 0.2,
+      "coin_cap": 0.1,
+      "own_tech": 1.0,
+      "m1": 61.5,
+      "m2": 106.5,
+      "m3": 611.5
+    },
+    {
+      "trade": "RO / water purifier service",
+      "list_price": 500.0,
+      "jobs_per_year": 1.5,
+      "bulk_discount": 0.2,
+      "coin_cap": 0.1,
+      "own_tech": 1.0,
+      "m1": 41,
+      "m2": 71,
+      "m3": 391
+    },
+    {
+      "trade": "Pest control (apartment)",
+      "list_price": 1500.0,
+      "jobs_per_year": 2.0,
+      "bulk_discount": 0.25,
+      "coin_cap": 0.12,
+      "own_tech": 0.0,
+      "m1": 168.6,
+      "m2": 258.6,
+      "m3": 1243.6
+    },
+    {
+      "trade": "Deep cleaning (full home)",
+      "list_price": 4000.0,
+      "jobs_per_year": 0.5,
+      "bulk_discount": 0.25,
+      "coin_cap": 0.12,
+      "own_tech": 0.0,
+      "m1": 449.6,
+      "m2": 689.6,
+      "m3": 3399.6
+    },
+    {
+      "trade": "Bathroom / kitchen cleaning",
+      "list_price": 1200.0,
+      "jobs_per_year": 1.0,
+      "bulk_discount": 0.25,
+      "coin_cap": 0.12,
+      "own_tech": 0.0,
+      "m1": 134.88,
+      "m2": 206.88,
+      "m3": 984.88
+    },
+    {
+      "trade": "Chimney service",
+      "list_price": 900.0,
+      "jobs_per_year": 0.7,
+      "bulk_discount": 0.2,
+      "coin_cap": 0.1,
+      "own_tech": 1.0,
+      "m1": 73.8,
+      "m2": 127.8,
+      "m3": 743.8
+    },
+    {
+      "trade": "Washing machine service",
+      "list_price": 600.0,
+      "jobs_per_year": 0.5,
+      "bulk_discount": 0.2,
+      "coin_cap": 0.1,
+      "own_tech": 1.0,
+      "m1": 49.2,
+      "m2": 85.2,
+      "m3": 479.2
+    },
+    {
+      "trade": "Geyser service",
+      "list_price": 500.0,
+      "jobs_per_year": 0.5,
+      "bulk_discount": 0.2,
+      "coin_cap": 0.1,
+      "own_tech": 1.0,
+      "m1": 41,
+      "m2": 71,
+      "m3": 391
+    },
+    {
+      "trade": "Plumbing and electrical visits",
+      "list_price": 350.0,
+      "jobs_per_year": 4.0,
+      "bulk_discount": 0.12,
+      "coin_cap": 0.05,
+      "own_tech": 0.0,
+      "m1": 17.85,
+      "m2": 38.85,
+      "m3": 275.85
+    },
+    {
+      "trade": "Carpentry",
+      "list_price": 600.0,
+      "jobs_per_year": 0.8,
+      "bulk_discount": 0.12,
+      "coin_cap": 0.05,
+      "own_tech": 0.0,
+      "m1": 30.6,
+      "m2": 66.6,
+      "m3": 508.6
+    },
+    {
+      "trade": "Painting (repaint about every 8 years)",
+      "list_price": 40000.0,
+      "jobs_per_year": 0.12,
+      "bulk_discount": 0.15,
+      "coin_cap": 0.02,
+      "own_tech": 0.0,
+      "m1": 4416,
+      "m2": 6816,
+      "m3": 38366
+    }
+  ],
+  "building": [
+    {
+      "job": "Water tank cleaning",
+      "price": 9000.0,
+      "jobs_per_year": 2.0,
+      "margin": 0.2,
+      "margin_per_society": 3600
+    },
+    {
+      "job": "Common-area pest control",
+      "price": 6000.0,
+      "jobs_per_year": 4.0,
+      "margin": 0.2,
+      "margin_per_society": 4800
+    },
+    {
+      "job": "Lift and pump AMC (referral share)",
+      "price": 60000.0,
+      "jobs_per_year": 1.0,
+      "margin": 0.05,
+      "margin_per_society": 3000
+    },
+    {
+      "job": "Fire-safety and CCTV AMC (referral share)",
+      "price": 40000.0,
+      "jobs_per_year": 1.0,
+      "margin": 0.05,
+      "margin_per_society": 2000
+    },
+    {
+      "job": "Painting and waterproofing (every ~8 years)",
+      "price": 600000.0,
+      "jobs_per_year": 0.12,
+      "margin": 0.05,
+      "margin_per_society": 3600
+    },
+    {
+      "job": "Garden upkeep and drain cleaning",
+      "price": 3000.0,
+      "jobs_per_year": 6.0,
+      "margin": 0.15,
+      "margin_per_society": 2700
+    }
+  ]
+}

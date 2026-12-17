@@ -1,60 +1,12 @@
 {
   "created_by": "seed-market",
   "generated": "2026-12-17",
-  "method": "top-down TAM, bottom-up SAM, SOM 0.77% of SAM in 3 years",
-  "tam": 192000000000,
-  "sam": 53340000000,
-  "som": 410718000,
+  "method": "top-down TAM, bottom-up SAM, SOM 0.7357% of SAM in 5 years",
+  "tam": 454080000000,
+  "sam": 126149100000,
+  "som": 928078929,
   "currency": "INR",
   "inputs": [
-    {
-      "name": "households living in gated communities, India's top 50 cities",
-      "value": 16000000,
-      "unit": "count",
-      "source": "Redseer, India's gated communities are becoming the next high-value consumer clusters, 2026 (redseer.com/digests/indias-gated-communities-are-becoming-the-next-high-value-consumer-clusters/)",
-      "kind": "publication",
-      "level": "tam"
-    },
-    {
-      "name": "share that buy paid home services",
-      "value": 100,
-      "unit": "%",
-      "source": "assumption: every gated household pays for some servicing (AC, RO, pest control, repairs) each year; check in the 100-household survey",
-      "kind": "assumption",
-      "level": "tam"
-    },
-    {
-      "name": "home-service spend per household a year",
-      "value": 12000,
-      "unit": "INR a year",
-      "source": "assumption: 6 paid jobs a year at Rs 2,000 each, the order value from Urban Company Mumbai price pages (Phase 3 source S17); check in the survey",
-      "kind": "assumption",
-      "level": "tam"
-    },
-    {
-      "name": "flats in serviceable Mumbai-region societies",
-      "value": 4445000,
-      "unit": "count",
-      "source": "1,27,000 Maharashtra societies (Free Press Journal, freepressjournal.in/mumbai/maharashtra-notifies-new-co-operative-housing-society-rules-bringing-dedicated-legal-framework) x 70% in MMR (Housing.com) x 50% serviceable (assumption: 30+ flats and an active committee) x 100 flats (assumption: founders' 50-150 flat target)",
-      "kind": "publication",
-      "level": "sam"
-    },
-    {
-      "name": "home-service jobs a year per customer",
-      "value": 6,
-      "unit": "per year",
-      "source": "assumption: 6 paid home-service jobs a year per flat, the same as the TAM; check in the survey",
-      "kind": "assumption",
-      "level": "sam"
-    },
-    {
-      "name": "price per home-service job",
-      "value": 2000,
-      "unit": "INR",
-      "source": "Urban Company Mumbai price pages, average order value Rs 2,000 (Phase 3 source S17)",
-      "kind": "publication",
-      "level": "sam"
-    },
     {
       "name": "India high-frequency home services market, FY26",
       "value": 40000000000,
@@ -78,6 +30,54 @@
       "source": "Free Press Journal: about 1.27 lakh registered, including about 33,200 in Brihanmumbai (freepressjournal.in/mumbai/maharashtra-notifies-new-co-operative-housing-society-rules-bringing-dedicated-legal-framework)",
       "kind": "publication",
       "level": "context"
+    },
+    {
+      "name": "gated-community households, top 50 Indian cities",
+      "value": 16000000,
+      "unit": "count",
+      "source": "Redseer, Gated community $500B consumption story, 2026 (redseer.com/reports/gated-community-500b-consumption-story-in-2026/)",
+      "kind": "publication",
+      "level": "tam"
+    },
+    {
+      "name": "share with a capturable home basket",
+      "value": 100,
+      "unit": "%",
+      "source": "assumption: every gated home buys servicing, building jobs and staples each year; Phase 3 v2 Model B",
+      "kind": "assumption",
+      "level": "tam"
+    },
+    {
+      "name": "capturable spend per home a year (11-trade basket Rs 17,060 + building Rs 2,320 + pooled staples Rs 9,000)",
+      "value": 28380,
+      "unit": "INR a year",
+      "source": "assumption: Phase 3 v2 Basket and Building tabs, list prices anchored on Urban Company Mumbai rate cards (Dec 2026)",
+      "kind": "assumption",
+      "level": "tam"
+    },
+    {
+      "name": "serviceable flats, Mumbai region (1.27 lakh societies x 70% MMR x 50% serviceable x 100 flats)",
+      "value": 4445000,
+      "unit": "count",
+      "source": "Free Press Journal 3 Jul 2026 (1.27 lakh societies) and Housing.com (70% in MMR); 50% serviceable and 100 flats per society are assumptions to test in the pilot",
+      "kind": "publication",
+      "level": "sam"
+    },
+    {
+      "name": "home-years a year per customer",
+      "value": 1,
+      "unit": "per year",
+      "source": "assumption: the capturable basket is counted once a year",
+      "kind": "assumption",
+      "level": "sam"
+    },
+    {
+      "name": "price per home-year",
+      "value": 28380,
+      "unit": "INR",
+      "source": "assumption: Phase 3 v2 capturable spend per home a year",
+      "kind": "assumption",
+      "level": "sam"
     }
   ],
   "notes": [],
@@ -86,11 +86,11 @@
     "sam": "bottom-up"
   },
   "formulas": {
-    "tam": "16,000,000 households living in gated communities, India's top 50 cities x 100% x INR 12,000 = INR 192,000,000,000",
-    "sam": "4,445,000 flats in serviceable Mumbai-region societies x 6 home-service jobs a year x INR 2,000 = INR 53,340,000,000",
-    "som": "0.77% of SAM INR 53,340,000,000 = INR 410,718,000"
+    "tam": "16,000,000 gated-community households, top 50 Indian cities x 100% x INR 28,380 = INR 454,080,000,000",
+    "sam": "4,445,000 serviceable flats, Mumbai region (1.27 lakh societies x 70% MMR x 50% serviceable x 100 flats) x 1 home-years a year x INR 28,380 = INR 126,149,100,000",
+    "som": "0.7357% of SAM INR 126,149,100,000 = INR 928,078,929"
   },
-  "som_share_pct": 0.77,
-  "som_years": 3,
-  "som_reason": "341 societies by month 36 in the base-case model cover about 34,091 flats, 0.77% of serviceable Mumbai-region flats; families join because their committee moves complaints, notices and dues onto the app, then book vendors from reminders. This is the home-service spend of homes on the platform, not ResponsibilityHub revenue, which takes only part of it."
+  "som_share_pct": 0.7357,
+  "som_years": 5,
+  "som_reason": "Phase 3 v2 base case: about 1,000 societies and 43,000 signed-up homes by month 60 put Rs 92.8 crore of GMV a year through the platform, won one committee at a time by field sales in the Mumbai region"
 }
