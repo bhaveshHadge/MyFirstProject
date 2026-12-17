@@ -1,0 +1,4513 @@
+{
+  "app_id": "com.threefiveeight.adda",
+  "name": "ADDA",
+  "app_name": "ADDA - The Community Super App",
+  "rating": 4.7,
+  "ratings": 46234,
+  "store": "Google Play",
+  "country": "in",
+  "fetched": "2026-12-17",
+  "source": "https://play.google.com/store/apps/details?id=com.threefiveeight.adda&hl=en_IN&gl=IN (the 500 newest English reviews)",
+  "reviews": [
+    {
+      "id": "3d265481-7876-40f5-a3e7-093a67c3d1e9",
+      "date": "2026-12-09",
+      "updated": "2026-12-09",
+      "stars": 5,
+      "title": "",
+      "text": "Good",
+      "version": "11.8.1"
+    },
+    {
+      "id": "2da5df46-740d-4cf2-8d68-b9668a16e42f",
+      "date": "2026-12-09",
+      "updated": "2026-12-09",
+      "stars": 5,
+      "title": "",
+      "text": "adda is very easy to operate n very useful app.",
+      "version": "11.8.1"
+    },
+    {
+      "id": "8a87e78b-27f3-4e40-98be-5b0e0b9a002a",
+      "date": "2026-12-09",
+      "updated": "2026-12-09",
+      "stars": 5,
+      "title": "",
+      "text": "simply Superb",
+      "version": "11.8.1"
+    },
+    {
+      "id": "0d330ea1-8395-4eb5-ad67-abf778cae9dc",
+      "date": "2026-12-04",
+      "updated": "2026-12-04",
+      "stars": 1,
+      "title": "",
+      "text": "while logging in, it asks for otp ( doesnt autofill from sms ) but when i toggle windows to get the otp - app restarts from 1st step and asks mh phone number again. pls fix the bug",
+      "version": "11.7.3"
+    },
+    {
+      "id": "b25f1b50-8a05-4092-935b-2e8a413cf7aa",
+      "date": "2026-12-03",
+      "updated": "2026-12-03",
+      "stars": 1,
+      "title": "",
+      "text": "As we use app more things start vanishing from the app.",
+      "version": "11.7.3"
+    },
+    {
+      "id": "e6846c99-1c70-4a49-814b-f02665cc21b5",
+      "date": "2026-12-01",
+      "updated": "2026-12-01",
+      "stars": 1,
+      "title": "",
+      "text": "payment transaction getting cancelled",
+      "version": "11.7.2"
+    },
+    {
+      "id": "48cd7918-41e3-4e15-9d60-7cd2db8295fe",
+      "date": "2026-11-29",
+      "updated": "2026-11-29",
+      "stars": 1,
+      "title": "",
+      "text": "late payment charges are to high. don't use service for your association or society",
+      "version": "11.7.3"
+    },
+    {
+      "id": "cc63422a-1e90-42af-96c7-40ed5bf9e5df",
+      "date": "2026-11-27",
+      "updated": "2026-11-27",
+      "stars": 5,
+      "title": "",
+      "text": "best",
+      "version": "11.7.3"
+    },
+    {
+      "id": "39ec0a32-d3d8-4f4a-8ebf-03ca2051113a",
+      "date": "2026-11-26",
+      "updated": "2026-11-26",
+      "stars": 1,
+      "title": "",
+      "text": "Not a user friendly app, I would not recommend it. It doesn't have the option to go back or cancel once you land on the payment page. This merchant doesn't show the option to pay via Rupay Credit Card, which is bothersome. The app did hit me many times with an app crash.",
+      "version": null
+    },
+    {
+      "id": "a8b40945-59a0-4de7-b871-4af51a9c9f34",
+      "date": "2026-11-21",
+      "updated": "2026-11-21",
+      "stars": 5,
+      "title": "",
+      "text": "Absolutely seamless. Loved it. This is what we want. Thanks.",
+      "version": "11.7.2"
+    },
+    {
+      "id": "41ca6254-ac46-4918-8b4f-057fae047913",
+      "date": "2026-11-21",
+      "updated": "2026-11-21",
+      "stars": 1,
+      "title": "",
+      "text": "payment dues notification not received in time",
+      "version": "11.7.2"
+    },
+    {
+      "id": "2d3a49d1-b22a-441e-8f81-2bd729cfbe53",
+      "date": "2026-11-20",
+      "updated": "2026-11-20",
+      "stars": 5,
+      "title": "",
+      "text": "Nice",
+      "version": "11.7.2"
+    },
+    {
+      "id": "b0f2d7fb-87c3-40f5-9cb0-79b5ebf98fa5",
+      "date": "2026-11-19",
+      "updated": "2026-11-19",
+      "stars": 5,
+      "title": "",
+      "text": "Good",
+      "version": "11.7.2"
+    },
+    {
+      "id": "9ef0177e-351b-4b77-9137-272ddaeaa344",
+      "date": "2026-11-16",
+      "updated": "2026-11-16",
+      "stars": 1,
+      "title": "",
+      "text": "not able to vote others",
+      "version": "11.7.2"
+    },
+    {
+      "id": "f8f4c91a-a37f-449d-b497-74bc45d836f3",
+      "date": "2026-11-13",
+      "updated": "2026-11-13",
+      "stars": 5,
+      "title": "",
+      "text": "its good",
+      "version": "11.7.2"
+    },
+    {
+      "id": "d470bd15-7612-4513-b17b-3a93bf86e79c",
+      "date": "2026-11-09",
+      "updated": "2026-11-09",
+      "stars": 1,
+      "title": "",
+      "text": "keeps crashing. doesn't show the apartment. shows invalid inputs. and doesn't support qr code payment for upi. worst app",
+      "version": "11.7.2"
+    },
+    {
+      "id": "ed2d4e30-a694-48a7-9103-81db7f9e4b2a",
+      "date": "2026-11-07",
+      "updated": "2026-11-07",
+      "stars": 4,
+      "title": "",
+      "text": "good",
+      "version": "11.7.2"
+    },
+    {
+      "id": "ebf6fb76-a368-4b18-9ce2-be3851a3669b",
+      "date": "2026-11-07",
+      "updated": "2026-11-07",
+      "stars": 1,
+      "title": "",
+      "text": "The application logs out unexpectedly, and once logged out, notifications are no longer received. As a critical function of this application is to provide alerts when visitors are at the gates, the frequent and erratic logoffs prevent it from performing this essential task effectively.",
+      "version": "11.7.2"
+    },
+    {
+      "id": "2eb65f6d-eee5-403f-bd17-e7b3fe1a48d4",
+      "date": "2026-11-05",
+      "updated": "2026-11-05",
+      "stars": 1,
+      "title": "",
+      "text": "upi payment not working",
+      "version": null
+    },
+    {
+      "id": "83b55304-8718-4753-81ec-695b2d32b469",
+      "date": "2026-11-04",
+      "updated": "2026-11-04",
+      "stars": 5,
+      "title": "",
+      "text": "I'm not getting sound when notification come",
+      "version": "11.7.2"
+    },
+    {
+      "id": "e001090d-4070-446b-8bbd-35390c7d3fcc",
+      "date": "2026-11-04",
+      "updated": "2026-11-04",
+      "stars": 3,
+      "title": "",
+      "text": "👍",
+      "version": "11.7.2"
+    },
+    {
+      "id": "b1b127a2-2d5b-43a5-bc13-80c472f9c234",
+      "date": "2026-11-03",
+      "updated": "2026-11-03",
+      "stars": 5,
+      "title": "",
+      "text": "good 👍",
+      "version": "11.7.2"
+    },
+    {
+      "id": "3fc03f23-2b98-48e5-8d85-295c07536c7e",
+      "date": "2026-11-03",
+      "updated": "2026-11-03",
+      "stars": 5,
+      "title": "",
+      "text": "it is easy to use.",
+      "version": "11.7.2"
+    },
+    {
+      "id": "e613467c-22a0-4454-8990-66f1d5011ced",
+      "date": "2026-10-31",
+      "updated": "2026-10-31",
+      "stars": 5,
+      "title": "",
+      "text": "good",
+      "version": "11.7.2"
+    },
+    {
+      "id": "ae4c0d57-3b48-4db0-8e3e-ea5390e0a3f3",
+      "date": "2026-10-24",
+      "updated": "2026-10-24",
+      "stars": 1,
+      "title": "",
+      "text": "amex card is not enabled",
+      "version": "11.7.1"
+    },
+    {
+      "id": "4e6b4525-748f-4b4b-9d99-6cd7741d3464",
+      "date": "2026-10-21",
+      "updated": "2026-10-21",
+      "stars": 5,
+      "title": "",
+      "text": "great exp",
+      "version": "11.7.1"
+    },
+    {
+      "id": "3e1bfeb2-698a-4a81-a1d9-c64a13ed4977",
+      "date": "2026-10-21",
+      "updated": "2026-10-21",
+      "stars": 5,
+      "title": "",
+      "text": "good service",
+      "version": "11.7.1"
+    },
+    {
+      "id": "0c9f21ad-1455-4127-8c09-c6d67445f030",
+      "date": "2026-10-17",
+      "updated": "2026-10-17",
+      "stars": 4,
+      "title": "",
+      "text": "good",
+      "version": "11.7.1"
+    },
+    {
+      "id": "42eebaa6-23ec-4ade-b735-63e059bd3364",
+      "date": "2026-10-16",
+      "updated": "2026-10-16",
+      "stars": 5,
+      "title": "",
+      "text": "very nice 👌",
+      "version": null
+    },
+    {
+      "id": "f603a4a3-3ea1-4b9e-aec5-b386d46ec0f0",
+      "date": "2026-10-14",
+      "updated": "2026-10-14",
+      "stars": 5,
+      "title": "",
+      "text": "super app easy to use",
+      "version": "11.7.1"
+    },
+    {
+      "id": "90cb55b3-9901-491c-94fe-8fd8403acba0",
+      "date": "2026-10-13",
+      "updated": "2026-10-13",
+      "stars": 5,
+      "title": "",
+      "text": "Excellent",
+      "version": "11.7.1"
+    },
+    {
+      "id": "05bb9348-96b0-4641-8dd4-8798df9928b0",
+      "date": "2026-10-13",
+      "updated": "2026-10-13",
+      "stars": 1,
+      "title": "",
+      "text": "no offers and discounts and too much fees on other payments ,compare to other apps.",
+      "version": "11.7.1"
+    },
+    {
+      "id": "3aee7a0d-136c-422a-9e1e-90295391c3da",
+      "date": "2026-10-12",
+      "updated": "2026-10-12",
+      "stars": 4,
+      "title": "",
+      "text": "Feature Suggestion - Enable Surprise Delivery option like it's there in mygate, to help preapprove delivery for any existing family member in order to give them a suprise gift.",
+      "version": "11.7.1"
+    },
+    {
+      "id": "74c85f37-70d5-46fb-a850-c5a681368063",
+      "date": "2026-10-12",
+      "updated": "2026-10-12",
+      "stars": 5,
+      "title": "",
+      "text": "maintenance",
+      "version": "11.7.1"
+    },
+    {
+      "id": "1320ba73-d0b1-4cd8-bf8e-80a82da921e9",
+      "date": "2026-10-09",
+      "updated": "2026-10-09",
+      "stars": 5,
+      "title": "",
+      "text": "Excellent.",
+      "version": "11.7.1"
+    },
+    {
+      "id": "e2edc8f0-4c63-4b3e-b5c2-a9c79d4c56e9",
+      "date": "2026-10-09",
+      "updated": "2026-10-09",
+      "stars": 5,
+      "title": "",
+      "text": "good",
+      "version": "11.7.1"
+    },
+    {
+      "id": "0df3b9ed-122a-44c8-8e10-120fee31ff6b",
+      "date": "2026-10-09",
+      "updated": "2026-10-09",
+      "stars": 5,
+      "title": "",
+      "text": "good",
+      "version": "11.7.1"
+    },
+    {
+      "id": "3cf059fd-9c34-4983-9f24-c4f97ff9d6ff",
+      "date": "2026-10-07",
+      "updated": "2026-10-07",
+      "stars": 1,
+      "title": "",
+      "text": "late payment addedcwhere as i have paid prior",
+      "version": "11.7.1"
+    },
+    {
+      "id": "811b9c40-6ead-4a1f-9e61-f63afb2ed587",
+      "date": "2026-10-07",
+      "updated": "2026-10-07",
+      "stars": 5,
+      "title": "",
+      "text": "Very nice",
+      "version": "11.7.1"
+    },
+    {
+      "id": "578cd009-e0ad-4cb5-b346-537dbb36f072",
+      "date": "2026-10-06",
+      "updated": "2026-10-06",
+      "stars": 1,
+      "title": "",
+      "text": "no reminder to pay",
+      "version": "11.7.1"
+    },
+    {
+      "id": "9b171c72-49f9-4377-874b-93dd99be3dd6",
+      "date": "2026-10-04",
+      "updated": "2026-10-04",
+      "stars": 5,
+      "title": "",
+      "text": "good",
+      "version": "11.6.1"
+    },
+    {
+      "id": "1353fc1e-230f-4c5a-b7cf-a19e7cec8334",
+      "date": "2026-10-04",
+      "updated": "2026-10-04",
+      "stars": 2,
+      "title": "",
+      "text": "it's not user friendly. searches etc are difficult. seeing my own posts is difficult. I love the whole concept and the idea though.",
+      "version": "11.6.1"
+    },
+    {
+      "id": "2de64738-da4e-4733-930d-40f359c9037a",
+      "date": "2026-10-04",
+      "updated": "2026-10-04",
+      "stars": 5,
+      "title": "",
+      "text": "👍",
+      "version": "11.6.1"
+    },
+    {
+      "id": "625c0c32-1edf-46a3-9992-584cfab21c8c",
+      "date": "2026-10-03",
+      "updated": "2026-10-03",
+      "stars": 5,
+      "title": "",
+      "text": "super",
+      "version": "11.6.1"
+    },
+    {
+      "id": "52c4b1b5-4e22-43e3-b18c-85f041492212",
+      "date": "2026-10-02",
+      "updated": "2026-10-02",
+      "stars": 2,
+      "title": "",
+      "text": "worse app for society , don't know how sales guy fool communities to buy this. this app is such an annoyance. if the app is on two devices then it would keep on ringing both even if one approves it and even that notification wouldn't have option to approve or bypass easily which means approval status recieved but dumb devs didn't had common sense to stop ringing and no, I would not reply separately over some email id since concern is precisely mentioned here and not needed to be repeated again",
+      "version": "11.6.1"
+    },
+    {
+      "id": "853e7956-5426-4fc0-9ef2-104e312b5883",
+      "date": "2026-10-02",
+      "updated": "2026-10-02",
+      "stars": 2,
+      "title": "",
+      "text": "Editing my review to provide more detail: The UI is good but it's laggy most of the time and takes a lot of time to open or doesn't open most of the time. Once we make a post or add a comment, and if we try to edit it - it's quite glictchy. I suggest the testing to be more effectively and covering more cases for the overall app experience.",
+      "version": "11.6.1"
+    },
+    {
+      "id": "7f93f058-2f0f-4314-b51e-a86d5a46d9e2",
+      "date": "2026-10-02",
+      "updated": "2026-10-02",
+      "stars": 5,
+      "title": "",
+      "text": "good",
+      "version": "11.6.1"
+    },
+    {
+      "id": "d140423b-8d67-4923-b57b-755bf4eed66f",
+      "date": "2026-10-01",
+      "updated": "2026-10-01",
+      "stars": 4,
+      "title": "",
+      "text": "why am I getting silent notifications for visitors. test notifications are with loud ringtone but with actual visitors its silent so many a times I miss approvals and get IVR call",
+      "version": "11.6.1"
+    },
+    {
+      "id": "8b9233c2-ee69-4848-9fc1-4e03dc0f5c50",
+      "date": "2026-09-20",
+      "updated": "2026-09-20",
+      "stars": 5,
+      "title": "",
+      "text": "good",
+      "version": "11.5.1"
+    },
+    {
+      "id": "d5cf5430-11f5-4bbb-b762-a3663e691b59",
+      "date": "2026-09-19",
+      "updated": "2026-09-19",
+      "stars": 1,
+      "title": "",
+      "text": "there is some glitch the visitor comes in the morning and notifications come late night. we miss important delivery due to auto rejection of not approved",
+      "version": "11.5.1"
+    },
+    {
+      "id": "c381dac8-a1fc-479b-a4b1-5913e66b5821",
+      "date": "2026-09-17",
+      "updated": "2026-09-17",
+      "stars": 5,
+      "title": "",
+      "text": "excellent",
+      "version": "11.5.1"
+    },
+    {
+      "id": "bbe1a66b-7fca-4a9b-8dd1-3c49b7236a2d",
+      "date": "2026-09-16",
+      "updated": "2026-09-16",
+      "stars": 4,
+      "title": "",
+      "text": "Please make text in community posts selectable. It is not possible to copy a phone number from a community post. Many such improvements can be made to the app UX.",
+      "version": "11.5.1"
+    },
+    {
+      "id": "db78f011-dd00-4353-8f95-01faebe6a116",
+      "date": "2026-09-16",
+      "updated": "2026-09-16",
+      "stars": 1,
+      "title": "",
+      "text": "It doesn't accept UPI payment via Rupay CC which is sad since for many users it is a convenient payment option. I hope this organisation cares more about customer convenience than bothering about credit line MDR charges at the merchant end. Plus, the customer service of Adda is worse, they don't follow SLA and respond to customers with false assurance.",
+      "version": "11.5.1"
+    },
+    {
+      "id": "ce96c76b-b63e-4f3e-aadd-e6e3cb5ad5b1",
+      "date": "2026-09-14",
+      "updated": "2026-09-14",
+      "stars": 5,
+      "title": "",
+      "text": "very good",
+      "version": "11.5.1"
+    },
+    {
+      "id": "4a326154-74ae-496f-b385-3bb9229143d8",
+      "date": "2026-09-12",
+      "updated": "2026-09-12",
+      "stars": 2,
+      "title": "",
+      "text": "some glitches in your payment software",
+      "version": "11.5.1"
+    },
+    {
+      "id": "7fc4a386-5272-4580-875c-bed5693ea099",
+      "date": "2026-09-12",
+      "updated": "2026-09-12",
+      "stars": 5,
+      "title": "",
+      "text": "user friendly , best app.",
+      "version": "11.5.1"
+    },
+    {
+      "id": "b63cafa7-b97e-4c57-bece-e4ba1a1601d9",
+      "date": "2026-09-12",
+      "updated": "2026-09-12",
+      "stars": 2,
+      "title": "",
+      "text": "people in the community are able to hack the system to block their favourite slots of the facilities. ADDA team must fix it by using captcha or something else.",
+      "version": "11.5.1"
+    },
+    {
+      "id": "992c260a-0cf5-4ebb-a99e-152b079d7b42",
+      "date": "2026-09-10",
+      "updated": "2026-09-10",
+      "stars": 5,
+      "title": "",
+      "text": "very good app, fast and user friendly",
+      "version": null
+    },
+    {
+      "id": "a1f1f513-9773-4010-b6e3-b3350c757b09",
+      "date": "2026-09-08",
+      "updated": "2026-09-08",
+      "stars": 5,
+      "title": "",
+      "text": "improved",
+      "version": "11.5.1"
+    },
+    {
+      "id": "38fde902-ae85-43b9-a4ed-8f8b09046a1b",
+      "date": "2026-09-07",
+      "updated": "2026-09-07",
+      "stars": 5,
+      "title": "",
+      "text": "Excellent app",
+      "version": "11.5.1"
+    },
+    {
+      "id": "19de6b89-45ac-4a70-93e5-11992de99ee8",
+      "date": "2026-09-04",
+      "updated": "2026-09-04",
+      "stars": 5,
+      "title": "",
+      "text": "ok",
+      "version": "11.5.1"
+    },
+    {
+      "id": "f305d922-7415-4cda-bcb0-777e25262aed",
+      "date": "2026-09-01",
+      "updated": "2026-09-01",
+      "stars": 1,
+      "title": "",
+      "text": "This app is not user friendly",
+      "version": "11.4.1"
+    },
+    {
+      "id": "cd6717c3-6356-497c-abe3-b24e62fc5146",
+      "date": "2026-08-29",
+      "updated": "2026-08-29",
+      "stars": 1,
+      "title": "",
+      "text": "Not getting approvals for Gate Entry. Kindly resolve the issue.",
+      "version": "11.4.1"
+    },
+    {
+      "id": "d381def1-9d53-4106-bc92-040e5cdf817a",
+      "date": "2026-08-23",
+      "updated": "2026-08-23",
+      "stars": 5,
+      "title": "",
+      "text": "great app, easy navigation, ease of payment processing. I liked it",
+      "version": "11.4.1"
+    },
+    {
+      "id": "748706b4-9534-4aac-be32-90f8ce31d3ef",
+      "date": "2026-08-20",
+      "updated": "2026-08-20",
+      "stars": 5,
+      "title": "",
+      "text": "Easy to use, navigate and make pymts.",
+      "version": "11.4.1"
+    },
+    {
+      "id": "3eb22d94-8425-47d5-b7d8-d363b329a151",
+      "date": "2026-08-18",
+      "updated": "2026-08-18",
+      "stars": 5,
+      "title": "",
+      "text": "why advertisement are showing on this app, If we are paying monthly subscriptions.",
+      "version": "11.4.1"
+    },
+    {
+      "id": "905718ab-6ff0-4fdc-b43a-b3abeb3072f9",
+      "date": "2026-08-13",
+      "updated": "2026-08-13",
+      "stars": 4,
+      "title": "",
+      "text": "reacharge charge extra",
+      "version": "11.4.1"
+    },
+    {
+      "id": "2ca4b2a9-e1d6-4825-b6f6-c0b82fc5cf2d",
+      "date": "2026-08-13",
+      "updated": "2026-08-13",
+      "stars": 5,
+      "title": "",
+      "text": "excellent feedback and fast service 👍",
+      "version": "11.4.1"
+    },
+    {
+      "id": "a703b98e-1352-4181-b8a2-ccc14e96548d",
+      "date": "2026-08-12",
+      "updated": "2026-08-12",
+      "stars": 1,
+      "title": "",
+      "text": "whats the point of the app? it's been years since I requested to join and its not approved. I own an apartment and submitted request and keep sending reminders, and there is no other option to contact anyone.",
+      "version": "11.4.1"
+    },
+    {
+      "id": "21e5e49e-474a-4ed5-ba1f-9c703f83675d",
+      "date": "2026-08-07",
+      "updated": "2026-08-07",
+      "stars": 1,
+      "title": "",
+      "text": "Good",
+      "version": "11.4.1"
+    },
+    {
+      "id": "479f09c2-7a72-43cc-917d-b95b1814cc35",
+      "date": "2026-08-07",
+      "updated": "2026-08-07",
+      "stars": 5,
+      "title": "",
+      "text": "got receipt immediately.",
+      "version": "11.4.1"
+    },
+    {
+      "id": "e118e043-06cc-48a1-b4ed-59f6c229d843",
+      "date": "2026-08-07",
+      "updated": "2026-08-07",
+      "stars": 5,
+      "title": "",
+      "text": "first time using and it's really good experience",
+      "version": "11.4.1"
+    },
+    {
+      "id": "371588e3-a1a6-4aa5-882f-17c956a54e24",
+      "date": "2026-08-05",
+      "updated": "2026-08-05",
+      "stars": 1,
+      "title": "",
+      "text": "worst",
+      "version": "11.3.1"
+    },
+    {
+      "id": "f5e79208-a3f2-44d6-8889-fd781e739877",
+      "date": "2026-08-04",
+      "updated": "2026-08-04",
+      "stars": 4,
+      "title": "",
+      "text": "ok",
+      "version": "11.3.1"
+    },
+    {
+      "id": "274bdf7a-e9ef-4d83-a610-0571906d790b",
+      "date": "2026-08-04",
+      "updated": "2026-08-04",
+      "stars": 4,
+      "title": "",
+      "text": "good",
+      "version": "11.3.1"
+    },
+    {
+      "id": "843916ae-b8ed-4e9d-b267-2e78fa339588",
+      "date": "2026-08-03",
+      "updated": "2026-08-03",
+      "stars": 5,
+      "title": "",
+      "text": "Good",
+      "version": "11.3.1"
+    },
+    {
+      "id": "f8068c3d-a7e0-49b1-ad81-53af9bebcdd0",
+      "date": "2026-08-01",
+      "updated": "2026-08-01",
+      "stars": 5,
+      "title": "",
+      "text": "ok",
+      "version": "11.3.1"
+    },
+    {
+      "id": "1ff0342d-1012-44a6-b9bf-5ffc096a0d06",
+      "date": "2026-08-01",
+      "updated": "2026-08-01",
+      "stars": 1,
+      "title": "",
+      "text": "Crashing while use",
+      "version": null
+    },
+    {
+      "id": "d09d3ac1-a75d-422d-b33c-ae9a0eb16d69",
+      "date": "2026-07-31",
+      "updated": "2026-07-31",
+      "stars": 5,
+      "title": "",
+      "text": "very nice and easy payment",
+      "version": "11.3.1"
+    },
+    {
+      "id": "481e81fd-2a39-49f6-b9ab-c3a35199adb4",
+      "date": "2026-07-30",
+      "updated": "2026-07-30",
+      "stars": 5,
+      "title": "",
+      "text": "fast and user friendly",
+      "version": "11.3.1"
+    },
+    {
+      "id": "64ad0f17-52fc-442a-b687-6c28b01afe95",
+      "date": "2026-07-26",
+      "updated": "2026-07-26",
+      "stars": 5,
+      "title": "",
+      "text": "good",
+      "version": "11.3.1"
+    },
+    {
+      "id": "8354cab1-0ea9-4ed2-a8f7-7da5a50ff503",
+      "date": "2026-07-25",
+      "updated": "2026-07-25",
+      "stars": 5,
+      "title": "",
+      "text": "super",
+      "version": "11.3.1"
+    },
+    {
+      "id": "b76b2f1e-87c8-441f-932a-f5876a425c2c",
+      "date": "2026-07-25",
+      "updated": "2026-07-25",
+      "stars": 5,
+      "title": "",
+      "text": "nice app",
+      "version": "11.3.1"
+    },
+    {
+      "id": "0bd3e648-6e35-4b78-9b14-f325c4d5c267",
+      "date": "2026-07-21",
+      "updated": "2026-07-21",
+      "stars": 3,
+      "title": "",
+      "text": "forgot password with email has not been working for 15 days",
+      "version": "11.3.1"
+    },
+    {
+      "id": "c5afb4e8-5196-49d2-9be2-f284a33d23c4",
+      "date": "2026-07-20",
+      "updated": "2026-07-20",
+      "stars": 4,
+      "title": "",
+      "text": "you should have less convenience charges on card",
+      "version": "11.3.1"
+    },
+    {
+      "id": "755ec931-e177-445b-bf0c-6cc7d4b221ca",
+      "date": "2026-07-20",
+      "updated": "2026-07-20",
+      "stars": 1,
+      "title": "",
+      "text": "3rd class",
+      "version": "11.3.1"
+    },
+    {
+      "id": "8415f13e-0efd-4d65-bb96-0f40d9c9bb90",
+      "date": "2026-07-20",
+      "updated": "2026-07-20",
+      "stars": 3,
+      "title": "",
+      "text": "where do I find society dues/ rental payment option in the app?",
+      "version": "11.3.1"
+    },
+    {
+      "id": "f075ab5a-eeee-4bd9-ac14-d4b68b057728",
+      "date": "2026-07-19",
+      "updated": "2026-07-19",
+      "stars": 1,
+      "title": "",
+      "text": "very bad",
+      "version": "11.3.1"
+    },
+    {
+      "id": "6dc51b76-d67c-4513-b8ff-f5c5d6e997f8",
+      "date": "2026-07-18",
+      "updated": "2026-07-18",
+      "stars": 5,
+      "title": "",
+      "text": "Very good app for posting conversation of common interest in a community.",
+      "version": "11.3.1"
+    },
+    {
+      "id": "65aba4a6-3567-4608-8290-4ceac05cef92",
+      "date": "2026-07-17",
+      "updated": "2026-07-17",
+      "stars": 1,
+      "title": "",
+      "text": "too much convenience fees charged for payments",
+      "version": "11.3.1"
+    },
+    {
+      "id": "bb57492a-ff58-4bfc-9c15-e02a37735423",
+      "date": "2026-07-16",
+      "updated": "2026-07-16",
+      "stars": 5,
+      "title": "",
+      "text": "good",
+      "version": "11.3.1"
+    },
+    {
+      "id": "32c252dd-2415-45e4-ad0c-cc2d4ce308ae",
+      "date": "2026-07-15",
+      "updated": "2026-07-15",
+      "stars": 5,
+      "title": "",
+      "text": "good",
+      "version": "11.3.1"
+    },
+    {
+      "id": "10dbdb8f-b84e-4f0b-b4c4-cb81fc316714",
+      "date": "2026-07-15",
+      "updated": "2026-07-15",
+      "stars": 4,
+      "title": "",
+      "text": "Nice app for society conccerned.",
+      "version": "11.3.1"
+    },
+    {
+      "id": "83cc583e-d27b-4dfd-b9e2-ba57a733818a",
+      "date": "2026-07-13",
+      "updated": "2026-07-13",
+      "stars": 5,
+      "title": "",
+      "text": "good",
+      "version": "11.3.1"
+    },
+    {
+      "id": "cea846b4-35dc-44ff-8fe5-46a2fdfcb918",
+      "date": "2026-07-12",
+      "updated": "2026-07-12",
+      "stars": 5,
+      "title": "",
+      "text": "good services",
+      "version": "11.3.1"
+    },
+    {
+      "id": "a4b9a99c-764e-4f97-9667-24bfef79c499",
+      "date": "2026-07-11",
+      "updated": "2026-07-11",
+      "stars": 3,
+      "title": "",
+      "text": "laggy",
+      "version": "11.3.1"
+    },
+    {
+      "id": "81bb365b-22cc-48d7-b64e-9eb2d1a2276e",
+      "date": "2026-07-09",
+      "updated": "2026-07-09",
+      "stars": 1,
+      "title": "",
+      "text": "the credit card or debit card charges too high there should be reduced to 1 to 1.5% or atleast with nil charges with upi credit cards",
+      "version": "11.3.1"
+    },
+    {
+      "id": "92ea5a06-82eb-493c-9f29-f0234d407c55",
+      "date": "2026-07-09",
+      "updated": "2026-07-09",
+      "stars": 5,
+      "title": "",
+      "text": "very fast process 👍",
+      "version": "11.3.1"
+    },
+    {
+      "id": "2a267eab-159e-408a-bdc4-b5a2b7f9faa0",
+      "date": "2026-07-09",
+      "updated": "2026-07-09",
+      "stars": 1,
+      "title": "",
+      "text": "charges extra for credit card payment",
+      "version": "11.3.1"
+    },
+    {
+      "id": "6112c065-caa3-43aa-ac82-875790b2d5e1",
+      "date": "2026-07-08",
+      "updated": "2026-07-08",
+      "stars": 1,
+      "title": "",
+      "text": "pathetic app. even after giving prior approval the security says no approval is visible. also if I give regular permission then also security says that permission is not received.",
+      "version": "11.3.1"
+    },
+    {
+      "id": "18100f7c-ce3b-4859-9301-c6fc12a25ac4",
+      "date": "2026-07-07",
+      "updated": "2026-07-07",
+      "stars": 1,
+      "title": "",
+      "text": "Not genuine feels dubious during transactions",
+      "version": "11.3.1"
+    },
+    {
+      "id": "d50ccad0-cfec-408a-a771-c903b40cd65b",
+      "date": "2026-07-06",
+      "updated": "2026-07-06",
+      "stars": 5,
+      "title": "",
+      "text": "Great application!",
+      "version": "11.3.1"
+    },
+    {
+      "id": "b907aa98-eb7a-4cd9-8da9-e1dc12c51bd2",
+      "date": "2026-07-04",
+      "updated": "2026-07-04",
+      "stars": 5,
+      "title": "",
+      "text": "good",
+      "version": "11.3.1"
+    },
+    {
+      "id": "ab6bfb65-bad0-4963-a865-756cecc748af",
+      "date": "2026-07-04",
+      "updated": "2026-07-04",
+      "stars": 1,
+      "title": "",
+      "text": "documents vanished n u never restored",
+      "version": "11.3.1"
+    },
+    {
+      "id": "aba154db-cb76-462e-8ef3-7fea99a07873",
+      "date": "2026-07-03",
+      "updated": "2026-07-03",
+      "stars": 2,
+      "title": "",
+      "text": "all owners does not get notified",
+      "version": "11.3.1"
+    },
+    {
+      "id": "4eb4f681-cd27-4849-93bd-e4581bf59919",
+      "date": "2026-07-03",
+      "updated": "2026-07-03",
+      "stars": 3,
+      "title": "",
+      "text": "Payment through UPI id is not available",
+      "version": "11.3.1"
+    },
+    {
+      "id": "5b07df18-3a60-4281-8fb4-a7b72ace1b46",
+      "date": "2026-07-02",
+      "updated": "2026-07-02",
+      "stars": 5,
+      "title": "",
+      "text": "good",
+      "version": "11.3.1"
+    },
+    {
+      "id": "e67397c5-77fc-4dd6-8e19-704870fa87a7",
+      "date": "2026-07-01",
+      "updated": "2026-07-01",
+      "stars": 1,
+      "title": "",
+      "text": "RUPAY Credit card via UPI not accepted!!!",
+      "version": "11.3.1"
+    },
+    {
+      "id": "0acfa851-e8d6-4514-8a57-725adc36f41f",
+      "date": "2026-07-01",
+      "updated": "2026-07-01",
+      "stars": 5,
+      "title": "",
+      "text": "nice 👍👍👍👍👍",
+      "version": "11.3.1"
+    },
+    {
+      "id": "56e8d039-04a2-419d-b9de-3f53746bccf9",
+      "date": "2026-07-01",
+      "updated": "2026-07-01",
+      "stars": 4,
+      "title": "",
+      "text": "good",
+      "version": "11.3.1"
+    },
+    {
+      "id": "8a38db12-6192-46bf-b1aa-31dcb6367abe",
+      "date": "2026-06-30",
+      "updated": "2026-06-30",
+      "stars": 5,
+      "title": "",
+      "text": "Excellent",
+      "version": "11.3.1"
+    },
+    {
+      "id": "6c848dd8-b9f2-427c-9566-8b738eb2373b",
+      "date": "2026-06-27",
+      "updated": "2026-06-27",
+      "stars": 5,
+      "title": "",
+      "text": "it is very good",
+      "version": "11.3.1"
+    },
+    {
+      "id": "6a4e6763-44d0-4c69-8d25-2ec5724af92d",
+      "date": "2026-06-27",
+      "updated": "2026-06-27",
+      "stars": 5,
+      "title": "",
+      "text": "Highly recommended ⭐⭐⭐⭐⭐ \"ADDA has made society life so much easier. Maintenance payments, visitor approvals, complaints, notices, and community updates — everything is in one simple, ad-free app. No more confusion or delays. Truly a game-changer for our apartment!\"",
+      "version": "11.3.1"
+    },
+    {
+      "id": "402f90b5-0d47-40ab-92a1-3e8ed62a37fc",
+      "date": "2026-06-20",
+      "updated": "2026-06-20",
+      "stars": 3,
+      "title": "",
+      "text": "Text formatting is bad and not allowed.",
+      "version": "11.3.1"
+    },
+    {
+      "id": "24acd34e-c678-4a45-943e-fe82e1eabf59",
+      "date": "2026-06-17",
+      "updated": "2026-06-17",
+      "stars": 5,
+      "title": "",
+      "text": "whhat is the level of charge?",
+      "version": "11.3.1"
+    },
+    {
+      "id": "eebc71d6-fb52-4704-be48-d9bf8cdfd43f",
+      "date": "2026-06-17",
+      "updated": "2026-06-17",
+      "stars": 1,
+      "title": "",
+      "text": "Sort the issues in your web app first, you duffers!",
+      "version": "11.3.1"
+    },
+    {
+      "id": "8e43bc3b-69e6-493a-bb64-6df890fb4fe0",
+      "date": "2026-06-16",
+      "updated": "2026-06-16",
+      "stars": 1,
+      "title": "",
+      "text": "This app is terrible. I updated it this morning. It's evening now and it's asking for another update.",
+      "version": "11.3.1"
+    },
+    {
+      "id": "1364b1ce-a17d-42ca-a09b-d8b5a6308ef9",
+      "date": "2026-06-14",
+      "updated": "2026-06-14",
+      "stars": 2,
+      "title": "",
+      "text": "convenience fee is high",
+      "version": "11.2.1"
+    },
+    {
+      "id": "e5d672e3-b161-4ed0-8cd9-e2ce05ea30c2",
+      "date": "2026-06-11",
+      "updated": "2026-06-11",
+      "stars": 3,
+      "title": "",
+      "text": "greatful",
+      "version": "11.2.1"
+    },
+    {
+      "id": "7b232c10-b638-48dc-8e4a-f1569a390563",
+      "date": "2026-06-10",
+      "updated": "2026-06-10",
+      "stars": 5,
+      "title": "",
+      "text": "Great",
+      "version": "11.2.1"
+    },
+    {
+      "id": "4b098685-6610-4c54-bef6-e7de85f52a57",
+      "date": "2026-06-09",
+      "updated": "2026-06-09",
+      "stars": 5,
+      "title": "",
+      "text": "good app",
+      "version": "11.2.1"
+    },
+    {
+      "id": "34350c82-ddbf-4536-ac44-eb8cde00a337",
+      "date": "2026-06-09",
+      "updated": "2026-06-09",
+      "stars": 5,
+      "title": "",
+      "text": "Good",
+      "version": "11.2.1"
+    },
+    {
+      "id": "4053a43d-cd0c-47a9-b91b-cb53bd3228ba",
+      "date": "2026-06-09",
+      "updated": "2026-06-09",
+      "stars": 4,
+      "title": "",
+      "text": "😊",
+      "version": "11.2.1"
+    },
+    {
+      "id": "abb616a0-c055-47b4-a8d1-3acbbe713c7b",
+      "date": "2026-06-06",
+      "updated": "2026-06-06",
+      "stars": 5,
+      "title": "",
+      "text": "convenient to pay maintenance bill",
+      "version": "11.1.1"
+    },
+    {
+      "id": "664d6415-bb25-4751-bc3e-ed1bb8465ab6",
+      "date": "2026-06-05",
+      "updated": "2026-06-05",
+      "stars": 5,
+      "title": "",
+      "text": "very convenient and easy to use..",
+      "version": "11.1.1"
+    },
+    {
+      "id": "4fd46392-0238-43f8-a0be-ddf824dfcc9b",
+      "date": "2026-06-03",
+      "updated": "2026-06-03",
+      "stars": 5,
+      "title": "",
+      "text": "Good",
+      "version": "11.1.1"
+    },
+    {
+      "id": "22598a55-e472-40f4-9f8e-8e82112da63c",
+      "date": "2026-06-03",
+      "updated": "2026-06-03",
+      "stars": 3,
+      "title": "",
+      "text": "No. proper tracking.",
+      "version": "11.1.1"
+    },
+    {
+      "id": "679fa96d-cd45-4d69-85c5-dd118f9498b5",
+      "date": "2026-06-02",
+      "updated": "2026-06-02",
+      "stars": 5,
+      "title": "",
+      "text": "nice to use handy app.",
+      "version": "11.1.1"
+    },
+    {
+      "id": "729dca41-845e-4502-8909-4735a64e99c4",
+      "date": "2026-05-31",
+      "updated": "2026-05-31",
+      "stars": 2,
+      "title": "",
+      "text": "very poor aap doesn't update bill cycle... pathetic aap .... don't use it",
+      "version": "11.1.1"
+    },
+    {
+      "id": "6b6bb082-5445-462e-b843-1046892e0f5f",
+      "date": "2026-05-31",
+      "updated": "2026-05-31",
+      "stars": 1,
+      "title": "",
+      "text": "Not only does this app charge ridiculous platform charges for Non UPI payments (also, note the lack of UPI credit card payment support); it did not even make any public disclosure about the massive data breach it faced last year. Adda has absolutely no commitment or responsibility towards their end users.",
+      "version": "11.1.1"
+    },
+    {
+      "id": "81c54736-3ea9-479f-97d7-a0055c3d76d6",
+      "date": "2026-05-30",
+      "updated": "2026-05-30",
+      "stars": 4,
+      "title": "",
+      "text": "good",
+      "version": "11.1.1"
+    },
+    {
+      "id": "96f75fd5-8c24-458e-99eb-aa924aadc8af",
+      "date": "2026-05-25",
+      "updated": "2026-05-25",
+      "stars": 5,
+      "title": "",
+      "text": "Very convenient for making payment",
+      "version": "11.1.1"
+    },
+    {
+      "id": "b48b3122-bd96-44ce-bf11-46a066bd9c5c",
+      "date": "2026-05-20",
+      "updated": "2026-05-20",
+      "stars": 5,
+      "title": "",
+      "text": "great",
+      "version": "11.1.1"
+    },
+    {
+      "id": "bf0487bd-884e-4da8-9782-b2fc9f3d35bb",
+      "date": "2026-05-19",
+      "updated": "2026-05-19",
+      "stars": 5,
+      "title": "",
+      "text": "excellent app for society.",
+      "version": "11.1.1"
+    },
+    {
+      "id": "ed5f2ca2-489b-4326-8c42-584d4aafe471",
+      "date": "2026-05-19",
+      "updated": "2026-05-19",
+      "stars": 3,
+      "title": "",
+      "text": "good service",
+      "version": "10.18.2"
+    },
+    {
+      "id": "4fea4b09-8ed1-4180-82cf-e64303436fec",
+      "date": "2026-05-18",
+      "updated": "2026-05-18",
+      "stars": 1,
+      "title": "",
+      "text": "The mail sends to the app to find the next invoice for management fee. But I can't find the invoice there.",
+      "version": null
+    },
+    {
+      "id": "385e8ea0-4c39-4ee4-b6b1-5d895ac1da42",
+      "date": "2026-05-14",
+      "updated": "2026-05-14",
+      "stars": 5,
+      "title": "",
+      "text": "not great ,too many convenience charges",
+      "version": "11.0.2"
+    },
+    {
+      "id": "73ebdec5-b6b6-4482-b7d6-a8c659b7abd8",
+      "date": "2026-05-14",
+      "updated": "2026-05-14",
+      "stars": 4,
+      "title": "",
+      "text": "Good",
+      "version": "11.0.2"
+    },
+    {
+      "id": "56e46959-f61c-44dc-9354-4ecdb56b9580",
+      "date": "2026-05-14",
+      "updated": "2026-05-14",
+      "stars": 5,
+      "title": "",
+      "text": "easy😎",
+      "version": "11.0.2"
+    },
+    {
+      "id": "e37e178d-aaff-4dfa-9c91-d3dbcdb9ea3c",
+      "date": "2026-05-14",
+      "updated": "2026-05-14",
+      "stars": 1,
+      "title": "",
+      "text": "improve use experience",
+      "version": "11.0.2"
+    },
+    {
+      "id": "a912c1aa-306a-4707-a533-b951a8a4db5e",
+      "date": "2026-05-13",
+      "updated": "2026-05-13",
+      "stars": 5,
+      "title": "",
+      "text": "Very good and quick payment process to pay the bill.",
+      "version": "11.0.2"
+    },
+    {
+      "id": "131969a1-d7fd-4c36-9389-868410bd44e3",
+      "date": "2026-05-12",
+      "updated": "2026-05-12",
+      "stars": 5,
+      "title": "",
+      "text": "great app.",
+      "version": "11.0.2"
+    },
+    {
+      "id": "fa9c15e1-96ea-4fac-a860-5b418960bcb4",
+      "date": "2026-05-11",
+      "updated": "2026-05-11",
+      "stars": 5,
+      "title": "",
+      "text": "wow",
+      "version": "11.0.2"
+    },
+    {
+      "id": "18e0719d-97b5-402f-8222-3e0d1457b534",
+      "date": "2026-05-11",
+      "updated": "2026-05-11",
+      "stars": 4,
+      "title": "",
+      "text": "please add upi id for payment option...",
+      "version": "11.0.2"
+    },
+    {
+      "id": "f0066348-7aa9-402f-b939-d35700a87c36",
+      "date": "2026-05-08",
+      "updated": "2026-05-08",
+      "stars": 1,
+      "title": "",
+      "text": "Not getting any mail for temporary password on tapping Forgot password. Tried many times. It says in green area that mail has been sent but not getting it. Have been checking spam folder as well !",
+      "version": "11.0.2"
+    },
+    {
+      "id": "e8fd07f7-6c28-4f97-b536-9a39c6369f3f",
+      "date": "2026-05-04",
+      "updated": "2026-05-04",
+      "stars": 1,
+      "title": "",
+      "text": "Adda has been a big disappointment for long for my society. Their customer service is ridiculous, non-responsive even after weeks of lodging requests. Request for resolution of simple issues such as Trial balance generation issues are not getting responded for 10 days. They might be misusing their position once the advance payment is done for a year. I will not recommend their services to any housing society.",
+      "version": "11.0.2"
+    },
+    {
+      "id": "3f1a6e6a-0c12-44ad-aac9-2254d5f02630",
+      "date": "2026-04-27",
+      "updated": "2026-04-27",
+      "stars": 1,
+      "title": "",
+      "text": "useless and third rate app. only purpose of this app is to collect and steal our data and may be sell it to third party for profits. in this app, the user is the product.",
+      "version": "11.0.1"
+    },
+    {
+      "id": "6c861c84-2e96-411c-a0d7-9b66ce53b781",
+      "date": "2026-04-24",
+      "updated": "2026-04-24",
+      "stars": 2,
+      "title": "",
+      "text": "Unable to get the visitor's ringing notifications. even all the necessary permissions are allowed. Even re-installed app. didnt help.",
+      "version": "11.0.1"
+    },
+    {
+      "id": "a4bbf60d-fbbb-4b4d-85d5-f6e4fcd4033a",
+      "date": "2026-04-15",
+      "updated": "2026-04-15",
+      "stars": 5,
+      "title": "",
+      "text": "excellent",
+      "version": "11.0.1"
+    },
+    {
+      "id": "7d590dcc-4532-401c-bb34-4ece5c300ce6",
+      "date": "2026-04-12",
+      "updated": "2026-04-12",
+      "stars": 5,
+      "title": "",
+      "text": "very Good",
+      "version": "11.0.1"
+    },
+    {
+      "id": "b9e6e1af-b28f-4eb7-ae4c-82787d451f77",
+      "date": "2026-04-11",
+      "updated": "2026-04-11",
+      "stars": 1,
+      "title": "",
+      "text": "not user friendly",
+      "version": "11.0.1"
+    },
+    {
+      "id": "e854bda1-425d-45fe-9646-bf91fbfa8241",
+      "date": "2026-04-11",
+      "updated": "2026-04-11",
+      "stars": 1,
+      "title": "",
+      "text": "can't sign up.",
+      "version": "11.0.1"
+    },
+    {
+      "id": "ad7b69de-b467-460c-9407-4d28176ac777",
+      "date": "2026-04-09",
+      "updated": "2026-04-09",
+      "stars": 1,
+      "title": "",
+      "text": "netbanking payment is so difficult",
+      "version": "11.0.1"
+    },
+    {
+      "id": "abcd1081-28f2-4c4e-8cbc-73d087f5a4dd",
+      "date": "2026-04-09",
+      "updated": "2026-04-09",
+      "stars": 5,
+      "title": "",
+      "text": "very convenient",
+      "version": "11.0.1"
+    },
+    {
+      "id": "c1510385-7069-4988-98e8-40d7cea5ec07",
+      "date": "2026-04-08",
+      "updated": "2026-04-08",
+      "stars": 5,
+      "title": "",
+      "text": "Very nice application",
+      "version": "11.0.1"
+    },
+    {
+      "id": "880e6b1c-f547-4133-a4e8-9c56b806c8af",
+      "date": "2026-04-08",
+      "updated": "2026-04-08",
+      "stars": 5,
+      "title": "",
+      "text": "The real need of the hour. Digitization of simple community necessities.",
+      "version": "11.0.1"
+    },
+    {
+      "id": "f95225ba-4312-4ddf-90e0-bc4e694a8240",
+      "date": "2026-04-07",
+      "updated": "2026-04-07",
+      "stars": 5,
+      "title": "",
+      "text": "Good",
+      "version": "11.0.1"
+    },
+    {
+      "id": "47d40c1d-2670-483d-a941-7ef6908f69b2",
+      "date": "2026-04-06",
+      "updated": "2026-04-06",
+      "stars": 5,
+      "title": "",
+      "text": "amazing group always reaching out to people and all matters get resolved in short time regarding society...",
+      "version": "11.0.1"
+    },
+    {
+      "id": "325dd22e-6a62-43ea-aa11-6847470ce023",
+      "date": "2026-04-05",
+      "updated": "2026-04-05",
+      "stars": 5,
+      "title": "",
+      "text": "ok",
+      "version": "11.0.1"
+    },
+    {
+      "id": "4e67ec3d-8306-4848-a9a2-1d6f29587fae",
+      "date": "2026-04-04",
+      "updated": "2026-04-04",
+      "stars": 5,
+      "title": "",
+      "text": "excellent",
+      "version": "11.0.1"
+    },
+    {
+      "id": "ae3f02d8-2986-454e-ace7-d1f1109a356c",
+      "date": "2026-04-03",
+      "updated": "2026-04-03",
+      "stars": 5,
+      "title": "",
+      "text": "great",
+      "version": "11.0.1"
+    },
+    {
+      "id": "060b2c0b-163e-4802-8db0-53db5e254915",
+      "date": "2026-04-03",
+      "updated": "2026-04-03",
+      "stars": 5,
+      "title": "",
+      "text": "good",
+      "version": "11.0.1"
+    },
+    {
+      "id": "8f8d76c9-6ea7-4cd7-be96-9611fa51158f",
+      "date": "2026-04-02",
+      "updated": "2026-04-02",
+      "stars": 4,
+      "title": "",
+      "text": "good app",
+      "version": "11.0.1"
+    },
+    {
+      "id": "4b235ffb-cab6-4448-a12e-86ad31a62b6a",
+      "date": "2026-04-01",
+      "updated": "2026-04-01",
+      "stars": 1,
+      "title": "",
+      "text": "Admin rights not given in mobile app. Checking ledger or downloading reports as well as approval of any voucher or entry is not given in the mobile app. Everytime have to login through website browser.",
+      "version": "10.19.2"
+    },
+    {
+      "id": "78ca7eb6-63f6-4739-9a9b-2b8c5a7b4a4f",
+      "date": "2026-04-01",
+      "updated": "2026-04-01",
+      "stars": 4,
+      "title": "",
+      "text": "good smooth and consumer credit app",
+      "version": "10.19.2"
+    },
+    {
+      "id": "56726249-e81b-4b4e-8a60-5ad15d68abc3",
+      "date": "2026-04-01",
+      "updated": "2026-04-01",
+      "stars": 5,
+      "title": "",
+      "text": "good",
+      "version": "10.19.2"
+    },
+    {
+      "id": "c500c7c8-a1c0-43b3-9c86-7826886ff4a2",
+      "date": "2026-04-01",
+      "updated": "2026-04-01",
+      "stars": 5,
+      "title": "",
+      "text": "Excellent",
+      "version": "10.19.2"
+    },
+    {
+      "id": "068d8032-287d-470f-88d6-727ce704b4a2",
+      "date": "2026-03-31",
+      "updated": "2026-03-31",
+      "stars": 4,
+      "title": "",
+      "text": "very useful",
+      "version": "10.19.2"
+    },
+    {
+      "id": "3c4f95b6-85b7-40dc-a851-21fcbc3de51d",
+      "date": "2026-03-31",
+      "updated": "2026-03-31",
+      "stars": 1,
+      "title": "",
+      "text": "pathetic",
+      "version": "10.19.1"
+    },
+    {
+      "id": "9b0386c7-579f-433c-ad10-1bf6d0965326",
+      "date": "2026-03-31",
+      "updated": "2026-03-31",
+      "stars": 1,
+      "title": "",
+      "text": "Unable to use UPI Credit card with Nil Charges, why should it be charged???",
+      "version": "10.19.2"
+    },
+    {
+      "id": "c0bad037-b4fa-49f6-bfc8-b4c2f1a3924b",
+      "date": "2026-03-28",
+      "updated": "2026-03-28",
+      "stars": 5,
+      "title": "",
+      "text": "Best app",
+      "version": "10.19.2"
+    },
+    {
+      "id": "f6427fef-8fc4-4cb8-b49b-bb63429b0534",
+      "date": "2026-03-27",
+      "updated": "2026-03-27",
+      "stars": 2,
+      "title": "",
+      "text": "Frequent notification issues are coming which are not getting resolved satisfactorily.",
+      "version": "10.19.2"
+    },
+    {
+      "id": "b99d38b6-c4f9-4dc9-9bef-4a205d62b1f5",
+      "date": "2026-03-27",
+      "updated": "2026-03-27",
+      "stars": 5,
+      "title": "",
+      "text": "very good interface",
+      "version": "10.19.2"
+    },
+    {
+      "id": "eedb32fb-97cf-45e6-af1e-68171b6f86a3",
+      "date": "2026-03-26",
+      "updated": "2026-03-26",
+      "stars": 5,
+      "title": "",
+      "text": "Highly useful and convenient",
+      "version": "10.19.2"
+    },
+    {
+      "id": "196f5fb9-d14f-4eba-8889-7a43ccfe2c27",
+      "date": "2026-03-21",
+      "updated": "2026-03-21",
+      "stars": 3,
+      "title": "",
+      "text": "Despite asking for some modification it's not happening",
+      "version": "10.19.2"
+    },
+    {
+      "id": "b85cd017-3eb2-4096-a847-3b36d09a5d79",
+      "date": "2026-03-18",
+      "updated": "2026-03-18",
+      "stars": 1,
+      "title": "",
+      "text": "helpdesk ticket open for months should appear in red. maintenence bill should come with signed audit report",
+      "version": "10.19.2"
+    },
+    {
+      "id": "e406e304-28ee-49bf-a766-dca644795c6f",
+      "date": "2026-03-11",
+      "updated": "2026-03-11",
+      "stars": 5,
+      "title": "",
+      "text": "ok pl",
+      "version": "10.19.2"
+    },
+    {
+      "id": "dbb257f8-ee24-4aca-883c-05815878820f",
+      "date": "2026-03-10",
+      "updated": "2026-03-10",
+      "stars": 5,
+      "title": "",
+      "text": "Excellent, very easy to navigate. Keep it up!",
+      "version": "10.19.2"
+    },
+    {
+      "id": "7637d02f-9d68-49ac-b2a3-684ac19fb8e4",
+      "date": "2026-03-10",
+      "updated": "2026-03-10",
+      "stars": 5,
+      "title": "",
+      "text": "Great app",
+      "version": "10.19.2"
+    },
+    {
+      "id": "4e87849c-4f2f-4287-adb4-99db875eeb07",
+      "date": "2026-03-07",
+      "updated": "2026-03-07",
+      "stars": 4,
+      "title": "",
+      "text": "Good",
+      "version": "10.18.2"
+    },
+    {
+      "id": "3350f1cf-a368-426f-a646-0c5a496511e7",
+      "date": "2026-03-04",
+      "updated": "2026-03-04",
+      "stars": 5,
+      "title": "",
+      "text": "good",
+      "version": "10.19.2"
+    },
+    {
+      "id": "91b16ea2-cfdb-4e44-8fe0-14fedcde8a69",
+      "date": "2026-03-04",
+      "updated": "2026-03-04",
+      "stars": 5,
+      "title": "",
+      "text": "app is very user friendly.",
+      "version": "10.19.2"
+    },
+    {
+      "id": "0821b6c7-77d0-4a1c-9c3d-b13a6d4cf75d",
+      "date": "2026-03-01",
+      "updated": "2026-03-01",
+      "stars": 1,
+      "title": "",
+      "text": "not a good app",
+      "version": "10.19.1"
+    },
+    {
+      "id": "bf9b0116-3675-440a-af5e-3b265584c41d",
+      "date": "2026-02-28",
+      "updated": "2026-02-28",
+      "stars": 5,
+      "title": "",
+      "text": "good",
+      "version": "10.19.1"
+    },
+    {
+      "id": "a2c3dc2e-ae41-49af-a373-d9704cf03f1f",
+      "date": "2026-02-27",
+      "updated": "2026-02-27",
+      "stars": 1,
+      "title": "",
+      "text": "Too much charges for paying maintenance amount in APP",
+      "version": "10.19.1"
+    },
+    {
+      "id": "4c631b1b-2703-4764-b5f5-dc763455cc6a",
+      "date": "2026-02-27",
+      "updated": "2026-02-27",
+      "stars": 5,
+      "title": "",
+      "text": "Superb, Complete solution in one app.",
+      "version": "10.19.1"
+    },
+    {
+      "id": "ea45e330-dfb6-4ba9-9472-bf3af163e304",
+      "date": "2026-02-26",
+      "updated": "2026-02-26",
+      "stars": 2,
+      "title": "",
+      "text": "good",
+      "version": "10.19.1"
+    },
+    {
+      "id": "e4e7da1e-227d-4afe-91c8-7b17f2538877",
+      "date": "2026-02-25",
+      "updated": "2026-02-25",
+      "stars": 5,
+      "title": "",
+      "text": "good👍",
+      "version": "10.19.1"
+    },
+    {
+      "id": "476e46fc-bf7c-41fe-b635-fdfd96b1ae02",
+      "date": "2026-02-24",
+      "updated": "2026-02-24",
+      "stars": 5,
+      "title": "",
+      "text": "super functional and user friendly.",
+      "version": "10.19.1"
+    },
+    {
+      "id": "1250958c-30ce-4f91-bc68-db9de6c4b802",
+      "date": "2026-02-23",
+      "updated": "2026-02-23",
+      "stars": 1,
+      "title": "",
+      "text": "icici bank option is not available in payment mode through NetBanking",
+      "version": "10.19.1"
+    },
+    {
+      "id": "b6d79181-d002-44f3-bc6a-828c1cec816b",
+      "date": "2026-02-21",
+      "updated": "2026-02-21",
+      "stars": 5,
+      "title": "",
+      "text": "very Nice",
+      "version": "10.19.1"
+    },
+    {
+      "id": "6a084f23-1a75-43bb-a826-1d8a6a62b5ab",
+      "date": "2026-02-21",
+      "updated": "2026-02-21",
+      "stars": 5,
+      "title": "",
+      "text": "You can manage multiple properties from this app. my",
+      "version": "10.16.1"
+    },
+    {
+      "id": "8eebd598-db22-48ad-a7dc-10a117d1778e",
+      "date": "2026-02-19",
+      "updated": "2026-02-19",
+      "stars": 5,
+      "title": "",
+      "text": "good 👍",
+      "version": "10.19.1"
+    },
+    {
+      "id": "4152c03c-db57-4fa1-bb74-36bc108ced41",
+      "date": "2026-02-17",
+      "updated": "2026-02-17",
+      "stars": 5,
+      "title": "",
+      "text": "excellent customer support",
+      "version": "10.19.1"
+    },
+    {
+      "id": "4ca368f5-5723-41e7-aeb6-2433b41a7e26",
+      "date": "2026-02-17",
+      "updated": "2026-02-17",
+      "stars": 4,
+      "title": "",
+      "text": "good 👍",
+      "version": "10.19.1"
+    },
+    {
+      "id": "c9127602-c8a1-4113-a7ea-96d9b547a8fa",
+      "date": "2026-02-14",
+      "updated": "2026-02-14",
+      "stars": 1,
+      "title": "",
+      "text": "Bad as have serious issues of app, which the Company is reluctant to rectify. Similar problem occurred since more than 1 month now( 14.02.2026) but the Adda Technical team reluctant to rectify, putting the onus to the customers.",
+      "version": null
+    },
+    {
+      "id": "ccb1c0d4-3c48-4488-b34f-80cf013f5178",
+      "date": "2026-02-13",
+      "updated": "2026-02-13",
+      "stars": 5,
+      "title": "",
+      "text": "Excellent app without any issues",
+      "version": "10.19.1"
+    },
+    {
+      "id": "9d8ece29-f7ed-44a7-9cf4-7280af4920e4",
+      "date": "2026-02-10",
+      "updated": "2026-02-10",
+      "stars": 1,
+      "title": "",
+      "text": "enable upi qr code for payment from non upi users",
+      "version": "10.19.1"
+    },
+    {
+      "id": "e97f6e4f-8471-41e1-a68f-fe7413214ef7",
+      "date": "2026-02-08",
+      "updated": "2026-02-08",
+      "stars": 5,
+      "title": "",
+      "text": "good app",
+      "version": "10.19.1"
+    },
+    {
+      "id": "de8696d9-4fe6-4944-86b8-00f8332c38ae",
+      "date": "2026-02-08",
+      "updated": "2026-02-08",
+      "stars": 3,
+      "title": "",
+      "text": "Not a stable App, needs lot of improvement.",
+      "version": "10.19.1"
+    },
+    {
+      "id": "5b74db27-76a0-4263-981b-b4f68b27180e",
+      "date": "2026-02-06",
+      "updated": "2026-02-06",
+      "stars": 1,
+      "title": "",
+      "text": "nice",
+      "version": "10.19.1"
+    },
+    {
+      "id": "beea095c-8438-43d8-98c9-0b1490aedc6f",
+      "date": "2026-02-05",
+      "updated": "2026-02-05",
+      "stars": 5,
+      "title": "",
+      "text": "it's good",
+      "version": "10.19.1"
+    },
+    {
+      "id": "21398068-f243-4c2a-91f7-0db98d3cce7c",
+      "date": "2026-02-04",
+      "updated": "2026-02-04",
+      "stars": 5,
+      "title": "",
+      "text": "Good",
+      "version": "10.19.1"
+    },
+    {
+      "id": "d05b1e38-3fac-481e-b0bb-14877fb88fdd",
+      "date": "2026-02-04",
+      "updated": "2026-02-04",
+      "stars": 5,
+      "title": "",
+      "text": "good",
+      "version": null
+    },
+    {
+      "id": "529b736c-ed6b-4727-b7c2-98fd37cc72ca",
+      "date": "2026-02-03",
+      "updated": "2026-02-03",
+      "stars": 1,
+      "title": "",
+      "text": "This app is giving very crazy behavior for visitors notifications. 1. We have disabled all auto approvals in app. 2. But delivery person has entered in society and it is seen that we approved it but we have not. 3. behavior #2- If a delivery person enters society at 8 am and I approve as it is my courier, if person enters society any multiple times, he/she is seen as that recent timing entry 'approved by me.' There should be multiple approval permission asked for multiple entries on same day.",
+      "version": "10.19.1"
+    },
+    {
+      "id": "982f2ff3-c124-457d-bd68-bab3a1022769",
+      "date": "2026-02-02",
+      "updated": "2026-02-02",
+      "stars": 5,
+      "title": "",
+      "text": "nice to use",
+      "version": "10.19.1"
+    },
+    {
+      "id": "8641a8d3-5169-4e58-8ff4-d0e7800c120b",
+      "date": "2026-02-01",
+      "updated": "2026-02-01",
+      "stars": 5,
+      "title": "",
+      "text": "excellent",
+      "version": "10.19.1"
+    },
+    {
+      "id": "cec1067d-4068-4620-8c63-fa151e17500d",
+      "date": "2026-02-01",
+      "updated": "2026-02-01",
+      "stars": 1,
+      "title": "",
+      "text": "excellent",
+      "version": "10.19.1"
+    },
+    {
+      "id": "aa9aa1f1-5c15-42b2-a7e1-7eda61be3e1c",
+      "date": "2026-01-30",
+      "updated": "2026-01-30",
+      "stars": 1,
+      "title": "",
+      "text": "I am facing issue with app, if I am in B36 003 it's showing as B27 103 which is my previous flat in cosmo city. app is not validated properly there is bug in the software. App should be rested.",
+      "version": "10.19.1"
+    },
+    {
+      "id": "e0ad1aa6-025e-44e7-879f-37e151fab8cf",
+      "date": "2026-01-30",
+      "updated": "2026-01-30",
+      "stars": 5,
+      "title": "",
+      "text": "ADDA SERVICE ID GOOD. BUT I AM PAID CAM CHARGES BY PROTEST INCREASED CAM CHARGES.& IAM ALSO KEEPING MY RIGHTS",
+      "version": "10.19.1"
+    },
+    {
+      "id": "9ed3d3e8-b9e5-40c7-b6b0-619f8ec2c76e",
+      "date": "2026-01-26",
+      "updated": "2026-01-26",
+      "stars": 1,
+      "title": "",
+      "text": "not supporting UPI",
+      "version": "10.19.1"
+    },
+    {
+      "id": "a6816e37-eeb7-4f7f-83d6-9d1322ea5ea6",
+      "date": "2026-01-21",
+      "updated": "2026-01-21",
+      "stars": 1,
+      "title": "",
+      "text": "waste app, it's not at all user friendly payments or anything will not work properly.",
+      "version": "10.19.1"
+    },
+    {
+      "id": "a12cf19f-c0d5-40de-93b0-b88c02c99f45",
+      "date": "2026-01-20",
+      "updated": "2026-01-20",
+      "stars": 5,
+      "title": "",
+      "text": "over experience was good easy to use",
+      "version": "10.19.1"
+    },
+    {
+      "id": "8f7847df-2417-4ad2-9431-06c7d2f488c7",
+      "date": "2026-01-20",
+      "updated": "2026-01-20",
+      "stars": 1,
+      "title": "",
+      "text": "Hanging when selecting UPI payment option.",
+      "version": null
+    },
+    {
+      "id": "6885f989-7fa1-43ec-b894-84e89e2fb81c",
+      "date": "2026-01-15",
+      "updated": "2026-01-15",
+      "stars": 4,
+      "title": "",
+      "text": "daily goods pre-approval tab needed",
+      "version": "10.19.1"
+    },
+    {
+      "id": "4507b39a-eccd-4f92-b8f5-894ea7928828",
+      "date": "2026-01-13",
+      "updated": "2026-01-13",
+      "stars": 5,
+      "title": "",
+      "text": "very nice",
+      "version": "10.18.2"
+    },
+    {
+      "id": "280cffa9-9672-42fd-8466-37bfa417e2d8",
+      "date": "2026-01-13",
+      "updated": "2026-01-13",
+      "stars": 1,
+      "title": "",
+      "text": "if there are 3 members on adda for the same unit and any one of them approves a gate visitor, the other 2 phones keep displaying the approval pending status, which cannot be removed from the phone notifications. really annoying.",
+      "version": "10.18.2"
+    },
+    {
+      "id": "9fed0b71-085f-45f9-b880-3b3cb6c48519",
+      "date": "2026-01-09",
+      "updated": "2026-01-09",
+      "stars": 1,
+      "title": "",
+      "text": "useless for payment by credit card, did complaint hdfc diners club credit card not accepting but they not ready to give solution. trying to paying using Hdfc Visa cards, but showing error. if you want support only UPI payment then its a trash app and payment gateway",
+      "version": "10.18.2"
+    },
+    {
+      "id": "b14637f7-3364-4bfb-a706-6891442de2bd",
+      "date": "2026-01-08",
+      "updated": "2026-01-08",
+      "stars": 1,
+      "title": "",
+      "text": "no updation on Adda app happening no one to counter our queries and Note tutorials or demonstrations of the Adda app happening in any of the society no Mumbai branch staff to answer our queries no helpline numbers available no updation at all in Adda app needs lot of improvement and society connection is zero level and management is really responsible of Adda app for not connecting with us and having lot of issues on Adda app",
+      "version": "10.18.2"
+    },
+    {
+      "id": "0122ed98-d2f2-4f9c-a35c-5b411f7c7f6f",
+      "date": "2026-01-03",
+      "updated": "2026-01-03",
+      "stars": 1,
+      "title": "",
+      "text": "Several payment options don't work including PhonePe and Net banking.",
+      "version": "10.18.2"
+    },
+    {
+      "id": "09381a00-8359-4b6c-823b-e6a3d0cac626",
+      "date": "2026-01-02",
+      "updated": "2026-01-02",
+      "stars": 5,
+      "title": "",
+      "text": "recent updates are going good 👍",
+      "version": "10.18.2"
+    },
+    {
+      "id": "73054963-7f82-4683-b431-79c5fe455c2f",
+      "date": "2026-01-02",
+      "updated": "2026-01-02",
+      "stars": 5,
+      "title": "",
+      "text": "good",
+      "version": "10.18.2"
+    },
+    {
+      "id": "7c0d7d67-9fbe-4276-8393-c442f8bb33a7",
+      "date": "2026-01-02",
+      "updated": "2026-01-02",
+      "stars": 5,
+      "title": "",
+      "text": "mast",
+      "version": "10.18.2"
+    },
+    {
+      "id": "d6fc4996-27c9-4207-99af-cbd928fd62dc",
+      "date": "2025-12-31",
+      "updated": "2025-12-31",
+      "stars": 5,
+      "title": "",
+      "text": "good service",
+      "version": "10.18.2"
+    },
+    {
+      "id": "5e8c5f1e-02be-409d-9a2e-062b6b4d44a1",
+      "date": "2025-12-31",
+      "updated": "2025-12-31",
+      "stars": 5,
+      "title": "",
+      "text": "Quite user-friendly",
+      "version": "10.18.2"
+    },
+    {
+      "id": "8e4c236f-acec-4160-866e-697813b4e4e6",
+      "date": "2025-12-23",
+      "updated": "2025-12-23",
+      "stars": 5,
+      "title": "",
+      "text": "good",
+      "version": "10.18.2"
+    },
+    {
+      "id": "1184ef80-b103-4a7f-993d-c4566d36bbe7",
+      "date": "2025-12-16",
+      "updated": "2025-12-16",
+      "stars": 5,
+      "title": "",
+      "text": "excellent",
+      "version": "10.17.1"
+    },
+    {
+      "id": "f0fc86a6-f88e-4c95-a730-a0674286cccf",
+      "date": "2025-12-15",
+      "updated": "2025-12-15",
+      "stars": 5,
+      "title": "",
+      "text": "good",
+      "version": "10.17.1"
+    },
+    {
+      "id": "97c79e6d-8132-4df8-a148-ad7ebd8a8b4c",
+      "date": "2025-12-13",
+      "updated": "2025-12-13",
+      "stars": 1,
+      "title": "",
+      "text": "amma. crashes many times. thanks sir.☹️☹️😭😭",
+      "version": "10.17.1"
+    },
+    {
+      "id": "318ae9be-d684-42a5-857b-03b3214c9b0f",
+      "date": "2025-12-13",
+      "updated": "2025-12-13",
+      "stars": 2,
+      "title": "",
+      "text": "payment options in upi don't work",
+      "version": "10.16.1"
+    },
+    {
+      "id": "c94d04ce-4766-45a2-bbfa-e4206b0b8a0b",
+      "date": "2025-12-12",
+      "updated": "2025-12-12",
+      "stars": 5,
+      "title": "",
+      "text": "very good",
+      "version": "10.17.1"
+    },
+    {
+      "id": "465f3140-776b-4496-8b89-6b2373b3d84b",
+      "date": "2025-12-12",
+      "updated": "2025-12-12",
+      "stars": 5,
+      "title": "",
+      "text": "good",
+      "version": "10.17.1"
+    },
+    {
+      "id": "634e04f8-bd1e-4153-8f87-b25931d0167d",
+      "date": "2025-12-12",
+      "updated": "2025-12-12",
+      "stars": 5,
+      "title": "",
+      "text": "User friendly.",
+      "version": "10.17.1"
+    },
+    {
+      "id": "a08fea7d-9099-4444-9be9-226f6d6a1256",
+      "date": "2025-12-11",
+      "updated": "2025-12-11",
+      "stars": 5,
+      "title": "",
+      "text": "Great app",
+      "version": "10.17.1"
+    },
+    {
+      "id": "ecc8a5ec-8df9-4405-a387-3460498875e4",
+      "date": "2025-12-11",
+      "updated": "2025-12-11",
+      "stars": 5,
+      "title": "",
+      "text": "good",
+      "version": "10.17.1"
+    },
+    {
+      "id": "a2d5c6c9-0b98-4006-b36b-cdc5c9afd082",
+      "date": "2025-12-10",
+      "updated": "2025-12-10",
+      "stars": 4,
+      "title": "",
+      "text": "good.",
+      "version": "10.17.1"
+    },
+    {
+      "id": "32f2925a-37ad-4ab8-b1e1-6deb43cd247a",
+      "date": "2025-12-09",
+      "updated": "2025-12-09",
+      "stars": 1,
+      "title": "",
+      "text": "this app doesnt seem to work properly. theres always an error in the helpdesk feature, so how can we report or reach the concerned people then?",
+      "version": "10.16.1"
+    },
+    {
+      "id": "fcba3d25-3ae6-48d5-b0b6-3aaf74870ddc",
+      "date": "2025-12-08",
+      "updated": "2025-12-08",
+      "stars": 5,
+      "title": "",
+      "text": "We have another flat at Galaxy Hamilton .Flat number L4. Inorder to remit MMC through ADDA what's the procedure.",
+      "version": "10.16.1"
+    },
+    {
+      "id": "ac68b9de-7ae8-40ea-a4e9-69b61810d3bc",
+      "date": "2025-12-07",
+      "updated": "2025-12-07",
+      "stars": 5,
+      "title": "",
+      "text": "user friendly app",
+      "version": "10.16.1"
+    },
+    {
+      "id": "f4bed084-f217-4306-9a4c-a4b37a19c932",
+      "date": "2025-12-03",
+      "updated": "2025-12-03",
+      "stars": 4,
+      "title": "",
+      "text": "good",
+      "version": "10.16.1"
+    },
+    {
+      "id": "86375825-2fbc-487b-9b15-54a5059e3a9a",
+      "date": "2025-12-02",
+      "updated": "2025-12-02",
+      "stars": 1,
+      "title": "",
+      "text": "useless app. UPI payment not working. if it's not setup by society admin why to even show up as an option. useless and cluttered interface",
+      "version": "10.16.1"
+    },
+    {
+      "id": "1dd4260e-1765-48e2-8043-262423cbd0d1",
+      "date": "2025-12-01",
+      "updated": "2025-12-01",
+      "stars": 5,
+      "title": "",
+      "text": "safe and fast",
+      "version": "10.16.1"
+    },
+    {
+      "id": "6f47b91e-545f-4aa0-8cc4-a78dfe184b1b",
+      "date": "2025-11-30",
+      "updated": "2025-11-30",
+      "stars": 1,
+      "title": "",
+      "text": "again upi not available working",
+      "version": "10.16.1"
+    },
+    {
+      "id": "7dc94b16-0c1b-4029-ac08-15d2dff04d93",
+      "date": "2025-11-30",
+      "updated": "2025-11-30",
+      "stars": 4,
+      "title": "",
+      "text": "should have asked the time of the visit along with the date",
+      "version": "10.16.1"
+    },
+    {
+      "id": "0856f712-4263-4446-95c3-d25ed09b2307",
+      "date": "2025-11-29",
+      "updated": "2025-11-29",
+      "stars": 1,
+      "title": "",
+      "text": "Faltu App : Now they have removed option to make payment through UPI",
+      "version": "10.16.1"
+    },
+    {
+      "id": "6cd2f584-b262-400f-bdbe-f064ac194495",
+      "date": "2025-11-28",
+      "updated": "2025-11-28",
+      "stars": 3,
+      "title": "",
+      "text": "Good service",
+      "version": "10.16.1"
+    },
+    {
+      "id": "8b2513f2-7ab7-465a-b886-c14c8daeec50",
+      "date": "2025-11-25",
+      "updated": "2025-11-25",
+      "stars": 3,
+      "title": "",
+      "text": "error while gpay",
+      "version": "10.16.1"
+    },
+    {
+      "id": "0eb0add6-72f7-413d-8f6f-b2cbfa530a8b",
+      "date": "2025-11-24",
+      "updated": "2025-11-24",
+      "stars": 5,
+      "title": "",
+      "text": "nic",
+      "version": "10.15.1"
+    },
+    {
+      "id": "e7fe93db-24e5-40a6-a68a-32abd2b3f2c5",
+      "date": "2025-11-23",
+      "updated": "2025-11-23",
+      "stars": 5,
+      "title": "",
+      "text": "Very useful and simple app...",
+      "version": "10.16.1"
+    },
+    {
+      "id": "b26c56e7-f36e-485c-89a6-d2f92b0f2daa",
+      "date": "2025-11-23",
+      "updated": "2025-11-23",
+      "stars": 1,
+      "title": "",
+      "text": "how can a company in 2025 store passwords in plaintext like schoolkids and ITCoolies???? is this developed in the gawar cities of Noida and northindia? I have alerted my RWA and they have taken note to move to something else. Unacceptable.",
+      "version": null
+    },
+    {
+      "id": "1f3b3b19-0174-438d-9f2b-1f542df27671",
+      "date": "2025-11-22",
+      "updated": "2025-11-22",
+      "stars": 1,
+      "title": "",
+      "text": "Pathetic app. It doesn't allow payment from UPI IDs although the initial menu does mention the same.",
+      "version": "10.16.1"
+    },
+    {
+      "id": "43d73af9-0c24-4939-acda-d511388310ad",
+      "date": "2025-11-21",
+      "updated": "2025-11-21",
+      "stars": 1,
+      "title": "",
+      "text": "could not able to see upi getway option during payment",
+      "version": "10.16.1"
+    },
+    {
+      "id": "ee9e3492-75b6-4439-8f22-d5792e75746f",
+      "date": "2025-11-20",
+      "updated": "2025-11-20",
+      "stars": 2,
+      "title": "",
+      "text": "payment option thru browser not working properly",
+      "version": "10.16.1"
+    },
+    {
+      "id": "426f06e3-199a-495e-8931-a083b630b113",
+      "date": "2025-11-20",
+      "updated": "2025-11-20",
+      "stars": 5,
+      "title": "",
+      "text": "Why late fee when paying within stipulated time",
+      "version": "10.16.1"
+    },
+    {
+      "id": "c736314b-139d-4591-831d-5554c06c5841",
+      "date": "2025-11-19",
+      "updated": "2025-11-19",
+      "stars": 3,
+      "title": "",
+      "text": "No delays and break in the continuity.",
+      "version": "10.16.1"
+    },
+    {
+      "id": "1d2ecc4b-2bf3-4d6a-88ae-213e8580f911",
+      "date": "2025-11-16",
+      "updated": "2025-11-16",
+      "stars": 2,
+      "title": "",
+      "text": "Why can't the app recognise a new line?",
+      "version": "10.16.1"
+    },
+    {
+      "id": "2eb9d054-f8d9-4462-9d73-9c6eff8b1f69",
+      "date": "2025-11-14",
+      "updated": "2025-11-14",
+      "stars": 5,
+      "title": "",
+      "text": "good",
+      "version": "10.16.1"
+    },
+    {
+      "id": "709bbc85-cd15-4648-9f99-0607195536a7",
+      "date": "2025-11-13",
+      "updated": "2025-11-13",
+      "stars": 2,
+      "title": "",
+      "text": "payment option upi not working",
+      "version": "10.16.1"
+    },
+    {
+      "id": "5565a411-e6c0-4f13-9bff-edd3384d031f",
+      "date": "2025-11-12",
+      "updated": "2025-11-12",
+      "stars": 5,
+      "title": "",
+      "text": "easy to pay",
+      "version": "10.16.1"
+    },
+    {
+      "id": "462ac9fd-cc7b-4ef5-90d7-7b2e83935238",
+      "date": "2025-11-11",
+      "updated": "2025-11-11",
+      "stars": 3,
+      "title": "",
+      "text": "need to be more user friendly",
+      "version": "10.16.1"
+    },
+    {
+      "id": "3402720a-1971-443b-bcf5-315691a06ba4",
+      "date": "2025-11-07",
+      "updated": "2025-11-07",
+      "stars": 4,
+      "title": "",
+      "text": "Good app with useful features and smooth experience. Just a few minor improvements needed for perfection.",
+      "version": "10.16.1"
+    },
+    {
+      "id": "5f4c7fc7-18e0-4606-85f8-7aeeea39214f",
+      "date": "2025-11-07",
+      "updated": "2025-11-07",
+      "stars": 1,
+      "title": "",
+      "text": "Charges very high convenience fee of 3%",
+      "version": "10.16.1"
+    },
+    {
+      "id": "9da6dc70-e35b-4a84-b5c1-6996570e8631",
+      "date": "2025-11-06",
+      "updated": "2025-11-06",
+      "stars": 5,
+      "title": "",
+      "text": "Good",
+      "version": "10.15.1"
+    },
+    {
+      "id": "f0aa8f77-166e-472b-8fac-0819451ecd4e",
+      "date": "2025-11-06",
+      "updated": "2025-11-06",
+      "stars": 5,
+      "title": "",
+      "text": "very nice place to live.",
+      "version": "10.15.1"
+    },
+    {
+      "id": "11feae8f-b9a4-4ec6-b977-0eb6946939f7",
+      "date": "2025-11-02",
+      "updated": "2025-11-02",
+      "stars": 4,
+      "title": "",
+      "text": "very nice",
+      "version": "10.15.1"
+    },
+    {
+      "id": "2326b618-a479-4055-998d-4d7392457b20",
+      "date": "2025-11-02",
+      "updated": "2025-11-02",
+      "stars": 2,
+      "title": "",
+      "text": "great app. please Integrate with paytm and others for automatic payments.",
+      "version": "10.15.1"
+    },
+    {
+      "id": "8f77e736-7580-4ee5-a533-b93d7e764bac",
+      "date": "2025-11-01",
+      "updated": "2025-11-01",
+      "stars": 1,
+      "title": "",
+      "text": "not clearly mentioned month wise maintenance",
+      "version": "10.15.1"
+    },
+    {
+      "id": "5c29fd40-52fb-45df-98c6-db5cc46659fc",
+      "date": "2025-10-30",
+      "updated": "2025-10-30",
+      "stars": 5,
+      "title": "",
+      "text": "good",
+      "version": "10.15.1"
+    },
+    {
+      "id": "4849969d-4b4f-465c-a792-b0bcdef31c6a",
+      "date": "2025-10-27",
+      "updated": "2025-10-27",
+      "stars": 1,
+      "title": "",
+      "text": "payment made and still taking time to update",
+      "version": "10.15.1"
+    },
+    {
+      "id": "0f3f5c52-2c37-45bc-856c-601419b05452",
+      "date": "2025-10-23",
+      "updated": "2025-10-23",
+      "stars": 5,
+      "title": "",
+      "text": "ease of use. quick update on app",
+      "version": "10.15.1"
+    },
+    {
+      "id": "d808a092-09ee-4a06-bed0-e10063b648ae",
+      "date": "2025-10-22",
+      "updated": "2025-10-22",
+      "stars": 5,
+      "title": "",
+      "text": "Good",
+      "version": "10.15.1"
+    },
+    {
+      "id": "d9b202e1-8a82-422a-a347-5c9fff6cb558",
+      "date": "2025-10-22",
+      "updated": "2025-10-22",
+      "stars": 2,
+      "title": "",
+      "text": "Why is this app blocking payment via UPI when Rupay Credit card is being used???",
+      "version": "10.15.1"
+    },
+    {
+      "id": "565c20d1-5379-464d-91a3-e1706c1479ae",
+      "date": "2025-10-21",
+      "updated": "2025-10-21",
+      "stars": 4,
+      "title": "",
+      "text": "Nice app",
+      "version": "10.15.1"
+    },
+    {
+      "id": "6feb5d1a-bfdd-4d68-9188-0ba62e105a17",
+      "date": "2025-10-20",
+      "updated": "2025-10-20",
+      "stars": 3,
+      "title": "",
+      "text": "The app doesn't show all the UPI apps installed on the phone for paying the bills. I have raised ticket several times but they just don't care to acknowledge too. I am interested in using Amazon for UPI payment but I don't see it",
+      "version": "10.15.1"
+    },
+    {
+      "id": "712c9371-aaf9-4c4a-ac9e-4a8c9ed6bf2f",
+      "date": "2025-10-19",
+      "updated": "2025-10-19",
+      "stars": 1,
+      "title": "",
+      "text": "even after payment done of maintenance, still reflecting payment pending or due. soke times we get multiple notifications some we will get any notification.",
+      "version": "10.15.1"
+    },
+    {
+      "id": "b49c3e28-cf42-482e-becd-8d047f2b8930",
+      "date": "2025-10-16",
+      "updated": "2025-10-16",
+      "stars": 1,
+      "title": "",
+      "text": "not user friendly",
+      "version": "10.15.1"
+    },
+    {
+      "id": "8474a08f-6b07-4736-9460-28826b157505",
+      "date": "2025-10-16",
+      "updated": "2025-10-16",
+      "stars": 5,
+      "title": "",
+      "text": "ok",
+      "version": "10.15.1"
+    },
+    {
+      "id": "cecda2bd-fcd6-46bb-91cf-3c062d94940f",
+      "date": "2025-10-15",
+      "updated": "2025-10-15",
+      "stars": 3,
+      "title": "",
+      "text": "go",
+      "version": "10.15.1"
+    },
+    {
+      "id": "d132354d-3c83-472c-b2a1-689f63c6c6a1",
+      "date": "2025-10-14",
+      "updated": "2025-10-14",
+      "stars": 1,
+      "title": "",
+      "text": "very bad even upi is not working very very bad i am fed up with this app hut society having so I do not have other option",
+      "version": "10.15.1"
+    },
+    {
+      "id": "2a7b5586-2bc5-4c5b-8a5d-db56513e201b",
+      "date": "2025-10-14",
+      "updated": "2025-10-14",
+      "stars": 5,
+      "title": "",
+      "text": "easy to use.",
+      "version": "10.15.1"
+    },
+    {
+      "id": "0cdd2973-b2de-45b8-a2cb-cfef5e774419",
+      "date": "2025-10-14",
+      "updated": "2025-10-14",
+      "stars": 5,
+      "title": "",
+      "text": "Excellent app. It is user friendly . thanks",
+      "version": "10.15.1"
+    },
+    {
+      "id": "7a1986cc-f221-4841-b723-8b76bb58dab9",
+      "date": "2025-10-12",
+      "updated": "2025-10-12",
+      "stars": 5,
+      "title": "",
+      "text": "awesome",
+      "version": "10.15.1"
+    },
+    {
+      "id": "4914fdbb-23d5-4bad-a106-3ff3573dda2d",
+      "date": "2025-10-12",
+      "updated": "2025-10-12",
+      "stars": 5,
+      "title": "",
+      "text": "Works good",
+      "version": "10.15.1"
+    },
+    {
+      "id": "cc501037-6173-40e6-835e-2ec29e95aad8",
+      "date": "2025-10-11",
+      "updated": "2025-10-11",
+      "stars": 4,
+      "title": "",
+      "text": "App acha h, month name or show hona chaiye",
+      "version": "10.15.1"
+    },
+    {
+      "id": "e2648137-2bdf-46b9-9cd2-6f1097e1d5a0",
+      "date": "2025-10-06",
+      "updated": "2025-10-06",
+      "stars": 4,
+      "title": "",
+      "text": "Looks like a good bug free app. Does the bare minimum properly.",
+      "version": "10.15.1"
+    },
+    {
+      "id": "1ac9e785-4f61-44db-bf3b-3410c56dcc49",
+      "date": "2025-10-06",
+      "updated": "2025-10-06",
+      "stars": 4,
+      "title": "",
+      "text": "good",
+      "version": "10.15.1"
+    },
+    {
+      "id": "e9f18fb7-9fa2-46f4-be32-738ddc56b9f3",
+      "date": "2025-10-05",
+      "updated": "2025-10-05",
+      "stars": 5,
+      "title": "",
+      "text": "nice job",
+      "version": "10.15.1"
+    },
+    {
+      "id": "140f7521-863f-4d98-93ca-bc975a7da602",
+      "date": "2025-10-04",
+      "updated": "2025-10-04",
+      "stars": 5,
+      "title": "",
+      "text": "excellent",
+      "version": "10.15.1"
+    },
+    {
+      "id": "b4acce73-ad03-4460-89b6-31de9768845a",
+      "date": "2025-10-03",
+      "updated": "2025-10-03",
+      "stars": 1,
+      "title": "",
+      "text": "Very worst experience with ADDA.As a treasurer of a gated villa community ADDA was supposed to ease our burden but what we got is the opposite of it.Whenever residents pay maintenance charges thru App ,it needs to be credited to bank account immediately but it doesn't happen.Our residents have paid their on 1st Oct 2025 and till now the amount is not credited to association account due to which we are unable to pay our FMS provider.Send several mails customer support but no response.",
+      "version": "10.15.1"
+    },
+    {
+      "id": "0e279132-e488-455a-b106-e64b2339a97a",
+      "date": "2025-10-03",
+      "updated": "2025-10-03",
+      "stars": 5,
+      "title": "",
+      "text": "Do not change ADDA. why to go to My Gate?",
+      "version": "10.15.1"
+    },
+    {
+      "id": "8fb7eae2-0383-4fa4-a84a-9b7d0e731876",
+      "date": "2025-10-02",
+      "updated": "2025-10-02",
+      "stars": 1,
+      "title": "",
+      "text": "no proper coordination with society committee",
+      "version": "10.15.1"
+    },
+    {
+      "id": "be291dc2-f0ff-4c98-97c2-d1020d0482ee",
+      "date": "2025-10-02",
+      "updated": "2025-10-02",
+      "stars": 5,
+      "title": "",
+      "text": "ease of use",
+      "version": "10.15.1"
+    },
+    {
+      "id": "0fcc37e7-fc88-4131-b042-abbabafd0021",
+      "date": "2025-10-01",
+      "updated": "2025-10-01",
+      "stars": 5,
+      "title": "",
+      "text": "Very good UX, easy navigation, quick.",
+      "version": "10.15.1"
+    },
+    {
+      "id": "7a19fb51-95c5-4693-8440-6cbc2226de37",
+      "date": "2025-09-28",
+      "updated": "2025-09-28",
+      "stars": 1,
+      "title": "",
+      "text": "Consistent reconciliation issues in the app",
+      "version": "10.15.1"
+    },
+    {
+      "id": "699728b1-57de-40cd-8c97-85a32ed15471",
+      "date": "2025-09-25",
+      "updated": "2025-09-25",
+      "stars": 1,
+      "title": "",
+      "text": "Even after deleting account getting gate visitor aproval calls.",
+      "version": null
+    },
+    {
+      "id": "d1d29ac8-dd2c-4e67-88ad-02fc66d30c95",
+      "date": "2025-09-25",
+      "updated": "2025-09-25",
+      "stars": 5,
+      "title": "",
+      "text": "Good UI less Ads",
+      "version": "10.15.1"
+    },
+    {
+      "id": "86ae151f-74df-4d8f-9315-8320a7690a3b",
+      "date": "2025-09-23",
+      "updated": "2025-09-23",
+      "stars": 5,
+      "title": "",
+      "text": "ಇದು ತುಂಬಾ ಉಪಯುಕ್ತ",
+      "version": "10.15.1"
+    },
+    {
+      "id": "0c3e61f2-4f46-4400-b10b-71ca755cd7cf",
+      "date": "2025-09-23",
+      "updated": "2025-09-23",
+      "stars": 5,
+      "title": "",
+      "text": "later",
+      "version": "10.15.1"
+    },
+    {
+      "id": "90a01b56-7e87-4348-91ce-29862a947bc7",
+      "date": "2025-09-19",
+      "updated": "2025-09-19",
+      "stars": 5,
+      "title": "",
+      "text": "Excellent app. Very useful.",
+      "version": "10.15.1"
+    },
+    {
+      "id": "ff5cc5f1-5290-4700-bc92-7b9aeed5596c",
+      "date": "2025-09-18",
+      "updated": "2025-09-18",
+      "stars": 4,
+      "title": "",
+      "text": "while approving face of a person is not showing..and waiting time for aproval should be increased.",
+      "version": "10.15.1"
+    },
+    {
+      "id": "a866440c-3b9a-494c-b70d-1e54299b6326",
+      "date": "2025-09-15",
+      "updated": "2025-09-15",
+      "stars": 4,
+      "title": "",
+      "text": "good",
+      "version": "10.15.1"
+    },
+    {
+      "id": "2b1c9f5e-90d1-46a7-83c6-b580655d93fe",
+      "date": "2025-09-15",
+      "updated": "2025-09-15",
+      "stars": 5,
+      "title": "",
+      "text": "very convenient maintenance and sinking paying system at ur fingertips...No need to depend on anyone telling u your dues...System calculates it. .You can chevk tje past payment history of you r not sure...No need to worry about physical.receipts....Your unit dues shows all..",
+      "version": "10.15.1"
+    },
+    {
+      "id": "1609e54a-6196-40d9-af9b-2af6c81b842f",
+      "date": "2025-09-14",
+      "updated": "2025-09-14",
+      "stars": 5,
+      "title": "",
+      "text": "Good",
+      "version": "10.15.1"
+    },
+    {
+      "id": "8ca3b82b-2d1f-4011-839a-b5bf725d42c3",
+      "date": "2025-09-12",
+      "updated": "2025-09-12",
+      "stars": 5,
+      "title": "",
+      "text": "Superb platform for Community engagement & information treasure sharing & exchange",
+      "version": "10.15.1"
+    },
+    {
+      "id": "84d2c2d9-d5d7-4e7a-a3c3-681c7d4a3171",
+      "date": "2025-09-12",
+      "updated": "2025-09-12",
+      "stars": 5,
+      "title": "",
+      "text": "good for payment",
+      "version": "10.15.1"
+    },
+    {
+      "id": "6dfedae4-da12-424e-a741-489be94bf214",
+      "date": "2025-09-11",
+      "updated": "2025-09-11",
+      "stars": 5,
+      "title": "",
+      "text": "easy",
+      "version": "10.15.1"
+    },
+    {
+      "id": "41f990d0-8e87-465a-a66d-0220fa659bc2",
+      "date": "2025-09-11",
+      "updated": "2025-09-11",
+      "stars": 5,
+      "title": "",
+      "text": "good",
+      "version": "10.15.1"
+    },
+    {
+      "id": "758ba3f6-bed7-4ab3-8c3e-29e96590eb0d",
+      "date": "2025-09-11",
+      "updated": "2025-09-11",
+      "stars": 5,
+      "title": "",
+      "text": "very nice app",
+      "version": null
+    },
+    {
+      "id": "b0cda7ae-670b-4541-933e-3bd07ec28a53",
+      "date": "2025-09-11",
+      "updated": "2025-09-11",
+      "stars": 3,
+      "title": "",
+      "text": "User experience can be much better.",
+      "version": "10.15.1"
+    },
+    {
+      "id": "e3d591cc-3d2f-4ea9-af82-67caceb46ef6",
+      "date": "2025-09-10",
+      "updated": "2025-09-10",
+      "stars": 5,
+      "title": "",
+      "text": "Best",
+      "version": "10.15.1"
+    },
+    {
+      "id": "867df7d9-8561-4548-bdcb-ec901afc9854",
+      "date": "2025-09-09",
+      "updated": "2025-09-09",
+      "stars": 5,
+      "title": "",
+      "text": "quick payments app",
+      "version": "10.15.1"
+    },
+    {
+      "id": "bbfa31f7-cb63-4bd7-b524-ef083bf56309",
+      "date": "2025-09-09",
+      "updated": "2025-09-09",
+      "stars": 5,
+      "title": "",
+      "text": "good",
+      "version": "10.15.1"
+    },
+    {
+      "id": "c82708c5-3a0a-4646-92df-affc88d16d73",
+      "date": "2025-09-08",
+      "updated": "2025-09-08",
+      "stars": 5,
+      "title": "",
+      "text": "best",
+      "version": "10.15.1"
+    },
+    {
+      "id": "d58f422d-02f8-4ca1-8800-9a969dfd0e3e",
+      "date": "2025-09-07",
+      "updated": "2025-09-07",
+      "stars": 5,
+      "title": "",
+      "text": "good",
+      "version": "10.15.1"
+    },
+    {
+      "id": "597f0be9-2d76-4bc5-b2ee-33204ddad3e4",
+      "date": "2025-09-06",
+      "updated": "2025-09-06",
+      "stars": 1,
+      "title": "",
+      "text": "upi payment doesn't work most of the time",
+      "version": "10.15.1"
+    },
+    {
+      "id": "3666e0ce-5f7a-41b9-93d3-468fcedc4dc9",
+      "date": "2025-09-05",
+      "updated": "2025-09-05",
+      "stars": 5,
+      "title": "",
+      "text": "Best Service 👍",
+      "version": "10.15.1"
+    },
+    {
+      "id": "c2fd651b-5b0d-4b64-8e1f-6fac77d0d0f7",
+      "date": "2025-09-01",
+      "updated": "2025-09-01",
+      "stars": 5,
+      "title": "",
+      "text": "good",
+      "version": "10.14.6"
+    },
+    {
+      "id": "c8634e4c-acec-4d37-a68f-8b441a8b372f",
+      "date": "2025-08-29",
+      "updated": "2025-08-29",
+      "stars": 5,
+      "title": "",
+      "text": "good 👍",
+      "version": "10.14.6"
+    },
+    {
+      "id": "f66137cb-6ef1-4673-9ede-ca930a7b4b13",
+      "date": "2025-08-26",
+      "updated": "2025-08-26",
+      "stars": 5,
+      "title": "",
+      "text": "good",
+      "version": "10.14.6"
+    },
+    {
+      "id": "126bbe0d-ad3e-4e61-9ba7-32f8b734023a",
+      "date": "2025-08-23",
+      "updated": "2025-08-23",
+      "stars": 4,
+      "title": "",
+      "text": "okay",
+      "version": "10.14.6"
+    },
+    {
+      "id": "8a4d392d-1f56-4363-b903-2da781335856",
+      "date": "2025-08-21",
+      "updated": "2025-08-21",
+      "stars": 2,
+      "title": "",
+      "text": "App is ok. But we dont have option to pay by UPI id only it uses installed upi apps but not possible by VPA. Also data not secured as per latest google reports.",
+      "version": "10.14.6"
+    },
+    {
+      "id": "29395587-b641-4230-ae48-c9b77e736c7b",
+      "date": "2025-08-19",
+      "updated": "2025-08-19",
+      "stars": 5,
+      "title": "",
+      "text": "User Friendly App developed to fulfill the society needs",
+      "version": "10.14.6"
+    },
+    {
+      "id": "ccfb915a-4e0d-42d4-ba47-fd8265e4c0fd",
+      "date": "2025-08-19",
+      "updated": "2025-08-19",
+      "stars": 5,
+      "title": "",
+      "text": "Very useful",
+      "version": null
+    },
+    {
+      "id": "a33865f0-4f16-49b5-b2f6-040b2cbbc758",
+      "date": "2025-08-19",
+      "updated": "2025-08-19",
+      "stars": 4,
+      "title": "",
+      "text": "Nice, but one issue. When paying, BHIM is not in the first list, and when you click on the...., it shows a list which has BHIM. But the pay button overlaps with phone controls at the bottom. Have to be very careful and precise to click on the pay button, in such cases.",
+      "version": "10.14.6"
+    },
+    {
+      "id": "6d8a40bc-1014-422b-8fc3-ea3a4e9d13cf",
+      "date": "2025-08-19",
+      "updated": "2025-08-19",
+      "stars": 3,
+      "title": "",
+      "text": "Upi does not work",
+      "version": "10.14.6"
+    },
+    {
+      "id": "b885c0a2-3862-43ac-bd35-0644b66f7a82",
+      "date": "2025-08-17",
+      "updated": "2025-08-17",
+      "stars": 1,
+      "title": "",
+      "text": "got a report my phone number and emails were leaked. thanks",
+      "version": "10.14.6"
+    },
+    {
+      "id": "a3d8e9d8-6998-45f0-b8c5-d4675b75aff2",
+      "date": "2025-08-17",
+      "updated": "2025-08-17",
+      "stars": 1,
+      "title": "",
+      "text": "Very pathetic service, so we have removed it from our Society.",
+      "version": "10.14.6"
+    },
+    {
+      "id": "795cc30f-b3f3-4570-9201-67b9af35bb13",
+      "date": "2025-08-16",
+      "updated": "2025-08-16",
+      "stars": 5,
+      "title": "",
+      "text": "User friendly App. Easy for payment. It provides you various available options for payment. After payment of the bill, it will show receipt of the same.",
+      "version": "10.14.6"
+    },
+    {
+      "id": "ec0f42a1-1481-4188-86eb-dd77dd14be80",
+      "date": "2025-08-16",
+      "updated": "2025-08-16",
+      "stars": 5,
+      "title": "",
+      "text": "good app",
+      "version": "10.14.6"
+    },
+    {
+      "id": "57a73a3e-0cd9-482d-8655-092d0bd838f0",
+      "date": "2025-08-13",
+      "updated": "2025-08-13",
+      "stars": 1,
+      "title": "",
+      "text": "notification are not popping, garbage app",
+      "version": "10.9.2"
+    },
+    {
+      "id": "2db5b830-46c1-4370-9fd3-7fff6579b354",
+      "date": "2025-08-12",
+      "updated": "2025-08-12",
+      "stars": 1,
+      "title": "",
+      "text": "No app support available, I was wrongly charged an extra fee for payment. They are not responding. Scammers.",
+      "version": "10.14.6"
+    },
+    {
+      "id": "908df8bd-c9ba-4c6e-805b-93da73bce4bd",
+      "date": "2025-08-12",
+      "updated": "2025-08-12",
+      "stars": 5,
+      "title": "",
+      "text": "thanks you",
+      "version": "10.14.6"
+    },
+    {
+      "id": "8edfd8ba-fb97-4348-886a-1c7462992565",
+      "date": "2025-08-11",
+      "updated": "2025-08-11",
+      "stars": 5,
+      "title": "",
+      "text": "Good app",
+      "version": "10.14.6"
+    },
+    {
+      "id": "b43b69ae-557a-4c5c-8e58-a2589aaeb15a",
+      "date": "2025-08-09",
+      "updated": "2025-08-09",
+      "stars": 5,
+      "title": "",
+      "text": "good app, user friendly.",
+      "version": "10.14.6"
+    },
+    {
+      "id": "0ed7b27d-1ebf-4d84-bbfa-04f7d829d78c",
+      "date": "2025-08-09",
+      "updated": "2025-08-09",
+      "stars": 5,
+      "title": "",
+      "text": "one of the best app",
+      "version": "10.14.6"
+    },
+    {
+      "id": "b1f71371-4fac-4d38-a190-1735b1a0b61c",
+      "date": "2025-08-08",
+      "updated": "2025-08-08",
+      "stars": 5,
+      "title": "",
+      "text": "very nice and useful app",
+      "version": "10.14.6"
+    },
+    {
+      "id": "f30c8161-bbf9-400c-8b59-89c67ec0c09d",
+      "date": "2025-08-06",
+      "updated": "2025-08-06",
+      "stars": 5,
+      "title": "",
+      "text": "nicee",
+      "version": "10.14.6"
+    },
+    {
+      "id": "a7667393-b2b1-4482-b68a-fe774a4eff7a",
+      "date": "2025-08-05",
+      "updated": "2025-08-05",
+      "stars": 4,
+      "title": "",
+      "text": "very nice 👍",
+      "version": "10.14.6"
+    },
+    {
+      "id": "482e5d08-8de4-4318-b46e-b91166e6d84c",
+      "date": "2025-08-05",
+      "updated": "2025-08-05",
+      "stars": 2,
+      "title": "",
+      "text": "please allow the resident to do pre approve many delivery apps in one time and include meesho app",
+      "version": "10.14.6"
+    },
+    {
+      "id": "b57c346b-d9cc-4ff2-b481-2a3ee7c0023a",
+      "date": "2025-08-04",
+      "updated": "2025-08-04",
+      "stars": 1,
+      "title": "",
+      "text": "Inside my listing if you put any adv. Its takes only 2 image...",
+      "version": "10.14.6"
+    },
+    {
+      "id": "ef51a729-4c1b-4da8-b7ed-85e91c707203",
+      "date": "2025-08-04",
+      "updated": "2025-08-04",
+      "stars": 1,
+      "title": "",
+      "text": "Disastrous user experience",
+      "version": "10.14.6"
+    },
+    {
+      "id": "dd60dee7-a495-46c6-9bfd-536cf00ddae1",
+      "date": "2025-08-03",
+      "updated": "2025-08-03",
+      "stars": 5,
+      "title": "",
+      "text": "good",
+      "version": "10.14.6"
+    },
+    {
+      "id": "cf57808a-52fc-447a-95a3-e5844a8c6874",
+      "date": "2025-08-02",
+      "updated": "2025-08-02",
+      "stars": 5,
+      "title": "",
+      "text": "very useful and user friendly",
+      "version": "10.14.6"
+    },
+    {
+      "id": "697c6537-570e-417d-91a0-fb5998bbae75",
+      "date": "2025-08-01",
+      "updated": "2025-08-01",
+      "stars": 5,
+      "title": "",
+      "text": "Good",
+      "version": "10.14.6"
+    },
+    {
+      "id": "c24d3632-4960-4cfe-9c51-f404ff0a59d1",
+      "date": "2025-08-01",
+      "updated": "2025-08-01",
+      "stars": 1,
+      "title": "",
+      "text": "they have massive payment issues and payments on older phones doesn't work had to install the app on a different phone and then pay, forced to use it because all community works on this forum. not at all a good app",
+      "version": "10.14.6"
+    },
+    {
+      "id": "83ce4fc3-9176-455e-b9f1-fd67da62e8d4",
+      "date": "2025-08-01",
+      "updated": "2025-08-01",
+      "stars": 1,
+      "title": "",
+      "text": "worst app and customer service support..they can't even fix their own app issues.",
+      "version": "10.14.6"
+    },
+    {
+      "id": "3627cf6c-287f-4551-8128-af81af966efb",
+      "date": "2025-08-01",
+      "updated": "2025-08-01",
+      "stars": 5,
+      "title": "",
+      "text": "Good one",
+      "version": "10.14.6"
+    },
+    {
+      "id": "d5fcbe27-89f6-42a8-9300-7b066dde2f46",
+      "date": "2025-08-01",
+      "updated": "2025-08-01",
+      "stars": 5,
+      "title": "",
+      "text": "Please add Auto-pay option",
+      "version": "10.14.6"
+    },
+    {
+      "id": "3acda227-2794-4b83-a7e4-f15207779e62",
+      "date": "2025-07-30",
+      "updated": "2025-07-30",
+      "stars": 5,
+      "title": "",
+      "text": "good 👍",
+      "version": "10.14.6"
+    },
+    {
+      "id": "7a9fe383-c343-41ee-b1ff-91e0f6f3ddd8",
+      "date": "2025-07-30",
+      "updated": "2025-07-30",
+      "stars": 1,
+      "title": "",
+      "text": "the worst to ever exist",
+      "version": "10.14.6"
+    },
+    {
+      "id": "882be8cd-ac94-41d8-bef9-9ab1f2f28896",
+      "date": "2025-07-28",
+      "updated": "2025-07-28",
+      "stars": 2,
+      "title": "",
+      "text": "Lousy app! nothing like MyGate. Has so many flaws that I cannot even begin to list. For ex, if an entry has been marked to your house by mistake, it cannot be changed. Loads of glitches where notifications don't pop up. For apartment residents who are dependent on apps like these....this is a pain and causes immense confusion and stress. They have a long long way to go to make it seamless!",
+      "version": null
+    },
+    {
+      "id": "9f613984-e440-452b-a14a-1357ffd27957",
+      "date": "2025-07-27",
+      "updated": "2025-07-27",
+      "stars": 5,
+      "title": "",
+      "text": "find user frendly",
+      "version": "10.14.6"
+    },
+    {
+      "id": "6e816ec3-8c99-4235-90fe-dce0607b00ce",
+      "date": "2025-07-23",
+      "updated": "2025-07-23",
+      "stars": 3,
+      "title": "",
+      "text": "overall decent app. TOO MANY UPDATES are annoying when everytime I want to approve a guest it reroutes to update app.",
+      "version": "10.14.6"
+    },
+    {
+      "id": "e018ef4c-44ce-40af-972f-630ac9bb40a0",
+      "date": "2025-07-22",
+      "updated": "2025-07-22",
+      "stars": 4,
+      "title": "",
+      "text": "good",
+      "version": "10.14.6"
+    },
+    {
+      "id": "7e4c03a1-432e-429d-8030-ce118dca08c3",
+      "date": "2025-07-21",
+      "updated": "2025-07-21",
+      "stars": 3,
+      "title": "",
+      "text": "app is good but Inka update khatam ho nahi ho rahe..",
+      "version": "10.14.6"
+    },
+    {
+      "id": "fd412f64-4b1a-4f9c-ad6f-ea1ff2026df4",
+      "date": "2025-07-21",
+      "updated": "2025-07-21",
+      "stars": 5,
+      "title": "",
+      "text": "Good and Fast",
+      "version": "10.14.4"
+    },
+    {
+      "id": "6cf311b5-cc52-4116-982b-6b8f5fceaeca",
+      "date": "2025-07-20",
+      "updated": "2025-07-20",
+      "stars": 4,
+      "title": "",
+      "text": "good",
+      "version": "10.14.5"
+    },
+    {
+      "id": "1abbe4fd-0832-4caa-ae7a-fb29cfd24658",
+      "date": "2025-07-19",
+      "updated": "2025-07-19",
+      "stars": 2,
+      "title": "",
+      "text": "overall the app is good but during the time of approval the notification sound keeps coming across all our phones at home even after its approved. The lag is embarrassingly horrible! Do better!",
+      "version": "10.14.5"
+    },
+    {
+      "id": "5afc705b-cc11-42ea-a8df-5c1718006897",
+      "date": "2025-07-17",
+      "updated": "2025-07-17",
+      "stars": 3,
+      "title": "",
+      "text": "Buggy new version. Homepage has gone blank",
+      "version": "10.14.5"
+    },
+    {
+      "id": "5bbf3cab-e349-420d-8455-f19545c41fc4",
+      "date": "2025-07-14",
+      "updated": "2025-07-14",
+      "stars": 4,
+      "title": "",
+      "text": "Very good app, user friendly",
+      "version": "10.14.4"
+    },
+    {
+      "id": "44d16b30-f53b-473e-80e0-8ca77184c4c8",
+      "date": "2025-07-12",
+      "updated": "2025-07-12",
+      "stars": 1,
+      "title": "",
+      "text": "App is not installing. No progress after 72%. Tried many times on redmi 30a",
+      "version": null
+    },
+    {
+      "id": "a9cb6e7f-e5bd-4e89-acc2-88057a3f071f",
+      "date": "2025-07-12",
+      "updated": "2025-07-12",
+      "stars": 5,
+      "title": "",
+      "text": "nice",
+      "version": "10.14.4"
+    },
+    {
+      "id": "3d94e199-c361-47de-ac5c-dc11aef47e25",
+      "date": "2025-07-12",
+      "updated": "2025-07-12",
+      "stars": 5,
+      "title": "",
+      "text": "good",
+      "version": "10.14.4"
+    },
+    {
+      "id": "b5c76038-d5e0-471c-80d7-96bc3af8ba29",
+      "date": "2025-07-11",
+      "updated": "2025-07-11",
+      "stars": 5,
+      "title": "",
+      "text": "okk",
+      "version": "10.14.4"
+    },
+    {
+      "id": "b2d38e69-a6b6-4806-9d2a-4d17e05e2e80",
+      "date": "2025-07-11",
+      "updated": "2025-07-11",
+      "stars": 2,
+      "title": "",
+      "text": "not user friendly while making payments",
+      "version": "10.14.4"
+    },
+    {
+      "id": "66b41b72-e76d-4493-bb4e-37c36f0b67e8",
+      "date": "2025-07-11",
+      "updated": "2025-07-11",
+      "stars": 4,
+      "title": "",
+      "text": "good",
+      "version": "10.14.4"
+    },
+    {
+      "id": "d4df05c4-aa07-43e6-ab9d-7b686ab4ff77",
+      "date": "2025-07-10",
+      "updated": "2025-07-10",
+      "stars": 1,
+      "title": "",
+      "text": "worst it doesn't work",
+      "version": "10.14.4"
+    },
+    {
+      "id": "6b01ee3b-7e20-4307-a548-dc4b5acc52dc",
+      "date": "2025-07-10",
+      "updated": "2025-07-10",
+      "stars": 5,
+      "title": "",
+      "text": "👍 good",
+      "version": "10.14.4"
+    },
+    {
+      "id": "6dc0c4ec-9e48-4317-8900-3e88329ee294",
+      "date": "2025-07-09",
+      "updated": "2025-07-09",
+      "stars": 1,
+      "title": "",
+      "text": "I made a transaction which dropped and made other transaction and i encountered same issue while my amount got deducted from vank twice and still the payment is pending in appartment app",
+      "version": "10.14.4"
+    },
+    {
+      "id": "39102ff9-15b2-4589-b6ce-73dd622a4072",
+      "date": "2025-07-07",
+      "updated": "2025-07-07",
+      "stars": 4,
+      "title": "",
+      "text": "Maintanance charges payment method good",
+      "version": "10.14.4"
+    },
+    {
+      "id": "9a56e96d-37e9-41c4-86c4-f84148ed46d1",
+      "date": "2025-07-07",
+      "updated": "2025-07-07",
+      "stars": 5,
+      "title": "",
+      "text": "good experience",
+      "version": "10.14.4"
+    },
+    {
+      "id": "86ca41b5-dae6-4831-a9a5-0541b65400a3",
+      "date": "2025-07-06",
+      "updated": "2025-07-06",
+      "stars": 5,
+      "title": "",
+      "text": "Easy and super fast app 💯",
+      "version": "10.14.4"
+    },
+    {
+      "id": "141ec5c4-4163-43a3-9e8e-f93684581dc7",
+      "date": "2025-07-06",
+      "updated": "2025-07-06",
+      "stars": 5,
+      "title": "",
+      "text": "fast response",
+      "version": "10.14.4"
+    },
+    {
+      "id": "840e3c49-eb3a-43b8-90c5-38ea7a2e89b6",
+      "date": "2025-07-06",
+      "updated": "2025-07-06",
+      "stars": 5,
+      "title": "",
+      "text": "excellent service",
+      "version": "10.14.4"
+    },
+    {
+      "id": "5ab6f091-7bb9-480a-accf-e5fe608a1fe3",
+      "date": "2025-07-05",
+      "updated": "2025-07-05",
+      "stars": 2,
+      "title": "",
+      "text": "charges on payments via credit card are to HIGH.",
+      "version": "10.14.4"
+    },
+    {
+      "id": "6790bf31-ca89-40b0-8f28-1ad9c20445d7",
+      "date": "2025-07-05",
+      "updated": "2025-07-05",
+      "stars": 5,
+      "title": "",
+      "text": "Very easy and quick payment of flat maintenance. Like it",
+      "version": "10.14.4"
+    },
+    {
+      "id": "930a539b-d5d0-48ec-aa5c-ef5a70a50be8",
+      "date": "2025-07-04",
+      "updated": "2025-07-04",
+      "stars": 1,
+      "title": "",
+      "text": "payment via laptop not going through.",
+      "version": "10.14.4"
+    },
+    {
+      "id": "bd261256-29c0-4c06-bf80-e59bf9b70f83",
+      "date": "2025-07-02",
+      "updated": "2025-07-02",
+      "stars": 5,
+      "title": "",
+      "text": "Very good quick and easy bill payment done on ADDA through Google Play 👌",
+      "version": "10.14.4"
+    },
+    {
+      "id": "a267adef-cb43-4604-91cd-06149c0aa8bb",
+      "date": "2025-07-02",
+      "updated": "2025-07-02",
+      "stars": 1,
+      "title": "",
+      "text": "worst app... never works properly and charges are too high.",
+      "version": null
+    },
+    {
+      "id": "cacf61a9-de58-4f7b-b887-f038d1184189",
+      "date": "2025-07-02",
+      "updated": "2025-07-02",
+      "stars": 5,
+      "title": "",
+      "text": "best app",
+      "version": "10.14.4"
+    },
+    {
+      "id": "3dd8954b-5199-43fa-be8a-fae38885e74a",
+      "date": "2025-07-01",
+      "updated": "2025-07-01",
+      "stars": 5,
+      "title": "",
+      "text": "good",
+      "version": "10.14.4"
+    },
+    {
+      "id": "d6382b2a-d3a1-4328-bf0b-c80ba0ba8cd3",
+      "date": "2025-07-01",
+      "updated": "2025-07-01",
+      "stars": 5,
+      "title": "",
+      "text": "Great for paying maintenance charges with ease",
+      "version": "10.14.4"
+    },
+    {
+      "id": "1c386b47-3eaa-4053-a052-285efefe433a",
+      "date": "2025-07-01",
+      "updated": "2025-07-01",
+      "stars": 5,
+      "title": "",
+      "text": "good",
+      "version": "10.14.4"
+    },
+    {
+      "id": "931e7bf9-a9dd-41a7-aa2a-f38ebf768fa0",
+      "date": "2025-06-29",
+      "updated": "2025-06-29",
+      "stars": 5,
+      "title": "",
+      "text": "nice",
+      "version": "10.14.4"
+    },
+    {
+      "id": "91dada98-127f-434f-9b5b-cf606eece94d",
+      "date": "2025-06-29",
+      "updated": "2025-06-29",
+      "stars": 1,
+      "title": "",
+      "text": "There is no option to contact ADDA support team, the only option is mail them and you do not get any response",
+      "version": "10.14.4"
+    },
+    {
+      "id": "02769764-debb-4828-89b6-c710ce45ff66",
+      "date": "2025-06-29",
+      "updated": "2025-06-29",
+      "stars": 5,
+      "title": "",
+      "text": "very good",
+      "version": "10.14.4"
+    },
+    {
+      "id": "8a90132d-581a-4f1b-8ad9-d630a1cd910c",
+      "date": "2025-06-27",
+      "updated": "2025-06-27",
+      "stars": 1,
+      "title": "",
+      "text": "doesn't allow to accept guest",
+      "version": "10.14.4"
+    },
+    {
+      "id": "447a4e18-638e-499c-bf7f-58fd62e3dcd9",
+      "date": "2025-06-27",
+      "updated": "2025-06-27",
+      "stars": 5,
+      "title": "",
+      "text": "Nice one 👍",
+      "version": "10.14.4"
+    },
+    {
+      "id": "1a4c538e-8d0a-4e7d-8894-5cd13d00fb25",
+      "date": "2025-06-25",
+      "updated": "2025-06-25",
+      "stars": 5,
+      "title": "",
+      "text": "good",
+      "version": "10.7.5"
+    },
+    {
+      "id": "fa38e218-e5db-4c16-a89e-dea975df7689",
+      "date": "2025-06-25",
+      "updated": "2025-06-25",
+      "stars": 5,
+      "title": "",
+      "text": "good",
+      "version": null
+    },
+    {
+      "id": "083d8c26-76f1-4bee-8022-f3a3fb503b6c",
+      "date": "2025-06-23",
+      "updated": "2025-06-23",
+      "stars": 3,
+      "title": "",
+      "text": "little tricky",
+      "version": "10.14.3"
+    },
+    {
+      "id": "e2d5702a-8e17-4b83-9ebe-e4215f491c34",
+      "date": "2025-06-22",
+      "updated": "2025-06-22",
+      "stars": 2,
+      "title": "",
+      "text": "In All Society user adda app dont have options of forgot password or check credentials. already sent. its Getkeeper app related",
+      "version": "10.14.3"
+    },
+    {
+      "id": "39803bbf-ddea-40c0-9c41-1f53b94b74de",
+      "date": "2025-06-22",
+      "updated": "2025-06-22",
+      "stars": 5,
+      "title": "",
+      "text": "very nice",
+      "version": "10.14.3"
+    },
+    {
+      "id": "ebe1f540-985d-47f1-bf1b-75ddc91d04b9",
+      "date": "2025-06-20",
+      "updated": "2025-06-20",
+      "stars": 1,
+      "title": "",
+      "text": "I have put up several complaints regarding my visitor approval notification but in vain. my phone doesn't ring for approval when gatekeeper seeks permission for visitor entry. As a result lot of deliveries getting blotched. None has attended or replied to my issue. NBH is so much better",
+      "version": "10.14.3"
+    },
+    {
+      "id": "8090f65f-a94a-4c43-8c83-52c93398d5e3",
+      "date": "2025-06-20",
+      "updated": "2025-06-20",
+      "stars": 5,
+      "title": "",
+      "text": "Very convinent to pay maintenance. please create a feature to create custome date reminders.",
+      "version": "10.14.3"
+    },
+    {
+      "id": "5d6505f9-229b-4b55-87be-82687d8fb6ad",
+      "date": "2025-06-19",
+      "updated": "2025-06-19",
+      "stars": 5,
+      "title": "",
+      "text": "good",
+      "version": "10.14.2"
+    },
+    {
+      "id": "c998c5c1-7603-473d-948c-ebd9635fc133",
+      "date": "2025-06-12",
+      "updated": "2025-06-12",
+      "stars": 1,
+      "title": "",
+      "text": "Clicking on the Create New Account option is just taking to a blank white page. Also, I tried logging in with my phone number without creating an account. Instead of suggesting an account doesn't exist, it has been showing captcha verification failed. Seems this app is being maintained very poorly.",
+      "version": "10.14.2"
+    },
+    {
+      "id": "290685fb-94fb-48e7-a0a7-c22e1a369fbb",
+      "date": "2025-06-12",
+      "updated": "2025-06-12",
+      "stars": 5,
+      "title": "",
+      "text": "xcellent",
+      "version": "10.14.2"
+    },
+    {
+      "id": "8f60433e-960c-4a2d-afa8-9bbb69c3c1a6",
+      "date": "2025-06-11",
+      "updated": "2025-06-11",
+      "stars": 1,
+      "title": "",
+      "text": "useless app..",
+      "version": "10.14.2"
+    },
+    {
+      "id": "31145acd-2074-4600-9ea2-f9b40ebd74ac",
+      "date": "2025-06-11",
+      "updated": "2025-06-11",
+      "stars": 5,
+      "title": "",
+      "text": "ni ce",
+      "version": "10.14.2"
+    },
+    {
+      "id": "c23289c8-3507-4506-b308-0af7c6a290c3",
+      "date": "2025-06-08",
+      "updated": "2025-06-08",
+      "stars": 4,
+      "title": "",
+      "text": "bill receipt share option should be there after payment of bill.",
+      "version": "10.14.2"
+    },
+    {
+      "id": "75680d9f-b55b-4141-8ccf-3b937231ae9f",
+      "date": "2025-06-07",
+      "updated": "2025-06-07",
+      "stars": 1,
+      "title": "",
+      "text": "payment options showing icici mobile but always getting error",
+      "version": "10.14.2"
+    },
+    {
+      "id": "137c7a04-d5f3-4098-9735-cca744f89f5c",
+      "date": "2025-06-07",
+      "updated": "2025-06-07",
+      "stars": 5,
+      "title": "",
+      "text": "excellent performance",
+      "version": "10.14.2"
+    },
+    {
+      "id": "5db4c2d0-bd54-4bb8-ab59-84180426d313",
+      "date": "2025-06-06",
+      "updated": "2025-06-06",
+      "stars": 2,
+      "title": "",
+      "text": "okay",
+      "version": "10.14.2"
+    },
+    {
+      "id": "16ceeb0b-20da-44a3-98d1-3516e8403077",
+      "date": "2025-06-05",
+      "updated": "2025-06-05",
+      "stars": 1,
+      "title": "",
+      "text": "Interface is quite slow and changes are not updated timely even after payments are made.",
+      "version": "10.14.2"
+    },
+    {
+      "id": "200b7b9b-b0b0-440a-88f3-c658ed6e7128",
+      "date": "2025-06-04",
+      "updated": "2025-06-04",
+      "stars": 5,
+      "title": "",
+      "text": "Excellent",
+      "version": "10.14.2"
+    },
+    {
+      "id": "c9e3c070-082c-406d-83e2-410ba0943efd",
+      "date": "2025-06-03",
+      "updated": "2025-06-03",
+      "stars": 5,
+      "title": "",
+      "text": "ok",
+      "version": "10.14.2"
+    },
+    {
+      "id": "c45619b9-21a8-4183-ba06-1a8913b2b459",
+      "date": "2025-06-03",
+      "updated": "2025-06-03",
+      "stars": 4,
+      "title": "",
+      "text": "ok",
+      "version": "10.14.2"
+    },
+    {
+      "id": "93566b01-aa1f-4633-93fe-745b2e80c900",
+      "date": "2025-06-02",
+      "updated": "2025-06-02",
+      "stars": 4,
+      "title": "",
+      "text": "The printing word and receipt should be spast.",
+      "version": "10.14.2"
+    },
+    {
+      "id": "4fdf8765-e791-43cc-9474-0f3449c10471",
+      "date": "2025-06-02",
+      "updated": "2025-06-02",
+      "stars": 2,
+      "title": "",
+      "text": "though the app somewhat good, payment methods with razorpay is a downside. exorbitant convinience fee for all payment other than UPI id is exorbitant. This is like paying any other utility bills and they should discuss with razorpay and withdraw the charges.",
+      "version": "10.14.2"
+    },
+    {
+      "id": "144fdb64-fa38-44be-8a3e-ca2d3019151d",
+      "date": "2025-06-02",
+      "updated": "2025-06-02",
+      "stars": 5,
+      "title": "",
+      "text": "very nice",
+      "version": "10.14.2"
+    },
+    {
+      "id": "4aa272db-b011-4e31-bfb1-c5faf004d6bd",
+      "date": "2025-06-01",
+      "updated": "2025-06-01",
+      "stars": 5,
+      "title": "",
+      "text": "simply fantastic",
+      "version": "10.14.2"
+    },
+    {
+      "id": "20aa1e42-857b-4ee6-a0c8-ef9d3d6eeec9",
+      "date": "2025-06-01",
+      "updated": "2025-06-01",
+      "stars": 1,
+      "title": "",
+      "text": "they had a data breach and my personal details were in the dark web. i verified the breach data and found my name phonenumber and email. go to breachsense or use googles dark web monitoring tool and it will tell u abt the leak from adda.io",
+      "version": "10.13.2"
+    },
+    {
+      "id": "5562c50c-6642-4793-aede-1ef1fd1558a7",
+      "date": "2025-06-01",
+      "updated": "2025-06-01",
+      "stars": 5,
+      "title": "",
+      "text": "good",
+      "version": "10.14.2"
+    },
+    {
+      "id": "8c0ee338-d674-4a0f-a942-78c3c54928cf",
+      "date": "2025-05-31",
+      "updated": "2025-05-31",
+      "stars": 5,
+      "title": "",
+      "text": "good",
+      "version": "10.14.2"
+    },
+    {
+      "id": "ce837783-9919-41ca-b567-dd40c04366f1",
+      "date": "2025-05-31",
+      "updated": "2025-05-31",
+      "stars": 5,
+      "title": "",
+      "text": "Good",
+      "version": "10.14.2"
+    },
+    {
+      "id": "83f53827-fc96-4c75-918e-154dfca1e2e9",
+      "date": "2025-05-30",
+      "updated": "2025-05-30",
+      "stars": 5,
+      "title": "",
+      "text": "Appreciate the new releases Community WhatsApp Groups. keep it up team!!",
+      "version": "10.14.2"
+    },
+    {
+      "id": "68fcaa75-dc6b-4f5d-b2b2-f0a30535ddc9",
+      "date": "2025-05-30",
+      "updated": "2025-05-30",
+      "stars": 5,
+      "title": "",
+      "text": "ADDA is a must-have app for any housing society. It simplifies everything—maintenance payments, facility bookings, visitor management, and community updates. The app is easy to use and makes communication between residents and the committee super smooth. I especially love the transparency in billing and the ability to raise and track complaints. It’s reliable, efficient, and has made our society living stress-free. Highly recommended!",
+      "version": null
+    },
+    {
+      "id": "98eb53fb-7ad3-4b7e-abe8-3f4c6bb1c723",
+      "date": "2025-05-30",
+      "updated": "2025-05-30",
+      "stars": 5,
+      "title": "",
+      "text": "Great app! Perfect for large housing societies.",
+      "version": "10.14.2"
+    },
+    {
+      "id": "677f59df-aad6-4e7e-bc9b-25f57fca3fa1",
+      "date": "2025-05-30",
+      "updated": "2025-05-30",
+      "stars": 1,
+      "title": "",
+      "text": "Requesting everyone to get rid of this app immediately. Just received a report from Google that this app has leaked important information like name, address, email onto the dark web. Requesting Google as well to ban this app ASAP.",
+      "version": "10.3.5"
+    },
+    {
+      "id": "fcbbe736-c371-4544-8f69-32f003028672",
+      "date": "2025-05-27",
+      "updated": "2025-05-27",
+      "stars": 5,
+      "title": "",
+      "text": "love it",
+      "version": "10.14.2"
+    },
+    {
+      "id": "dd2eb541-e3bb-4501-bbae-292a317a21ec",
+      "date": "2025-05-24",
+      "updated": "2025-05-24",
+      "stars": 5,
+      "title": "",
+      "text": "it's pretty cool 😁",
+      "version": "10.14.2"
+    },
+    {
+      "id": "1c7be868-975c-437c-9b64-74aa09e1c25d",
+      "date": "2025-05-21",
+      "updated": "2025-05-21",
+      "stars": 1,
+      "title": "",
+      "text": "worst app and just for extracting extra money.",
+      "version": "10.14.2"
+    },
+    {
+      "id": "98deec15-5472-417c-b744-c0e60d468ef5",
+      "date": "2025-05-20",
+      "updated": "2025-05-20",
+      "stars": 1,
+      "title": "",
+      "text": "Vehicle entry in and out should be there my gate has every vendor or like fruit wala pav wala notification come on my gate",
+      "version": "10.14.2"
+    },
+    {
+      "id": "f6b84aeb-ecc5-4876-bc99-17f990b578a6",
+      "date": "2025-05-19",
+      "updated": "2025-05-19",
+      "stars": 5,
+      "title": "",
+      "text": "very nice 👍",
+      "version": "10.14.0"
+    },
+    {
+      "id": "c88b83b6-63d1-4b8f-8b22-be83ca573d0d",
+      "date": "2025-05-18",
+      "updated": "2025-05-18",
+      "stars": 4,
+      "title": "",
+      "text": "good one at first time use",
+      "version": "10.14.0"
+    },
+    {
+      "id": "5c55d85b-b980-410d-a1d8-9a9c7fd71350",
+      "date": "2025-05-15",
+      "updated": "2025-05-15",
+      "stars": 4,
+      "title": "",
+      "text": "good",
+      "version": "10.14.0"
+    },
+    {
+      "id": "24e0e50b-9687-4326-b10d-f7df1b8582c9",
+      "date": "2025-05-15",
+      "updated": "2025-05-15",
+      "stars": 1,
+      "title": "",
+      "text": "very poor app",
+      "version": "10.14.0"
+    },
+    {
+      "id": "5710bea7-8465-42d3-b3e7-739a48fc82dc",
+      "date": "2025-05-14",
+      "updated": "2025-05-14",
+      "stars": 5,
+      "title": "",
+      "text": "Quick and safe settlement process.",
+      "version": "10.14.0"
+    },
+    {
+      "id": "625781fe-a662-4ec9-9df7-27768c18ef08",
+      "date": "2025-05-14",
+      "updated": "2025-05-14",
+      "stars": 5,
+      "title": "",
+      "text": "Good",
+      "version": "10.14.0"
+    },
+    {
+      "id": "2c8e52dd-7aab-4dc7-8ef8-e29e0cc9d127",
+      "date": "2025-05-14",
+      "updated": "2025-05-14",
+      "stars": 5,
+      "title": "",
+      "text": "friendly App",
+      "version": "10.14.0"
+    },
+    {
+      "id": "c96bc5ab-6f59-4148-aa7c-9cda7b8a299b",
+      "date": "2025-05-14",
+      "updated": "2025-05-14",
+      "stars": 5,
+      "title": "",
+      "text": "easy to download . love the app",
+      "version": "10.13.2"
+    },
+    {
+      "id": "3e78c248-ecb5-4a35-b6b1-d45d87faaa38",
+      "date": "2025-05-13",
+      "updated": "2025-05-13",
+      "stars": 5,
+      "title": "",
+      "text": "Lilac maintenance bill",
+      "version": "10.14.0"
+    },
+    {
+      "id": "f44498cf-8496-48b4-8ec0-2aeaa7b151bb",
+      "date": "2025-05-12",
+      "updated": "2025-05-12",
+      "stars": 1,
+      "title": "",
+      "text": "payment not track back",
+      "version": "10.14.0"
+    },
+    {
+      "id": "77983dde-c71e-493b-b266-555cd17b5b03",
+      "date": "2025-05-12",
+      "updated": "2025-05-12",
+      "stars": 5,
+      "title": "",
+      "text": "good",
+      "version": "10.14.0"
+    },
+    {
+      "id": "a4724d4b-285d-4847-8ecf-f3ca01cc7176",
+      "date": "2025-05-11",
+      "updated": "2025-05-11",
+      "stars": 1,
+      "title": "",
+      "text": "I have installed this app, but it doesn't load and white screen continues. Tried several times but it doesn't work.",
+      "version": "10.14.0"
+    },
+    {
+      "id": "c7eb7ae5-6030-4102-a391-fb2659619988",
+      "date": "2025-05-11",
+      "updated": "2025-05-11",
+      "stars": 5,
+      "title": "",
+      "text": "good",
+      "version": "10.14.0"
+    },
+    {
+      "id": "a1e2da36-c677-4be7-9ffb-ccf6a5c7fb86",
+      "date": "2025-05-10",
+      "updated": "2025-05-10",
+      "stars": 5,
+      "title": "",
+      "text": "good app",
+      "version": "10.14.0"
+    },
+    {
+      "id": "a3387ed0-d9bb-4dd8-91ae-821f3af2c8dc",
+      "date": "2025-05-10",
+      "updated": "2025-05-10",
+      "stars": 5,
+      "title": "",
+      "text": "Nice Experience",
+      "version": "10.14.0"
+    },
+    {
+      "id": "0ed8425f-1c26-482f-bba1-3281e2b1e961",
+      "date": "2025-05-10",
+      "updated": "2025-05-10",
+      "stars": 1,
+      "title": "",
+      "text": "had tough time making payments through your website very bad ui",
+      "version": "10.14.0"
+    },
+    {
+      "id": "4acb8351-f110-4ea5-8294-0f6bfd5ca756",
+      "date": "2025-05-09",
+      "updated": "2025-05-09",
+      "stars": 5,
+      "title": "",
+      "text": "great",
+      "version": "10.14.0"
+    },
+    {
+      "id": "d640e4f1-cfcc-4a8f-bb9f-89106567a53b",
+      "date": "2025-05-09",
+      "updated": "2025-05-09",
+      "stars": 5,
+      "title": "",
+      "text": "Excellent Experience Keep it up",
+      "version": null
+    },
+    {
+      "id": "9d983c10-865b-41ac-a15d-a4103e09b262",
+      "date": "2025-05-06",
+      "updated": "2025-05-06",
+      "stars": 5,
+      "title": "",
+      "text": "ADDA is really Good !",
+      "version": "10.14.0"
+    },
+    {
+      "id": "92e5c6d1-e8a4-4179-8f03-e1adc1aa06b7",
+      "date": "2025-05-06",
+      "updated": "2025-05-06",
+      "stars": 5,
+      "title": "",
+      "text": "nice",
+      "version": "10.14.0"
+    },
+    {
+      "id": "7d8cd8c6-0f33-47c6-bec5-8d28e92201ad",
+      "date": "2025-05-05",
+      "updated": "2025-05-05",
+      "stars": 5,
+      "title": "",
+      "text": "Good and best app recommended to use for all in one app",
+      "version": "10.14.0"
+    },
+    {
+      "id": "b4fe0050-c5ce-430e-8ae6-111a1f620b7e",
+      "date": "2025-05-04",
+      "updated": "2025-05-04",
+      "stars": 5,
+      "title": "",
+      "text": "very good app",
+      "version": "10.14.0"
+    },
+    {
+      "id": "fbe10c22-f6ac-40b2-bbf8-aa80a760872c",
+      "date": "2025-05-04",
+      "updated": "2025-05-04",
+      "stars": 1,
+      "title": "",
+      "text": "It a very surprising that only those payments method works that have conveyance fee for transactions.even that fee is so high . UPI payment is not working since it is free of any conveyance fee. Not sure it's app problem or intentionally to earn by fees. Very bad experience.",
+      "version": "10.14.0"
+    },
+    {
+      "id": "2581c101-4b33-414c-956f-842a7bfe97ba",
+      "date": "2025-05-01",
+      "updated": "2025-05-01",
+      "stars": 5,
+      "title": "",
+      "text": "excellent👍",
+      "version": "10.14.0"
+    },
+    {
+      "id": "f1ad2bdd-863e-4345-83a8-19108f32c3b1",
+      "date": "2025-05-01",
+      "updated": "2025-05-01",
+      "stars": 1,
+      "title": "",
+      "text": "web interface is not working. Don't want app for 4 time's use in a year",
+      "version": "10.14.0"
+    },
+    {
+      "id": "5a3daba6-0367-4a2a-95dc-0075cbf64b30",
+      "date": "2025-05-01",
+      "updated": "2025-05-01",
+      "stars": 5,
+      "title": "",
+      "text": "very nice",
+      "version": "10.14.0"
+    },
+    {
+      "id": "3976c70f-5f4e-4d8f-b92b-f4f06c24e8a7",
+      "date": "2025-05-01",
+      "updated": "2025-05-01",
+      "stars": 5,
+      "title": "",
+      "text": "Excellent application.",
+      "version": "10.14.0"
+    },
+    {
+      "id": "624acaae-f60a-4318-923a-900f8c9ea871",
+      "date": "2025-04-30",
+      "updated": "2025-04-30",
+      "stars": 1,
+      "title": "",
+      "text": "very unresponsive, pathetic. Unsatisfactory. ADDA team submitted a very common response, having observed my disappointment but it is regrettable that their Team is not at all supportive as could not solve my long pending grievances. if I had really a rating of negative, would definitely put it thumb down 👎👎👎",
+      "version": "10.14.0"
+    },
+    {
+      "id": "8b302305-5533-4f56-800b-67c2963f400e",
+      "date": "2025-04-28",
+      "updated": "2025-04-28",
+      "stars": 2,
+      "title": "",
+      "text": "payment fees are very high while paying maintenance, at same time rupay credit cards are also not used for upi. not sure why our society is using it. won't recommend to anyone other features for delivery person are fine",
+      "version": "10.13.2"
+    },
+    {
+      "id": "1fd7f026-6f85-4c73-b838-41d323d86613",
+      "date": "2025-04-25",
+      "updated": "2025-04-25",
+      "stars": 1,
+      "title": "",
+      "text": "cashback promised us invisible",
+      "version": "10.13.2"
+    },
+    {
+      "id": "52ac6ed7-6210-4098-826a-493ad1ce3203",
+      "date": "2025-04-25",
+      "updated": "2025-04-25",
+      "stars": 5,
+      "title": "",
+      "text": "nice",
+      "version": "10.13.2"
+    },
+    {
+      "id": "28a67650-3c68-486c-8f1c-2e8f47616c2a",
+      "date": "2025-04-24",
+      "updated": "2025-04-24",
+      "stars": 5,
+      "title": "",
+      "text": "it is very very good",
+      "version": "10.13.2"
+    },
+    {
+      "id": "1d134c3c-a37c-4ae5-9da3-b59dff8dbcf6",
+      "date": "2025-04-24",
+      "updated": "2025-04-24",
+      "stars": 4,
+      "title": "",
+      "text": "good option",
+      "version": "10.13.2"
+    },
+    {
+      "id": "421ae911-c923-4e80-b4d6-4e14716819e7",
+      "date": "2025-04-23",
+      "updated": "2025-04-23",
+      "stars": 5,
+      "title": "",
+      "text": "nice app ! you can give maintenance so easily through UPI with this app",
+      "version": "10.13.2"
+    },
+    {
+      "id": "d66277d5-7762-499b-b02d-54be47be1efb",
+      "date": "2025-04-23",
+      "updated": "2025-04-23",
+      "stars": 4,
+      "title": "",
+      "text": "Nice App",
+      "version": null
+    },
+    {
+      "id": "86c4189f-0785-41dd-80d4-6c6eb4287424",
+      "date": "2025-04-23",
+      "updated": "2025-04-23",
+      "stars": 5,
+      "title": "",
+      "text": "Very good",
+      "version": "10.13.2"
+    },
+    {
+      "id": "f2ad4568-57b6-4815-b523-911d6b436d8e",
+      "date": "2025-04-22",
+      "updated": "2025-04-22",
+      "stars": 2,
+      "title": "",
+      "text": "the app is fine. but misses a big delivery partner under frequents.\"Milk Basket\" you got it under normal deliveries. try and understand it is a daily essentials delivery app. used by majority of the residential societies. and You Dont Have It. thats a Shame.",
+      "version": "10.13.2"
+    },
+    {
+      "id": "4c934f52-49c8-4aac-bb4a-d61c31ad5140",
+      "date": "2025-04-19",
+      "updated": "2025-04-19",
+      "stars": 5,
+      "title": "",
+      "text": "nice",
+      "version": "10.13.2"
+    },
+    {
+      "id": "9fce1ab9-d5a8-4357-a552-4616759a8b45",
+      "date": "2025-04-17",
+      "updated": "2025-04-17",
+      "stars": 4,
+      "title": "",
+      "text": "great help",
+      "version": "10.13.2"
+    },
+    {
+      "id": "ad49fa26-35ac-4433-bccc-ad189276aa40",
+      "date": "2025-04-16",
+      "updated": "2025-04-16",
+      "stars": 5,
+      "title": "",
+      "text": "good",
+      "version": "10.13.2"
+    },
+    {
+      "id": "b2d165b8-bb3f-4a69-8039-0b6da8a2c036",
+      "date": "2025-04-15",
+      "updated": "2025-04-15",
+      "stars": 5,
+      "title": "",
+      "text": "Excellent",
+      "version": "10.13.2"
+    },
+    {
+      "id": "bbb5740d-6a5f-45e9-b3fd-bcbf598c293e",
+      "date": "2025-04-14",
+      "updated": "2025-04-14",
+      "stars": 1,
+      "title": "",
+      "text": "No provision for downloading history of transactions. Users transacting through the App is doing so at his own risk. Customer Service is a useless lot as they do not understand the queries raised by the user due to poor knowledge of the language. Not a trustworthy App.",
+      "version": "10.13.2"
+    },
+    {
+      "id": "d87906a4-e257-46d2-861d-aeab140fe08d",
+      "date": "2025-04-10",
+      "updated": "2025-04-10",
+      "stars": 5,
+      "title": "",
+      "text": "very good 👍",
+      "version": "10.13.2"
+    },
+    {
+      "id": "2b79f4b4-6a09-4314-9870-b87b4f2d1fe0",
+      "date": "2025-04-10",
+      "updated": "2025-04-10",
+      "stars": 1,
+      "title": "",
+      "text": "Awful interface for posting new conversation. Please indicate that we need to select amd get a tickmark in selecting visibility. indicate a radio button or something",
+      "version": "10.13.2"
+    },
+    {
+      "id": "d7a75e72-027c-4b0d-a864-5a59e2781d31",
+      "date": "2025-04-09",
+      "updated": "2025-04-09",
+      "stars": 1,
+      "title": "",
+      "text": "No option to pay via Amazon pay gift card wallet. Cost of the transaction on CC is transferred to the customer.",
+      "version": "10.13.2"
+    },
+    {
+      "id": "78305d9a-0b64-4279-b544-0a9c40b583ae",
+      "date": "2025-04-08",
+      "updated": "2025-04-08",
+      "stars": 1,
+      "title": "",
+      "text": "bad",
+      "version": "10.13.2"
+    },
+    {
+      "id": "57b4902f-c1ef-4608-8164-cdc0fdc1bfb7",
+      "date": "2025-04-08",
+      "updated": "2025-04-08",
+      "stars": 1,
+      "title": "",
+      "text": "Adda charges very high convenience fees on payments. with the volume of money routed through Adda surely there is a way for them to get this reduced.",
+      "version": "10.13.2"
+    },
+    {
+      "id": "ce32bb8c-3015-4cd5-aaea-9b06c766d9f9",
+      "date": "2025-04-07",
+      "updated": "2025-04-07",
+      "stars": 4,
+      "title": "",
+      "text": "maintainace charge for the month of jan25 to march25.",
+      "version": "10.12.1"
+    },
+    {
+      "id": "f436d117-f76e-4268-952a-99effc68a63a",
+      "date": "2025-04-06",
+      "updated": "2025-04-06",
+      "stars": 1,
+      "title": "",
+      "text": "ticket number 196935 - Whatever new communication or conversation are posted in the community. i see just the notification but cannot see the full content so i am not able to understand anything. this is a very big problem and your app support is checking this big issue after a month and giving lame reply saying to uninstall and install back. wowwwww !! please check my ticket number and let me know the resolution. i am able to see the content i post, like tickets raised, but no-one else's.",
+      "version": "10.13.2"
+    },
+    {
+      "id": "0be45edf-65f9-477e-afe1-764fe7ed5c73",
+      "date": "2025-04-06",
+      "updated": "2025-04-06",
+      "stars": 1,
+      "title": "",
+      "text": "No proper mail communication in regard to any invoices raised.",
+      "version": "10.13.2"
+    },
+    {
+      "id": "c1f4eda6-139b-4d40-af63-fc7dd59119b9",
+      "date": "2025-04-06",
+      "updated": "2025-04-06",
+      "stars": 5,
+      "title": "",
+      "text": "nice app",
+      "version": "10.13.2"
+    },
+    {
+      "id": "7dbe3756-ec1f-40e4-b693-5b5172c522bd",
+      "date": "2025-04-06",
+      "updated": "2025-04-06",
+      "stars": 5,
+      "title": "",
+      "text": "Good app in all features, we couldn't replace this app with any other",
+      "version": "10.13.2"
+    },
+    {
+      "id": "d738c3f0-8d9b-4182-89e6-3bfd9cca2057",
+      "date": "2025-04-05",
+      "updated": "2025-04-05",
+      "stars": 2,
+      "title": "",
+      "text": "1. No copy clipboard feature on post. 2. Search 99% times encounter error. 3. Slow 4. Battery hungry",
+      "version": "10.13.2"
+    },
+    {
+      "id": "186f4f6e-4f08-4c1d-bbc5-5040ec31a438",
+      "date": "2025-04-05",
+      "updated": "2025-04-05",
+      "stars": 5,
+      "title": "",
+      "text": "Hassle free easy payment option! Works ! Thanks!",
+      "version": "10.13.2"
+    },
+    {
+      "id": "2d10f47d-6b49-4360-9f30-67f57fcda15f",
+      "date": "2025-04-05",
+      "updated": "2025-04-05",
+      "stars": 2,
+      "title": "",
+      "text": "app is very slow",
+      "version": "10.13.2"
+    },
+    {
+      "id": "8f1a0c5d-d3c6-4102-91d8-5d6dfcc6bd2e",
+      "date": "2025-04-04",
+      "updated": "2025-04-04",
+      "stars": 1,
+      "title": "",
+      "text": "They don't accept Rupay cards",
+      "version": "10.13.2"
+    },
+    {
+      "id": "6bb68bbd-60c2-4fe1-b044-e7d58371d982",
+      "date": "2025-04-03",
+      "updated": "2025-04-03",
+      "stars": 1,
+      "title": "",
+      "text": "convenience charges for cards is not acceptable payment gate way provider needs to be charged",
+      "version": "10.12.1"
+    },
+    {
+      "id": "2edad732-7793-48d9-85c4-92aa9c80674c",
+      "date": "2025-04-03",
+      "updated": "2025-04-03",
+      "stars": 5,
+      "title": "",
+      "text": "Good application",
+      "version": "10.12.1"
+    },
+    {
+      "id": "fc06184a-1c11-4ed7-8bf4-e96728409e2d",
+      "date": "2025-04-02",
+      "updated": "2025-04-02",
+      "stars": 1,
+      "title": "",
+      "text": "unable to download adda app. on my phone.",
+      "version": null
+    },
+    {
+      "id": "3c7bc8ce-0f98-45c3-85be-34dae672aa2f",
+      "date": "2025-04-01",
+      "updated": "2025-04-01",
+      "stars": 5,
+      "title": "",
+      "text": "good",
+      "version": "10.12.1"
+    },
+    {
+      "id": "31cd642f-7622-4a31-bb60-62eaa86484dc",
+      "date": "2025-04-01",
+      "updated": "2025-04-01",
+      "stars": 1,
+      "title": "",
+      "text": "slow and frustrating.",
+      "version": "10.12.1"
+    },
+    {
+      "id": "4159cb54-7229-406f-89d7-ea7b8faac12e",
+      "date": "2025-04-01",
+      "updated": "2025-04-01",
+      "stars": 5,
+      "title": "",
+      "text": "very good",
+      "version": "10.12.1"
+    },
+    {
+      "id": "35304371-b7d5-40af-b88a-16a216a9bd9d",
+      "date": "2025-03-31",
+      "updated": "2025-03-31",
+      "stars": 5,
+      "title": "",
+      "text": "Payment is easy but receipt can not be downloaded. Mgmt may pl. arrange provision of downloading receipts for all payments through ADDA app. In case payment is not updated in record, member is unable to show proof. Necessary action may pl. be done.",
+      "version": "10.12.1"
+    },
+    {
+      "id": "5cbad63e-23ed-49f7-96f8-446e7bb6ce90",
+      "date": "2025-03-31",
+      "updated": "2025-03-31",
+      "stars": 1,
+      "title": "",
+      "text": "my opening balance showing wrong not happy, I landed up paying extra on account using the first payment..",
+      "version": "10.12.1"
+    },
+    {
+      "id": "77c0c51e-f1fc-4b63-ba3d-90c5f03cd834",
+      "date": "2025-03-30",
+      "updated": "2025-03-30",
+      "stars": 5,
+      "title": "",
+      "text": "Good and Efficient",
+      "version": "10.12.1"
+    },
+    {
+      "id": "95aafd7a-7793-4863-b1d6-933a3b0db85b",
+      "date": "2025-03-27",
+      "updated": "2025-03-27",
+      "stars": 1,
+      "title": "",
+      "text": "I never saw Such a bad app. Too slow and nothing is working. I tried changing the society and it never worked.",
+      "version": "10.12.1"
+    },
+    {
+      "id": "145c9b80-0e29-4c84-9703-4957f6a203b4",
+      "date": "2025-03-24",
+      "updated": "2025-03-24",
+      "stars": 5,
+      "title": "",
+      "text": "easy to use",
+      "version": "10.11.1"
+    },
+    {
+      "id": "0a095df0-9bf4-491e-87a9-0a0ae3658b1b",
+      "date": "2025-03-24",
+      "updated": "2025-03-24",
+      "stars": 5,
+      "title": "",
+      "text": "good. recommended",
+      "version": "10.12.1"
+    },
+    {
+      "id": "dcc52c7b-d9b8-489d-affe-535236115671",
+      "date": "2025-03-24",
+      "updated": "2025-03-24",
+      "stars": 4,
+      "title": "",
+      "text": "Please remove charges on credit card payment.",
+      "version": "10.12.1"
+    },
+    {
+      "id": "2eb3b716-0097-4de4-aaeb-ae8f55386870",
+      "date": "2025-03-23",
+      "updated": "2025-03-23",
+      "stars": 1,
+      "title": "",
+      "text": "notification isnt working on a samsung device. support ticket open since a month. no improvement.",
+      "version": "10.12.1"
+    },
+    {
+      "id": "c7318008-5404-48d1-8b35-163621e2765a",
+      "date": "2025-03-20",
+      "updated": "2025-03-20",
+      "stars": 5,
+      "title": "",
+      "text": "v.good",
+      "version": "10.11.1"
+    },
+    {
+      "id": "f890797f-0bce-47a1-8c5d-ccd3a23207e3",
+      "date": "2025-03-17",
+      "updated": "2025-03-17",
+      "stars": 2,
+      "title": "",
+      "text": "takes too much time to book a facility",
+      "version": "10.11.1"
+    },
+    {
+      "id": "2ed8f892-04df-4b44-8360-e71511a1040b",
+      "date": "2025-03-15",
+      "updated": "2025-03-15",
+      "stars": 5,
+      "title": "",
+      "text": "outstanding",
+      "version": "10.11.1"
+    },
+    {
+      "id": "3ac08a21-1cc5-413e-9516-86c53517f3a8",
+      "date": "2025-03-15",
+      "updated": "2025-03-15",
+      "stars": 5,
+      "title": "",
+      "text": "excellent app",
+      "version": "10.11.1"
+    },
+    {
+      "id": "25496698-a8bc-4112-9df2-c9f12261f8a2",
+      "date": "2025-03-10",
+      "updated": "2025-03-10",
+      "stars": 4,
+      "title": "",
+      "text": "additional charges",
+      "version": "10.11.1"
+    },
+    {
+      "id": "af03568a-962f-45a3-b3c7-b4433045636b",
+      "date": "2025-03-10",
+      "updated": "2025-03-10",
+      "stars": 4,
+      "title": "",
+      "text": "good",
+      "version": "10.11.1"
+    }
+  ]
+}

@@ -1,0 +1,279 @@
+{
+  "created_by": "seed-scout",
+  "generated": "2026-12-17",
+  "low_stars": 2,
+  "weak_point_by": "gap",
+  "theme_labels": {
+    "fees": "fees and pricing",
+    "cancellations": "cancellations and no-shows",
+    "support": "customer support",
+    "bugs": "bugs and app quality",
+    "trust": "trust and safety",
+    "payments": "payments and refunds",
+    "availability": "availability",
+    "gate": "gate, guards and visitor approvals",
+    "notifications": "notifications and spam",
+    "dues": "maintenance bills and dues",
+    "privacy": "privacy and data",
+    "service_quality": "service quality and professionals"
+  },
+  "apps": [
+    {
+      "name": "Mygate",
+      "app_name": "mygate",
+      "app_id": "com.mygate.user",
+      "rating": 4.7,
+      "ratings": 119839,
+      "reviews_read": 500,
+      "low_reviews": 145,
+      "themes": {
+        "fees": 5,
+        "cancellations": 2,
+        "support": 16,
+        "bugs": 15,
+        "trust": 3,
+        "payments": 9,
+        "availability": 3,
+        "gate": 36,
+        "notifications": 61,
+        "dues": 3,
+        "privacy": 4,
+        "service_quality": 2
+      },
+      "top_theme": "notifications",
+      "weak_point": "notifications and spam",
+      "weak_point_count": 61,
+      "weak_point_share": 42.1,
+      "weak_point_rule": "sets it apart",
+      "gap_points": 29.0,
+      "most_mentioned": "notifications",
+      "weak_point_line": "61 of 145 recent 1-2 star reviews mention notifications and spam",
+      "examples": [
+        {
+          "title": "Dec 2026 update- App continues to be an ad cancer. The whole experience is designed to har...",
+          "date": "2026-12-15",
+          "stars": 1
+        },
+        {
+          "title": "Good app but UI is too cluttered with ads and popups like websites of 1990s. Hard to find ...",
+          "date": "2026-12-12",
+          "stars": 2
+        },
+        {
+          "title": "the close ad buttons are so small, it's impossible to close an ad, and then there are a lo...",
+          "date": "2026-12-12",
+          "stars": 1
+        }
+      ],
+      "reviews_from": "2026-09-04",
+      "reviews_to": "2026-12-15",
+      "fetched": "2026-12-17",
+      "source": "https://play.google.com/store/apps/details?id=com.mygate.user&hl=en_IN&gl=IN (the 500 newest English reviews)"
+    },
+    {
+      "name": "NoBrokerHood",
+      "app_name": "NoBrokerHood:Smart Society App",
+      "app_id": "com.app.nobrokerhood",
+      "rating": 4.6,
+      "ratings": 37300,
+      "reviews_read": 500,
+      "low_reviews": 10,
+      "themes": {
+        "fees": 0,
+        "cancellations": 0,
+        "support": 1,
+        "bugs": 1,
+        "trust": 0,
+        "payments": 0,
+        "availability": 0,
+        "gate": 1,
+        "notifications": 2,
+        "dues": 0,
+        "privacy": 0,
+        "service_quality": 0
+      },
+      "top_theme": "notifications",
+      "weak_point": "notifications and spam",
+      "weak_point_count": 2,
+      "weak_point_share": 20.0,
+      "weak_point_rule": "sets it apart",
+      "gap_points": 1.4,
+      "most_mentioned": "notifications",
+      "weak_point_line": "2 of 10 recent 1-2 star reviews mention notifications and spam",
+      "examples": [
+        {
+          "title": "it was a really good app but there are so many ads on the page now it s difficult to do ba...",
+          "date": "2026-12-15",
+          "stars": 1
+        },
+        {
+          "title": "notification doesn't come, often stops by itself.",
+          "date": "2026-12-14",
+          "stars": 1
+        }
+      ],
+      "reviews_from": "2026-12-14",
+      "reviews_to": "2026-12-16",
+      "fetched": "2026-12-17",
+      "source": "https://play.google.com/store/apps/details?id=com.app.nobrokerhood&hl=en_IN&gl=IN (the 500 newest English reviews)"
+    },
+    {
+      "name": "ADDA",
+      "app_name": "ADDA - The Community Super App",
+      "app_id": "com.threefiveeight.adda",
+      "rating": 4.7,
+      "ratings": 46234,
+      "reviews_read": 500,
+      "low_reviews": 159,
+      "themes": {
+        "fees": 14,
+        "cancellations": 2,
+        "support": 12,
+        "bugs": 29,
+        "trust": 3,
+        "payments": 50,
+        "availability": 2,
+        "gate": 17,
+        "notifications": 17,
+        "dues": 11,
+        "privacy": 8,
+        "service_quality": 4
+      },
+      "top_theme": "payments",
+      "weak_point": "payments and refunds",
+      "weak_point_count": 50,
+      "weak_point_share": 31.4,
+      "weak_point_rule": "sets it apart",
+      "gap_points": 20.4,
+      "most_mentioned": "payments",
+      "weak_point_line": "50 of 159 recent 1-2 star reviews mention payments and refunds",
+      "examples": [
+        {
+          "title": "payment transaction getting cancelled",
+          "date": "2026-12-01",
+          "stars": 1
+        },
+        {
+          "title": "late payment charges are to high. don't use service for your association or society",
+          "date": "2026-11-29",
+          "stars": 1
+        },
+        {
+          "title": "Not a user friendly app, I would not recommend it. It doesn't have the option to go back o...",
+          "date": "2026-11-26",
+          "stars": 1
+        }
+      ],
+      "reviews_from": "2025-03-10",
+      "reviews_to": "2026-12-09",
+      "fetched": "2026-12-17",
+      "source": "https://play.google.com/store/apps/details?id=com.threefiveeight.adda&hl=en_IN&gl=IN (the 500 newest English reviews)"
+    },
+    {
+      "name": "ANACITY (ApnaComplex)",
+      "app_name": "ANACITY IN",
+      "app_id": "com.apnacomplex",
+      "rating": 3.7,
+      "ratings": 13672,
+      "reviews_read": 500,
+      "low_reviews": 283,
+      "themes": {
+        "fees": 10,
+        "cancellations": 1,
+        "support": 18,
+        "bugs": 76,
+        "trust": 4,
+        "payments": 43,
+        "availability": 1,
+        "gate": 50,
+        "notifications": 60,
+        "dues": 23,
+        "privacy": 13,
+        "service_quality": 1
+      },
+      "top_theme": "bugs",
+      "weak_point": "bugs and app quality",
+      "weak_point_count": 76,
+      "weak_point_share": 26.9,
+      "weak_point_rule": "sets it apart",
+      "gap_points": 16.5,
+      "most_mentioned": "bugs",
+      "weak_point_line": "76 of 283 recent 1-2 star reviews mention bugs and app quality",
+      "examples": [
+        {
+          "title": "I think this app needs to be closed as soon as possible.There are so many bugs.How come it...",
+          "date": "2026-12-10",
+          "stars": 1
+        },
+        {
+          "title": "Very slow",
+          "date": "2026-09-30",
+          "stars": 1
+        },
+        {
+          "title": "does the work but needs improvement in performance and especially on buggy screens of comm...",
+          "date": "2026-09-30",
+          "stars": 2
+        }
+      ],
+      "reviews_from": "2024-02-04",
+      "reviews_to": "2026-12-10",
+      "fetched": "2026-12-17",
+      "source": "https://play.google.com/store/apps/details?id=com.apnacomplex&hl=en_IN&gl=IN (the 500 newest English reviews)"
+    },
+    {
+      "name": "Urban Company",
+      "app_name": "Urban Company: Home Services",
+      "app_id": "com.urbanclap.urbanclap",
+      "rating": 4.8,
+      "ratings": 2166856,
+      "reviews_read": 500,
+      "low_reviews": 161,
+      "themes": {
+        "fees": 17,
+        "cancellations": 22,
+        "support": 32,
+        "bugs": 4,
+        "trust": 13,
+        "payments": 14,
+        "availability": 6,
+        "gate": 2,
+        "notifications": 1,
+        "dues": 0,
+        "privacy": 0,
+        "service_quality": 38
+      },
+      "top_theme": "service_quality",
+      "weak_point": "service quality and professionals",
+      "weak_point_count": 38,
+      "weak_point_share": 23.6,
+      "weak_point_rule": "sets it apart",
+      "gap_points": 22.4,
+      "most_mentioned": "service_quality",
+      "weak_point_line": "38 of 161 recent 1-2 star reviews mention service quality and professionals",
+      "examples": [
+        {
+          "title": "I have had a terrible experience with the app so far. I hired them for a deep cleaning ses...",
+          "date": "2026-12-16",
+          "stars": 1
+        },
+        {
+          "title": "No good professional available while booking.",
+          "date": "2026-12-15",
+          "stars": 1
+        },
+        {
+          "title": "I booking a professional washing machine jet service but profational come my home and i sh...",
+          "date": "2026-12-15",
+          "stars": 1
+        }
+      ],
+      "reviews_from": "2026-12-05",
+      "reviews_to": "2026-12-16",
+      "fetched": "2026-12-17",
+      "source": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap&hl=en_IN&gl=IN (the 500 newest English reviews)"
+    }
+  ],
+  "store": "Google Play (India, English reviews)",
+  "note": "Apple's App Store review feed returned no reviews on 2026-12-17, so these come from Google Play with seed-scout's own theme rules plus five society and home-service themes (play-rules.json). Review text has no titles on Google Play; examples show the date and stars."
+}

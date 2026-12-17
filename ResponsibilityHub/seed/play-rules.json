@@ -1,0 +1,59 @@
+{
+  "gate": {
+    "label": "gate, guards and visitor approvals",
+    "patterns": [
+      "\\bguards?\\b",
+      "\\bgate\\b",
+      "\\bvisitors?\\b",
+      "\\bapprov",
+      "\\bentry\\b",
+      "\\bdelivery boy",
+      "\\bsecurity\\b"
+    ]
+  },
+  "notifications": {
+    "label": "notifications and spam",
+    "patterns": [
+      "\\bnotifications?\\b",
+      "\\bspam",
+      "\\bads?\\b|\\badvertis",
+      "\\bpromotion",
+      "\\bpush\\b",
+      "\\btoo many (?:calls|messages|alerts)\\b"
+    ]
+  },
+  "dues": {
+    "label": "maintenance bills and dues",
+    "patterns": [
+      "\\bmaintenance (?:bill|fee|charge|payment|due)",
+      "\\bdues\\b",
+      "\\binvoice",
+      "\\bconvenience fee",
+      "\\bbill(?:s|ing)?\\b"
+    ]
+  },
+  "privacy": {
+    "label": "privacy and data",
+    "patterns": [
+      "\\bprivacy\\b",
+      "\\bpersonal (?:data|information|details)\\b",
+      "\\bdata\\b",
+      "\\bpermissions?\\b",
+      "\\bcontacts?\\b access"
+    ]
+  },
+  "service_quality": {
+    "label": "service quality and professionals",
+    "patterns": [
+      "\\bprofessional\\b",
+      "\\btechnician",
+      "\\bpartner\\b",
+      "\\brude\\b",
+      "\\bdamag",
+      "\\bpoor (?:service|quality|work)\\b",
+      "\\bunskilled\\b|\\binexperienced\\b",
+      "\\blate\\b",
+      "\\bwarranty\\b"
+    ]
+  }
+}
