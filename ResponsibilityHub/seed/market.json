@@ -1,0 +1,96 @@
+{
+  "created_by": "seed-market",
+  "generated": "2026-12-17",
+  "method": "top-down TAM, bottom-up SAM, SOM 0.77% of SAM in 3 years",
+  "tam": 192000000000,
+  "sam": 53340000000,
+  "som": 410718000,
+  "currency": "INR",
+  "inputs": [
+    {
+      "name": "households living in gated communities, India's top 50 cities",
+      "value": 16000000,
+      "unit": "count",
+      "source": "Redseer, India's gated communities are becoming the next high-value consumer clusters, 2026 (redseer.com/digests/indias-gated-communities-are-becoming-the-next-high-value-consumer-clusters/)",
+      "kind": "publication",
+      "level": "tam"
+    },
+    {
+      "name": "share that buy paid home services",
+      "value": 100,
+      "unit": "%",
+      "source": "assumption: every gated household pays for some servicing (AC, RO, pest control, repairs) each year; check in the 100-household survey",
+      "kind": "assumption",
+      "level": "tam"
+    },
+    {
+      "name": "home-service spend per household a year",
+      "value": 12000,
+      "unit": "INR a year",
+      "source": "assumption: 6 paid jobs a year at Rs 2,000 each, the order value from Urban Company Mumbai price pages (Phase 3 source S17); check in the survey",
+      "kind": "assumption",
+      "level": "tam"
+    },
+    {
+      "name": "flats in serviceable Mumbai-region societies",
+      "value": 4445000,
+      "unit": "count",
+      "source": "1,27,000 Maharashtra societies (Free Press Journal, freepressjournal.in/mumbai/maharashtra-notifies-new-co-operative-housing-society-rules-bringing-dedicated-legal-framework) x 70% in MMR (Housing.com) x 50% serviceable (assumption: 30+ flats and an active committee) x 100 flats (assumption: founders' 50-150 flat target)",
+      "kind": "publication",
+      "level": "sam"
+    },
+    {
+      "name": "home-service jobs a year per customer",
+      "value": 6,
+      "unit": "per year",
+      "source": "assumption: 6 paid home-service jobs a year per flat, the same as the TAM; check in the survey",
+      "kind": "assumption",
+      "level": "sam"
+    },
+    {
+      "name": "price per home-service job",
+      "value": 2000,
+      "unit": "INR",
+      "source": "Urban Company Mumbai price pages, average order value Rs 2,000 (Phase 3 source S17)",
+      "kind": "publication",
+      "level": "sam"
+    },
+    {
+      "name": "India high-frequency home services market, FY26",
+      "value": 40000000000,
+      "unit": "USD",
+      "source": "Redseer, via Daijiworld: home services from about USD 40 billion in FY26 to nearly USD 100 billion by FY31 (daijiworld.com/news/newsDisplay?newsID=1337684)",
+      "kind": "publication",
+      "level": "context"
+    },
+    {
+      "name": "Share of India's home services market still offline",
+      "value": 98,
+      "unit": "%",
+      "source": "Redseer, via Upstox: nearly 98% of the home services market operates offline (upstox.com/news/upstox-originals/investing/convenience-first-how-india-s-home-services-market-is-evolving/article-171426)",
+      "kind": "publication",
+      "level": "context"
+    },
+    {
+      "name": "Co-operative housing societies in Maharashtra",
+      "value": 127000,
+      "unit": "societies",
+      "source": "Free Press Journal: about 1.27 lakh registered, including about 33,200 in Brihanmumbai (freepressjournal.in/mumbai/maharashtra-notifies-new-co-operative-housing-society-rules-bringing-dedicated-legal-framework)",
+      "kind": "publication",
+      "level": "context"
+    }
+  ],
+  "notes": [],
+  "methods": {
+    "tam": "top-down",
+    "sam": "bottom-up"
+  },
+  "formulas": {
+    "tam": "16,000,000 households living in gated communities, India's top 50 cities x 100% x INR 12,000 = INR 192,000,000,000",
+    "sam": "4,445,000 flats in serviceable Mumbai-region societies x 6 home-service jobs a year x INR 2,000 = INR 53,340,000,000",
+    "som": "0.77% of SAM INR 53,340,000,000 = INR 410,718,000"
+  },
+  "som_share_pct": 0.77,
+  "som_years": 3,
+  "som_reason": "341 societies by month 36 in the base-case model cover about 34,091 flats, 0.77% of serviceable Mumbai-region flats; families join because their committee moves complaints, notices and dues onto the app, then book vendors from reminders. This is the home-service spend of homes on the platform, not ResponsibilityHub revenue, which takes only part of it."
+}
